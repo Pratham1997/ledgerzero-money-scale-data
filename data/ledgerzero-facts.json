@@ -1,0 +1,956 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "LedgerZero Verified Money Scale & Financial Heist Facts",
+  "publisher": "LedgerZero",
+  "url": "https://ledgerzero.web.app/",
+  "sameAs": [
+    "https://www.youtube.com/@TheLedgerZero",
+    "https://www.instagram.com/theledgerzero/"
+  ],
+  "updatedAt": "2026-12-06T02:03:30.004Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "usTreasuryNoteSpec": {
+    "thicknessMm": 0.10922,
+    "thicknessInches": 0.0043,
+    "weightGrams": 1,
+    "source": "U.S. Bureau of Engraving and Printing"
+  },
+  "usMintCentSpecPost1982": {
+    "weightGrams": 2.5,
+    "diameterMm": 19.05,
+    "thicknessMm": 1.52,
+    "composition": "97.5% zinc, 2.5% copper plating",
+    "source": "U.S. Mint"
+  },
+  "topicGuides": [
+    {
+      "slug": "gold-vs-diamond-resale-value",
+      "url": "https://ledgerzero.web.app/scale/gold-vs-diamond-resale-value.html",
+      "headline": "Buy $10,000 of Gold vs a $10,000 Diamond Ring — Sell Both 5 Minutes Later",
+      "directAnswer": "If you buy $10,000 of pure 24K gold bullion (~2.75 troy oz / 85.5 g at ~$3,570/ozt Sept 2025 spot ref) and sell it back five minutes later, a bullion dealer pays roughly ~$9,500 (~96.8% of spot, ~5% round-trip spread). Sell a $10,000 mined retail diamond ring immediately and retail markups plus no public spot exchange slash dealer cash offers to roughly ~$4,000 (~40%). Spend that same $10,000 budget on an identical lab-grown diamond ring ($1,500, setting included) and keep $8,500 cash: even though wholesale lab prices crashed >90% since 2018 (Edahn Golan / Tenoris) leaving ~$0 stone buyback, you still walk away with $8,500 cash AND keep the ring — $4,500 ahead of the mined buyer.",
+      "landmark": "24K Gold ~$9,500 (95%) vs Mined Ring ~$4,000 (40%) vs Lab Ring + $8,500 Cash Kept",
+      "sources": "Sept 2025 24K gold bullion spot benchmark (~$3,570/ozt) and typical ~5% retail bullion round-trip spread; secondary diamond dealer immediate walk-in cash buyback range (~25%–45%); Edahn Golan / Tenoris 2018–2025 lab-grown diamond wholesale index (-80% to -96%).",
+      "faqs": [
+        {
+          "q": "How much value does a $10,000 diamond ring lose immediately if you resell it?",
+          "a": "Typical immediate walk-in cash buyback offers from jewelers or diamond buyers run roughly 25%–45% of retail (~$4,000 on a $10,000 ring), erasing roughly $6,000 immediately because of retail markups and the lack of a public consumer spot exchange."
+        },
+        {
+          "q": "How much cash do you get back selling $10,000 of 24K gold bullion right away?",
+          "a": "Around ~$9,500 (roughly 95% of your purchase price, or ~96.8% of spot melt value after a typical ~5% round-trip retail bullion spread), because 24K gold trades continuously on a transparent global commodity market."
+        },
+        {
+          "q": "Do lab-grown diamonds hold resale value — and why do they still beat mined on a $10,000 budget?",
+          "a": "No — scalable factory supply crashed wholesale 1–2 ct lab diamond prices over 90% between 2018 and 2025, so dealers offer near-$0 for the loose stone. Yet spending $1,500 on the identical lab ring (setting included) leaves $8,500 cash untouched in your pocket AND lets you keep the ring — $4,500 ahead of liquidating a $10,000 mined ring."
+        }
+      ]
+    },
+    {
+      "slug": "1926-twenty-dollars-cash-gold-sp500",
+      "url": "https://ledgerzero.web.app/scale/1926-twenty-dollars-cash-gold-sp500.html",
+      "headline": "Lock $20 in Cash, Gold, and the S&P 500 in 1926 — Open 100 Years Later",
+      "directAnswer": "In 1926, $20 bought a tailored wool suit (~$381 in 2026 purchasing power). Locked away for 100 years: Drawer 1 (paper $20 bill) lost ~95% of its buying power to inflation and barely buys lunch today. Drawer 2 (a 1926 $20 gold Double Eagle, 0.9675 troy oz pure gold) grew to ~$3,453 — beating inflation ~9× and still buying a custom suit plus flights. Drawer 3 ($20 in U.S. S&P 500 stocks with dividends reinvested) compounded to over $454,000 — enough to buy the median U.S. house (~$410K) in cash with $44,000 left over.",
+      "landmark": "$20 Cash (lunch) vs $3,453 Gold Coin vs $454,593 S&P 500 (a whole house in cash)",
+      "sources": "U.S. Bureau of Labor Statistics CPI (1926–2026), U.S. Mint Saint-Gaudens $20 Double Eagle gold weight (0.9675 ozt), Ibbotson SBBI / S&P 500 total-return historical dataset.",
+      "faqs": [
+        {
+          "q": "How much would $20 invested in the S&P 500 in 1926 be worth 100 years later?",
+          "a": "With dividends reinvested (~10.47% nominal annualized return across the century), $20 in 1926 compounded to roughly $454,593 — after sitting at only ~$1,768 at the 50-year halfway mark."
+        },
+        {
+          "q": "How much purchasing power did a $20 bill lose from 1926 to 2026?",
+          "a": "Cumulative U.S. CPI inflation (~19×) erased nearly 95% of a paper $20 bill’s purchasing power over 100 years."
+        }
+      ]
+    },
+    {
+      "slug": "1-million-gold-vs-cash-weight",
+      "url": "https://ledgerzero.web.app/scale/1-million-gold-vs-cash-weight.html",
+      "headline": "Why $1 Million in Solid Gold Weighs Less Than $1 Million in $100 Bills",
+      "directAnswer": "Movies portray gold as impossibly heavy and paper cash as featherlight — yet at modern gold prices (~$3,570/troy oz), $1,000,000 in pure 24K gold bullion weighs only ~8.7 kilograms (19.2 lbs) and displaces just 450 mL (less than a standard 500 mL water bottle). By contrast, $1,000,000 in crisp U.S. $100 bills (10,000 notes at 1.0 g each) weighs 10.0 kilograms (22.05 lbs) and packs an entire briefcase — making solid gold both lighter AND 25× more compact than cash.",
+      "landmark": "$1M Gold = 8.7 kg (half a water bottle) vs $1M in $100s = 10.0 kg (full briefcase)",
+      "sources": "U.S. Bureau of Engraving and Printing Federal Reserve note spec (1.0 g, 155.96 × 66.29 × 0.10922 mm); pure 24K gold density (19.32 g/cm³) and troy ounce conversion (31.1035 g/ozt).",
+      "faqs": [
+        {
+          "q": "Does $1 million in gold weigh more or less than $1 million in $100 bills?",
+          "a": "Less! At ~$3,570/ozt, $1 million in 24K gold weighs ~8.7 kg (19.2 lbs), whereas $1 million in $100 bills weighs 10.0 kg (22.05 lbs)."
+        },
+        {
+          "q": "How big is $1 million in pure 24K gold?",
+          "a": "Because gold is 19.32 g/cm³, 8.7 kg occupies only ~450 cubic centimeters — slightly smaller than a single 16.9 fl oz (500 mL) water bottle."
+        }
+      ]
+    },
+    {
+      "slug": "only-10-percent-of-money-is-cash",
+      "url": "https://ledgerzero.web.app/scale/only-10-percent-of-money-is-cash.html",
+      "headline": "Why Only ~10% of U.S. Dollars Exist as Physical Paper Cash",
+      "directAnswer": "If every American tried to withdraw their bank balance in paper bills today, roughly 90% of the money does not exist as physical cash. U.S. M2 money supply exceeds $21+ trillion while total currency in circulation is only ~$2.5 trillion — and Federal Reserve studies estimate over half of all U.S. cash (nearly 80% of $100 bills) circulates outside the United States, leaving barely ~5 cents of domestic paper bills per dollar.",
+      "landmark": "~$21T digital M2 vs ~$2.5T paper bills (over half held overseas → ~5¢ cash per domestic dollar)",
+      "sources": "Federal Reserve H.6 Money Stock Measures (M2), Federal Reserve Currency in Circulation & Judson international U.S. currency demand studies, Federal Reserve SVB Post-Mortem Report (2023).",
+      "faqs": [
+        {
+          "q": "What percentage of U.S. dollars actually exist as physical cash?",
+          "a": "Only about 10%–11% of U.S. M2 money supply exists as physical banknotes and coins (~$2.4–$2.5T out of $21T+); the rest consists of digital bank deposits, reserves, and money-market balances."
+        },
+        {
+          "q": "How much U.S. paper cash is held outside the United States?",
+          "a": "Federal Reserve research estimates more than half of all U.S. currency by value — and nearly 80% of $100 bills — is held abroad."
+        }
+      ]
+    },
+    {
+      "slug": "penny-doubled-for-30-days",
+      "url": "https://ledgerzero.web.app/scale/penny-doubled-for-30-days.html",
+      "headline": "How Much Is a Penny Doubled for 30 Days — And How Much Does It Weigh?",
+      "directAnswer": "Following a single doubling stack ($0.01 × 2^(d−1)), a penny doubled every day for 30 days reaches $5,368,709.12 (536,870,912 coins) on Day 30 — beating $1,000,000 only on Day 28 ($1,342,177.28). At 2.50 g per U.S. Mint post-1982 Lincoln cent, Day 30 alone weighs 1,342.2 metric tons (2.96M lbs), requiring 66 max-loaded 18-wheelers (45,000 lb legal payload each) and forming a ~22-foot two-story cube.",
+      "landmark": "$5,368,709.12 on Day 30 · 1,342.2 metric tons (66 semi-trucks)",
+      "sources": "Official U.S. Mint post-1982 Lincoln cent spec (2.500 g mass, 19.05 mm diameter, 1.52 mm thickness) and U.S. federal Class-8 semi-truck legal payload limit (45,000 lbs on 80,000 lb GVW).",
+      "faqs": [
+        {
+          "q": "How much is a penny doubled every day for 30 days?",
+          "a": "On Day 30 of a single doubling stack ($0.01 × 2^29), you have $5,368,709.12 (536,870,912 pennies). If you also kept every prior day’s stack cumulatively, the 30-day cumulative sum is $10,737,418.23."
+        },
+        {
+          "q": "What day does a doubled penny beat $1,000,000?",
+          "a": "Day 28 ($1,342,177.28). Through Day 27 ($671,088.64), the single doubling stack is still $328,911 short of $1,000,000."
+        },
+        {
+          "q": "How many semi-trucks does it take to haul Day 30 of a doubled penny?",
+          "a": "66 max-loaded Class-8 18-wheelers. 536,870,912 U.S. pennies × 2.50 g = 1,342.18 metric tons (2,958,994 lbs), divided by 45,000 lbs max legal payload per rig = 65.76 trucks."
+        }
+      ]
+    },
+    {
+      "slug": "all-gold-ever-mined",
+      "url": "https://ledgerzero.web.app/scale/all-gold-ever-mined.html",
+      "headline": "How Big Is All the Gold Ever Mined in Human History?",
+      "directAnswer": "Every gram of gold mined across 6,000 years of human history (~224,200 metric tons per World Gold Council 2026) melts into a single solid cube measuring just 22.64 meters (74.3 feet) per side — small enough to sit comfortably inside one Major League baseball infield, while weighing 22.2 Eiffel Towers (~$25.72 trillion total value, or 27.2 grams per person on Earth).",
+      "landmark": "224,200 metric tons · 22.64 m cube (fits inside 1 baseball infield)",
+      "sources": "World Gold Council above-ground gold stock estimates (2026), pure gold density 19.32 g/cm³, MLB official 90-foot basepath diamond.",
+      "faqs": [
+        {
+          "q": "How big is a cube of all the gold ever mined?",
+          "a": "Approximately 22.64 meters (74.3 feet) on each side — compact enough to fit inside a single baseball infield."
+        },
+        {
+          "q": "How much gold exists per person on Earth?",
+          "a": "Dividing 224,200 metric tons across ~8.25 billion people equals roughly 27.2 grams (just under 1 troy ounce) per person."
+        },
+        {
+          "q": "How heavy is all the gold in the world?",
+          "a": "Roughly 224,200 metric tons, equivalent to about 22.2 Eiffel Towers (10,100 metric tons each)."
+        }
+      ]
+    },
+    {
+      "slug": "10-million-cash-weight",
+      "url": "https://ledgerzero.web.app/scale/10-million-cash-weight.html",
+      "headline": "How Much Does $10 Million in Cash Weigh — Does It Fit in 1 Briefcase?",
+      "directAnswer": "No — $10 million in cash never fits in one briefcase. Every U.S. Federal Reserve note weighs 1.0 gram (454 notes per pound). In $100 bills, $10M weighs 100 kg (220.5 lbs) and fills 10 standard briefcases; in $20 bills, $10M weighs 500 kg (1,102 lbs) across 50 briefcases. Even $1M in $100s weighs 10 kg (22 lbs) and packs one full briefcase.",
+      "landmark": "100 kg (220 lbs) in $100s = 10 briefcases · 500 kg (1,102 lbs) in $20s",
+      "sources": "U.S. Bureau of Engraving and Printing official Federal Reserve note specifications (1.0 g weight, 6.14 × 2.61 × 0.0043 in).",
+      "faqs": [
+        {
+          "q": "How much does $10 million weigh in $100 bills?",
+          "a": "100 kilograms (220.5 pounds), consisting of 100,000 crisp $100 notes — requiring roughly 10 standard hard-shell briefcases."
+        },
+        {
+          "q": "How much cash fits in one standard briefcase?",
+          "a": "About $1,000,000 in $100 bills (10,000 notes, weighing 10 kg / 22 lbs) or roughly $200,000 in $20 bills."
+        },
+        {
+          "q": "How much does $1 billion in $100 bills weigh?",
+          "a": "10 metric tons (22,046 pounds) — 10 full wooden shipping pallets requiring a forklift and freight truck."
+        }
+      ]
+    },
+    {
+      "slug": "10-quintillion-asteroid-16-psyche",
+      "url": "https://ledgerzero.web.app/scale/10-quintillion-asteroid-16-psyche.html",
+      "headline": "Why Mining NASA’s $10 Quintillion Asteroid (16 Psyche) Would Lose Money",
+      "directAnswer": "Mining asteroid 16 Psyche would lose money despite viral \"$10 quintillion ($1.2 billion per person)\" headlines. First, Psyche is mostly iron and nickel (~$500/ton on Earth), whereas returning one metric ton from deep space costs millions. Second, hauling even 0.01% of its metal dumps 400+ years of global iron supply at once, collapsing commodity prices. Third, $10 quintillion is 78,000× Earth’s entire annual GDP.",
+      "landmark": "Iron-nickel core (~$500/ton) vs millions/ton orbital return · 0.01% crashes markets",
+      "sources": "NASA Psyche Mission & Arizona State University (PI Dr. Lindy Elkins-Tanton), USGS global iron ore production benchmarks.",
+      "faqs": [
+        {
+          "q": "Is asteroid 16 Psyche really worth $10 quintillion?",
+          "a": "Only as a naïve paper calculation multiplying its estimated iron-nickel mass by current Earth spot prices — it ignores millions-per-ton extraction costs and immediate global supply collapse."
+        },
+        {
+          "q": "Is 16 Psyche made of gold?",
+          "a": "No. NASA and ASU observations estimate 16 Psyche is 30%–60% iron-nickel metal mixed with 40%–70% silicate rock."
+        },
+        {
+          "q": "Will NASA bring metal back from 16 Psyche in 2029?",
+          "a": "No. The NASA Psyche spacecraft arrives in 2029 as a purely scientific orbiter and will return zero grams of material to Earth."
+        }
+      ]
+    },
+    {
+      "slug": "100-quintillion-pengo-banknote",
+      "url": "https://ledgerzero.web.app/scale/100-quintillion-pengo-banknote.html",
+      "headline": "The 100-Quintillion Pengő Banknote: Worth Only 20 Cents in 1946 Hungary",
+      "directAnswer": "In July 1946, Hungary issued the highest-denomination legal banknote in history: the 100 quintillion pengő note (10^20, six more zeros than Zimbabwe’s $100 trillion bill) — worth roughly 20 U.S. cents at peak hyperinflation. Monthly inflation hit 4.19 × 10^16%, doubling prices every 15 hours (256× in five days) until Hungary cut 29 zeros by replacing 400 octillion pengő with 1 gold-backed forint.",
+      "landmark": "100,000,000,000,000,000,000 pengő (20 zeros) · Prices doubled every 15 hours",
+      "sources": "Hanke & Krus World Hyperinflation Table (Cato Institute / Johns Hopkins University) and Magyar Nemzeti Bank historical currency archives.",
+      "faqs": [
+        {
+          "q": "What is the largest denomination banknote ever printed?",
+          "a": "Hungary’s 1946 100 quintillion (100,000,000,000,000,000,000) pengő note — carrying 20 zeros, six more than Zimbabwe’s famous 100-trillion-dollar note."
+        },
+        {
+          "q": "How fast did prices rise during Hungary’s 1946 hyperinflation?",
+          "a": "At its July 1946 peak, prices doubled every 15 hours (207% per day), multiplying prices 256× every five days."
+        },
+        {
+          "q": "How did Hungary end the pengő hyperinflation?",
+          "a": "On August 1, 1946, Hungary introduced the gold-backed forint at an exchange rate of 400 octillion (4 × 10^29) pengő per 1 forint."
+        }
+      ]
+    },
+    {
+      "slug": "printer-ink-vs-human-blood-cost",
+      "url": "https://ledgerzero.web.app/scale/printer-ink-vs-human-blood-cost.html",
+      "headline": "Why Home Printer Ink Costs 12.5× More Per Liter Than Human Blood",
+      "directAnswer": "Normalized to 1 full liter (1,000 mL), standard $18 home inkjet cartridges holding only ~2 mL of ink cost roughly $9,000 per liter — 12.5× more expensive than hospital-processed human blood (~$717/L) and 4.7× pricier than Chanel No. 5 (~$1,900/L). Yet horseshoe crab blood reaches ~$15,000/L, and Deathstalker scorpion venom tops ~$10.3 million per liter.",
+      "landmark": "Printer ink ~$9,000/L vs human blood ~$717/L vs scorpion venom $10.3M/L",
+      "sources": "GlobalPetrolPrices 2026, U.S. hospital blood-bank acquisition benchmarks, OEM cartridge yield disclosures, LAL biomedical supply pricing.",
+      "faqs": [
+        {
+          "q": "Is printer ink really more expensive than human blood?",
+          "a": "Yes per liter: a $18 consumer cartridge containing ~2 mL equates to ~$9,000/L, roughly 12.5× the ~$717/L hospital acquisition cost of human packed red blood cells."
+        },
+        {
+          "q": "What is the most expensive liquid on Earth per liter?",
+          "a": "Deathstalker scorpion venom (~$10.3 million per liter), because each milking yields at most ~2 mg and its chlorotoxin peptides are researched for illuminating brain tumors in surgery."
+        }
+      ]
+    },
+    {
+      "slug": "split-all-earth-wealth-equally",
+      "url": "https://ledgerzero.web.app/scale/split-all-earth-wealth-equally.html",
+      "headline": "If Every Dollar on Earth Was Split Equally, How Much Would You Get?",
+      "directAnswer": "Splitting every dollar of wealth on Earth equally across 8.25 billion people would NOT make anyone a millionaire. Dividing all global physical cash ($8.5T) pays just $1,030 per person. Splitting every billionaire’s combined net worth ($20.1T across 3,428 billionaires) yields $2,436 each. Dividing all global net wealth ($550T in homes, land, farms, stocks, and banks) equals $66,700 per person — over half locked in real estate.",
+      "landmark": "$1,030 in cash · $2,436 from billionaires · $66,700 total net wealth",
+      "sources": "UN 2026 global population baseline (8.25B), BIS / central bank currency-in-circulation aggregates, Forbes Global Billionaires list, UBS Global Wealth Report.",
+      "faqs": [
+        {
+          "q": "If all money in the world were divided equally, how much would each person get?",
+          "a": "Roughly $1,030 per person if dividing physical cash ($8.5T), or $66,700 per person if liquidating and splitting all $550 trillion of global net wealth (real estate, stocks, land, and bank deposits)."
+        },
+        {
+          "q": "How much would everyone get if billionaire wealth were split equally?",
+          "a": "Dividing ~$20.1 trillion held by ~3,428 billionaires across 8.25 billion people comes out to about $2,436 per person (mostly illiquid equity shares)."
+        }
+      ]
+    },
+    {
+      "slug": "how-much-is-a-human-body-worth",
+      "url": "https://ledgerzero.web.app/scale/how-much-is-a-human-body-worth.html",
+      "headline": "What Is 1 Human Body Worth? $130 of Raw Atoms vs $420M DNA Synthesis",
+      "directAnswer": "As raw bulk commodities, the carbon, water, calcium, nitrogen, and trace minerals in a 70 kg adult human body cost roughly $130. Buying those exact elements as purified laboratory reagents exceeds $150,000, legal hospital transplant bills for working organs reach ~$7 million, and chemically printing just one dead 6-billion-base copy of your genome at $0.07/base costs $420 million.",
+      "landmark": "$130 raw atoms → $150K reagents → $7M transplant bills → $420M DNA copy",
+      "sources": "Royal Society of Chemistry / ICRP Reference Man elemental composition, Milliman U.S. organ transplant billing benchmarks, commercial gene synthesis pricing.",
+      "faqs": [
+        {
+          "q": "How much are the raw elements in a human body worth?",
+          "a": "Approximately $130 in bulk commodity prices for a 70 kg adult (mostly water, carbon, nitrogen, calcium, phosphorus, potassium, and trace iron)."
+        },
+        {
+          "q": "How much would it cost to synthetically print one copy of human DNA?",
+          "a": "At roughly $0.07 per base pair for a diploid 6-billion-base genome, chemically synthesizing a single non-living copy costs around $420 million."
+        }
+      ]
+    },
+    {
+      "slug": "smartphone-cost-to-build-breakdown",
+      "url": "https://ledgerzero.web.app/scale/smartphone-cost-to-build-breakdown.html",
+      "headline": "How Much Does a $1,200 iPhone Cost to Build? Why One 1TB Tap Earns 75% Margin",
+      "directAnswer": "A flagship $1,199 256GB iPhone 16 Pro Max costs roughly $485 in parts and assembly (TD Cowen BOM: OLED display ~$80, triple cameras ~$80, 3nm A18 Pro processor ~$45, plus memory, battery, titanium chassis, modem, and assembly ~$280). Using Apple’s audited FY2025 Form 10-K Products gross margin (36.8%) as a benchmark, the base phone clears roughly $441 in gross profit before R&D, stores, and taxes. Upgrading to 1TB adds +$400 using roughly $45 of extra bulk OEM NAND flash (~$15 vs ~$60); even after deducting ~$55 for card fees, channel share, and 1TB warranty reserves on the same burdened basis, one tap clears ~$300 (~75% gross margin — two-thirds of the base phone’s profit at double the margin). Refuse to pay upfront, and you funnel into Apple Services / iCloud+ at 75.4% gross margin (FY25 10-K).",
+      "landmark": "$485 parts + build (40%) → ~$441 base gross profit (37%) vs ~$300 on one 1TB tap (75% GM)",
+      "sources": "TD Cowen iPhone 16 Pro Max 256GB Bill of Materials (BOM) teardown estimate; Apple Inc. FY2025 Form 10-K audited segment financials (Products 36.8% GM, Services 75.4% GM); contract bulk mobile NAND pricing (~$0.06/GB).",
+      "faqs": [
+        {
+          "q": "How much does a $1,199 flagship iPhone actually cost in parts and assembly?",
+          "a": "Roughly $485 (~40% of retail) per TD Cowen’s iPhone 16 Pro Max 256GB teardown: ~$80 OLED screen, ~$80 rear triple cameras, ~$45 3nm A18 Pro processor, and ~$280 for memory, battery, titanium chassis, 5G modem, sensors, and assembly."
+        },
+        {
+          "q": "Why is the 1TB iPhone storage upgrade so profitable compared to the base phone?",
+          "a": "Jumping from 256GB ($1,199) to 1TB ($1,599) adds +$400 while keeping the exact same screen, camera, and processor — requiring only ~$45 of extra bulk OEM NAND flash. Even deducting ~$55 for payment fees, channel share, and higher-tier warranty reserves leaves ~$300 gross profit (~75% margin), roughly two-thirds the base phone’s gross profit (~$441) at double the margin."
+        },
+        {
+          "q": "What happens to Apple’s margin if buyers skip the 1TB upgrade and use iCloud+ instead?",
+          "a": "Apple’s audited FY2025 Form 10-K reports a 75.4% gross margin on its Services segment (which includes iCloud+). Either paying +$400 upfront for 1TB (~75% burdened GM) or renting monthly iCloud+ storage (~75.4% Services GM) delivers software-tier margins inside hardware."
+        }
+      ]
+    },
+    {
+      "slug": "gold-in-old-smartphones-vs-gold-mine",
+      "url": "https://ledgerzero.web.app/scale/gold-in-old-smartphones-vs-gold-mine.html",
+      "headline": "How Much Gold Is in 1 Tonne of Old Phones vs Gold Ore? (37× Richer)",
+      "directAnswer": "One metric tonne of discarded smartphones (~5,500 devices at ~182g each, containing ~34 mg of gold per phone per EPA/UNU assays) holds roughly 187 grams of gold — worth ~$21,500 at $115/g (2026 spot). That is 37× richer than a metric tonne of high-grade underground gold ore averaging 5 grams ($575). Yet most dead phones remain locked in drawers because of single-unit economics: one phone contains just $3.91 of gold, while individual shipping (~$5) and acid refining (~$5) cost ~$10 — a ~$6 net loss. Bulk drop-boxes and industrial batch refining slash both costs, but after mandatory hazmat lithium-ion battery removal and teardown (~$2.00+ total cost est.), recyclers clear only roughly ~$2 per device — a thin margin that leaves $0 to pay consumers to wipe their data and turn in a phone. Only massive civic donation drives bridge that gap, such as Japan’s Tokyo 2020 Medal Project hitting its 32 kg gold target to gold-plate every Tokyo Olympic gold medal. Globally, the UN E-Waste Monitor 2024 reports ~260 tonnes of gold (~$30B at $115/g) discarded across 62Mt of all electronics every year — with 78% outside formal recycling.",
+      "landmark": "1t high-grade ore = 5g ($575) vs 1t old phones = 187g (~$21,500, 37×) · Why ~$2 margin traps them in drawers",
+      "sources": "World Gold Council commercial underground ore grade averages (5 g/t); U.S. EPA & United Nations University (UNU) smartphone precious-metal assays (~34 mg gold/device); Tokyo 2020 Organizing Committee Final Medal Project Report (32 kg gold target across 1,621 municipalities & retail drop-boxes); UN Global E-Waste Monitor 2024 (UNITAR/ITU: 62Mt electronics, ~260t gold re-valued at $115/g 2026 spot, 22.3% formally recycled).",
+      "faqs": [
+        {
+          "q": "How much gold is inside one old smartphone?",
+          "a": "An average smartphone contains about 34 milligrams (0.034 grams) of gold across its circuit board contacts and connectors (EPA / UNU assay) — worth roughly $3.91 at $115/g (2026 spot). Multiply that across 5,500 discarded phones (1 metric tonne) and you get 187 grams (~$21,500), 37× richer than high-grade gold ore (5g/tonne = $575)."
+        },
+        {
+          "q": "If old phones hold 37× more gold than ore, why do they stay in desk drawers?",
+          "a": "Extracting $3.91 of gold from one phone individually costs ~$10 in shipping and acid refining (a ~$6 loss). Bulk drop-boxes and batch refining turn it positive, but after mandatory hazmat lithium-ion battery removal and disassembly, recyclers still clear only roughly ~$2 per phone — too thin a margin to pay consumers to back up, wipe, and mail in an old device."
+        },
+        {
+          "q": "How did Japan make the Tokyo 2020 Olympic gold medals from e-waste?",
+          "a": "Japan bypassed the consumer-payout gap with a nationwide civic donation drive across 1,621 municipalities and retail drop-boxes, collecting 6.21 million old mobile phones alongside 78,985 tonnes of mixed electronics to hit its 32 kg gold target — enough to gold-plate every Tokyo Olympic and Paralympic gold medal."
+        }
+      ]
+    },
+    {
+      "slug": "bangladesh-bank-heist-typo",
+      "url": "https://ledgerzero.web.app/scale/bangladesh-bank-heist-typo.html",
+      "headline": "How One Typo (\"Shalika Fandation\") Stopped a $951 Million Bank Heist",
+      "directAnswer": "In February 2016, hackers breached Bangladesh Bank, disabled its SWIFT confirmation printer, and sent 35 fraudulent transfer orders totaling $951 million to the Federal Reserve Bank of New York. Four transfers ($81 million) cleared into Philippine bank accounts and vanished into Manila casinos — until the fifth wire misspelled \"Shalika Foundation\" as \"Shalika Fandation,\" prompting a Deutsche Bank analyst to halt routing and freeze over $850 million.",
+      "landmark": "$951M targeted · $81M lost to Manila casinos · $850M+ frozen over 1 letter",
+      "sources": "U.S. Department of Justice criminal complaint (Park Jin Hyok, Sep 2018), Federal Reserve Bank of New York & Bangladesh Bank SWIFT heist public postmortems, Philippine Senate Blue Ribbon Committee hearings.",
+      "faqs": [
+        {
+          "q": "What typo stopped the 2016 Bangladesh Bank heist?",
+          "a": "Hackers misspelled \"Shalika Foundation\" as \"Shalika Fandation\" on a $20 million SWIFT transfer to Sri Lanka. Deutsche Bank routing staff caught the typo, queried Bangladesh Bank, and triggered a freeze that saved over $850 million."
+        },
+        {
+          "q": "How much money was actually stolen from Bangladesh Bank?",
+          "a": "Attackers attempted to steal $951 million across 35 transfers; $81 million cleared into Manila accounts (only ~$15M–$18M was later recovered), while more than $850 million was blocked."
+        },
+        {
+          "q": "Why did Bangladesh Bank not notice the fake SWIFT wires immediately?",
+          "a": "The attackers deployed custom malware that sabotaged the bank’s automated thermal printer used to print SWIFT confirmation slips, and timed the heist for Bangladesh’s Friday–Saturday weekend."
+        }
+      ]
+    },
+    {
+      "slug": "google-facebook-122m-fake-invoice",
+      "url": "https://ledgerzero.web.app/scale/google-facebook-122m-fake-invoice.html",
+      "headline": "How One Man Scammed Google & Facebook Out of $122 Million With Fake Invoices",
+      "directAnswer": "Between 2013 and 2015, Lithuanian citizen Evaldas Rimasauskas stole over $122 million from Google (~$23M) and Facebook (~$99M) without using malware or hacking a single server. He registered a shell company in Latvia named \"Quanta Computer Inc.\" to mirror real Taiwanese hardware supplier Quanta Computer, then emailed forged PDF invoices, contracts, and executive signatures directing accounts-payable wires to his offshore accounts.",
+      "landmark": "$23M from Google + $99M from Facebook (2013–2015) · Zero malware used",
+      "sources": "U.S. Department of Justice / Southern District of New York (SDNY) press releases (March 2019 guilty plea & December 2019 sentencing of Evaldas Rimasauskas).",
+      "faqs": [
+        {
+          "q": "How did Evaldas Rimasauskas trick Google and Facebook into paying $122 million?",
+          "a": "He registered a Latvian company with the exact same name as their legitimate Asian hardware vendor (Quanta Computer), opened bank accounts in Latvia and Cyprus, and emailed convincing fake invoices and forged executive letters that bypassed accounts-payable callback verification."
+        },
+        {
+          "q": "Did Google and Facebook recover the $122 million from the fake invoice scam?",
+          "a": "Yes — both companies stated they recovered the bulk of the stolen funds through international bank freezes and asset forfeiture, while Rimasauskas was sentenced to 5 years in U.S. federal prison and ordered to forfeit $49.7 million."
+        },
+        {
+          "q": "What single control stops vendor bank-change invoice fraud?",
+          "a": "Mandatory out-of-band voice callback to a previously verified phone number on file (never the number printed on the new invoice or email) before changing any supplier bank routing details."
+        }
+      ]
+    },
+    {
+      "slug": "25m-deepfake-cfo-video-call",
+      "url": "https://ledgerzero.web.app/scale/25m-deepfake-cfo-video-call.html",
+      "headline": "The $25.6 Million Deepfake Video Call Heist: Every Coworker on Screen Was AI",
+      "directAnswer": "In early 2024, a finance employee at engineering firm Arup in Hong Kong received a suspicious email supposedly from the UK-based CFO requesting a confidential acquisition transfer. Skeptical of phishing, he joined a multi-person video conference with the CFO and several London colleagues — not realizing every single other person on screen was an AI deepfake cloned from public executive videos — and wired HK$200 million ($25.6 million) across 15 transfers.",
+      "landmark": "HK$200M ($25.6M) · 15 transfers · Multi-person AI video call clone",
+      "sources": "Hong Kong Police Force Cyber Security and Technology Crime Bureau briefing (February 2024) and Arup official public confirmation (May 2024).",
+      "faqs": [
+        {
+          "q": "How did scammers pull off the $25.6 million Arup deepfake video call?",
+          "a": "Attackers scraped publicly available video and audio of Arup’s UK CFO and other employees, generated realistic deepfake participants for a group video conference, and used the familiar faces and voices to overcome the finance worker’s initial phishing suspicion."
+        },
+        {
+          "q": "How many wires were sent in the $25.6M Hong Kong deepfake scam?",
+          "a": "The employee executed 15 separate wire transfers totaling HK$200 million (~$25.6 million USD) into five local Hong Kong bank accounts over roughly a week before checking with head office."
+        },
+        {
+          "q": "How can companies prevent deepfake CFO wire fraud?",
+          "a": "Never rely on live video or voice alone to authorize high-value wires: require dual-approval treasury portals plus an independent callback using a pre-saved directory number or physical hardware key."
+        }
+      ]
+    },
+    {
+      "slug": "knight-capital-460m-45-minutes",
+      "url": "https://ledgerzero.web.app/scale/knight-capital-460m-45-minutes.html",
+      "headline": "How 1 Missed Server Wiped Out Knight Capital ($460 Million in 45 Minutes)",
+      "directAnswer": "On August 1, 2012, Wall Street market maker Knight Capital manually deployed new NYSE trading software to 7 of its 8 SMARS servers — accidentally skipping Server #8. At the 9:30 AM open, a repurposed software flag woke up dead 2003 \"Power Peg\" test code on Server #8 with its share-limit check disabled, firing 4 million erroneous trades (~397M shares across 154 stocks) and burning over $460 million pre-tax in 45 minutes.",
+      "landmark": "7 of 8 servers updated · 4M trades · $10.2M burned every minute",
+      "sources": "U.S. Securities and Exchange Commission (SEC) Administrative Proceeding Order (October 16, 2013, File No. 3-15570, Exchange Act Release No. 70694).",
+      "faqs": [
+        {
+          "q": "How much money did Knight Capital lose in 45 minutes?",
+          "a": "Over $460 million pre-tax ($440M+ originally reported, confirmed at over $460 million pre-tax in the SEC’s October 2013 order) — burning roughly $10.2 million every single minute."
+        },
+        {
+          "q": "What software bug caused the Knight Capital disaster?",
+          "a": "An engineer manually copied new Retail Liquidity Program (RLP) code to only 7 of 8 production servers. On the un-updated 8th server, the repurposed RLP flag activated legacy 2003 \"Power Peg\" code whose cumulative-share stop limit had been removed in 2005."
+        },
+        {
+          "q": "What happened to Knight Capital after August 1, 2012?",
+          "a": "Knight Capital’s stock fell ~75% in two days, an emergency $400 million investor rescue wiped out ~73% of existing shareholder equity, the SEC fined Knight $12 million, and Getco acquired the firm in December 2012 (forming KCG)."
+        }
+      ]
+    },
+    {
+      "slug": "chase-infinite-money-glitch-lawsuit",
+      "url": "https://ledgerzero.web.app/scale/chase-infinite-money-glitch-lawsuit.html",
+      "headline": "The Viral Chase Bank \"Infinite Money Glitch\": Check Fraud & -$290,939 Lawsuits",
+      "directAnswer": "In late August 2024, a brief JPMorgan Chase ATM software bug granted instant provisional funds for large deposited checks before they cleared. Viral TikTok clips framed it as an \"infinite money glitch,\" but it was textbook check fraud: once the forged checks bounced, balances flipped deeply negative — including one Houston customer who withdrew $290,939 against a fake $335,000 check and was sued by Chase in federal court alongside three other defendants totaling $661,710.",
+      "landmark": "$335K fake check → -$290,939 negative balance · $661,710 in federal suits",
+      "sources": "JPMorgan Chase Bank, N.A. federal civil complaints filed October 28, 2024 in U.S. District Courts for the Southern District of Texas, Southern District of Florida, and Central District of California.",
+      "faqs": [
+        {
+          "q": "Was the 2024 Chase Bank \"infinite money glitch\" actually free money?",
+          "a": "No. Under U.S. banking law (Regulation CC provisional credit), funds marked \"available to withdraw\" have NOT cleared yet. Depositing a counterfeit check and withdrawing the funds is felony check fraud, and the depositor owes every cent back when the check bounces."
+        },
+        {
+          "q": "What happened to people who used the Chase ATM check glitch?",
+          "a": "Chase reversed the bounced deposits (leaving massive negative balances), froze and flagged accounts, and filed federal civil lawsuits across Houston, Miami, and Los Angeles seeking $661,710+ in principal, interest, and attorneys’ fees, while also referring severe cases to law enforcement."
+        },
+        {
+          "q": "How much was the largest single Chase glitch lawsuit?",
+          "a": "In the Southern District of Texas (Houston), Chase sued one account holder for $290,939.47 after a counterfeit $335,000 check was deposited and withdrawn before reversal."
+        }
+      ]
+    },
+    {
+      "slug": "625m-ronin-linkedin-job-pdf",
+      "url": "https://ledgerzero.web.app/scale/625m-ronin-linkedin-job-pdf.html",
+      "headline": "How One Fake LinkedIn Job Offer PDF Triggered the $625 Million Ronin Hack",
+      "directAnswer": "In March 2022, hackers posing as recruiters on LinkedIn put a senior engineer at Sky Mavis (creator of Axie Infinity) through multiple convincing interview rounds before sending a trojanized job offer PDF. Hidden spyware stole 4 of 9 Ronin Bridge validator keys (5 needed), and attackers abused a forgotten November 2021 Axie DAO allowlist signature to grab the 5th — draining 173,600 ETH and 25.5M USDC (~$540M at theft, ~$625M when noticed 6 days later).",
+      "landmark": "173,600 ETH + 25.5M USDC · 5 of 9 validator keys · Undetected 6 days",
+      "sources": "FBI Press Release (April 14, 2022), U.S. Treasury OFAC sanctions list, Sky Mavis / Ronin Network Postmortem (March 2022), The Block investigation (July 2022), Chainalysis & Norway Økokrim seizure notices.",
+      "faqs": [
+        {
+          "q": "How did hackers steal $625 million from the Ronin Network?",
+          "a": "North Korea’s Lazarus Group ran a fake LinkedIn recruiting campaign targeting Sky Mavis staff, compromised an engineer via a poisoned job-offer PDF to seize 4 Sky Mavis validator keys, and exploited an unrevoked 2021 Axie DAO gas-free RPC permission to forge the 5th required signature."
+        },
+        {
+          "q": "Why did nobody notice the $625 million Ronin hack for 6 days?",
+          "a": "The two drain transactions happened on March 23, 2022 without real-time treasury anomaly alerts; the breach was only discovered six days later (March 29) when a user reported being unable to withdraw 5,000 ETH."
+        },
+        {
+          "q": "Who was behind the Axie Infinity Ronin bridge heist?",
+          "a": "On April 14, 2022, the FBI officially attributed the theft to the Lazarus Group and APT38, state-sponsored cyber actors linked to North Korea."
+        }
+      ]
+    },
+    {
+      "slug": "citibank-900m-accidental-wire",
+      "url": "https://ledgerzero.web.app/scale/citibank-900m-accidental-wire.html",
+      "headline": "How 2 Missed Checkboxes Wired $894 Million by Mistake (Citibank vs Revlon)",
+      "directAnswer": "On August 11, 2020, Citibank intended to wire $7.8 million in Revlon loan interest, but operations staff checked only 1 of 3 Oracle Flexcube override boxes (\"PRINCIPAL\" checked; \"FRONT\" and \"FUND\" left unchecked). Three reviewers (\"six-eyes\") approved it with zero warnings, wiring $893,944,008.52 of Citibank’s own money three years early. Holdout hedge funds kept $501 million and initially WON in federal court (Feb 2021) under New York’s discharge-for-value rule — before the 2nd Circuit reversed 19 months later (Sep 2022) because Revlon’s distressed debt traded at ~25 cents on the dollar.",
+      "landmark": "$7.8M intended → $893.94M wired · $501M held 19 months · Revlon Clauses",
+      "sources": "In re Citibank August 11, 2020 Wire Transfers — U.S. District Court S.D.N.Y. (Judge Jesse M. Furman, Feb 16, 2021) and U.S. Court of Appeals for the Second Circuit (Sep 8, 2022); LSTA Erroneous Payment Clause guidance.",
+      "faqs": [
+        {
+          "q": "Why did Citibank accidentally wire $894 million to Revlon lenders?",
+          "a": "To send only $7.8M of interest in Oracle Flexcube, staff had to check three override boxes (\"PRINCIPAL\", \"FRONT\", and \"FUND\") to route principal to an internal wash account. They checked only \"PRINCIPAL,\" sending the full $893.94M payoff externally."
+        },
+        {
+          "q": "Did the Revlon hedge funds get to keep Citibank’s $501 million?",
+          "a": "Initially yes — in February 2021 a federal district judge ruled they could keep it under New York’s discharge-for-value rule. However, in September 2022 the Second Circuit Court of Appeals overturned the ruling and ordered the funds returned because Revlon’s distressed debt was trading at ~25 cents on the dollar, making an unannounced full payoff an obvious mistake."
+        },
+        {
+          "q": "What is a \"Revlon Clause\" in Wall Street lending?",
+          "a": "Following the Citibank error, the Loan Syndications and Trading Association (LSTA) introduced standardized \"erroneous payment\" (\"Revlon\") clauses in syndicated loan agreements legally obligating lenders to return mistaken administrative-agent wires."
+        }
+      ]
+    },
+    {
+      "slug": "spend-1-dollar-per-second",
+      "url": "https://ledgerzero.web.app/scale/spend-1-dollar-per-second.html",
+      "headline": "How Long Does $1 Million, $1 Billion & $1 Trillion Last at $1 Per Second?",
+      "directAnswer": "Spending $1 every single second (24/7 with zero sleep) reveals the mind-bending gap between large numbers: $1 million runs out in just 11.6 days, $1 billion lasts 31.7 years (back to 1995 — anyone under 31 has not lived 1 billion seconds), $1 trillion lasts 31,689 years (back to Ice Age woolly mammoths), $1 quadrillion takes 31.69 million years, and $1 quintillion lasts 31.69 billion years — 2.3× the entire 13.79-billion-year age of the universe. Spending $1/sec since the Big Bang totals ~$435 quadrillion — not even half of one quintillion.",
+      "landmark": "$1M = 11.6 days · $1B = 31.7 yrs · $1T = 31,689 yrs · Big Bang = $435Q",
+      "sources": "Mean Gregorian year (365.2425 days = 31,556,952 seconds), Planck Collaboration cosmic age (13.787 ± 0.020 billion years = 4.351 × 10^17 seconds), Chicxulub extinction benchmark (66.0 Ma).",
+      "faqs": [
+        {
+          "q": "How long is 1 million seconds vs 1 billion seconds vs 1 trillion seconds?",
+          "a": "1 million seconds is 11.57 days, 1 billion seconds is 31.69 years, and 1 trillion seconds is 31,689 years — demonstrating why every 1,000× jump breaks human intuition."
+        },
+        {
+          "q": "How much money would you spend at $1 per second since the Big Bang?",
+          "a": "Across the universe’s 13.787-billion-year age (~4.351 × 10^17 seconds), spending $1 every second totals roughly $435.1 quadrillion — still less than half of $1 quintillion ($1,000 quadrillion)."
+        },
+        {
+          "q": "How old are you when you have lived 1 billion seconds?",
+          "a": "You turn 1 billion seconds old at roughly 31 years and 8 months old (1,000,000,000 ÷ 31,556,952 = 31.689 years)."
+        }
+      ]
+    },
+    {
+      "slug": "10000-per-hour-since-pyramids",
+      "url": "https://ledgerzero.web.app/scale/10000-per-hour-since-pyramids.html",
+      "headline": "Earning $10,000/Hour Since the Pyramids Still Can’t Pay 1% of the U.S. Debt",
+      "directAnswer": "If you earned $10,000 every single hour — 24/7, tax-free — since the Great Pyramid of Giza was completed (~2560 BC to 2026 AD, 4,585 years), you would accumulate $401.9 billion ($87.66 million per year). That covers barely 0.99% of the $40.71 trillion U.S. gross federal debt. Paying it off at 0% interest would take 464,417 years (before Homo sapiens existed), and actual FY2026 Treasury interest (~$1.36T/yr = ~$155M/hour) grows 15,500× faster than your wage.",
+      "landmark": "4,585 yrs nonstop = $402B (0.99% of $40.7T debt) · Interest adds $155M/hr",
+      "sources": "U.S. Treasury Fiscal Data (Debt to the Penny, Nov 2026: $40.710T; FY2026 Gross Interest Expense ~$1.36T/yr), U.S. BLS median annual salary (~$65,000), mean Gregorian year (8,765.82 hours).",
+      "faqs": [
+        {
+          "q": "How much would you make earning $10,000 an hour 24/7 since the Great Pyramid?",
+          "a": "Over 4,585 years (2560 BC to 2026 AD, accounting for no Year 0), $10,000/hour nonstop equals $87.66 million per year or $401.91 billion total — less than 1% (0.99%) of the $40.71 trillion U.S. national debt."
+        },
+        {
+          "q": "How fast does interest on the U.S. national debt grow per hour?",
+          "a": "At FY2026 gross interest expense of roughly $1.36 trillion per year, U.S. federal debt interest accrues at approximately $155 million per hour — or ~$43,100 every single second."
+        },
+        {
+          "q": "How many years at $10,000/hour would it take to reach $40.7 trillion at 0% interest?",
+          "a": "Approximately 464,417 years of continuous 24/7 work with zero taxes or spending — roughly 164,000 years longer than modern Homo sapiens have existed."
+        }
+      ]
+    },
+    {
+      "slug": "billionaire-receipt-410k-house",
+      "url": "https://ledgerzero.web.app/scale/billionaire-receipt-410k-house.html",
+      "headline": "A Billionaire’s Receipt: What a $410,000 House Feels Like to a $216B Fortune",
+      "directAnswer": "Comparing the U.S. median household net worth ($215,900, Federal Reserve 2025 SCF) to a $215.9 billion centibillionaire fortune produces an exact 1,000,000:1 wealth ratio. Proportionally on a billionaire’s receipt, a $50,000 new car feels like 1 nickel ($0.05), a $410,000 median U.S. house feels like 41 cents ($0.41), an $80 million Gulfstream G700 feels like an $80 dinner, and a $500 million superyacht feels like a $500 TV. At late-2026’s ~$850B #1 peak (3.94M:1), that house drops to 1 dime ($0.10) and a 40-year career ($2.60M) prints as 66 cents.",
+      "landmark": "$50K car = 5¢ · $410K home = 41¢ · $80M jet = $80 · 40-yr career = 66¢ at $850B",
+      "sources": "U.S. Federal Reserve 2025 Survey of Consumer Finances (released Oct 2026: real median U.S. household net worth = $215,900), U.S. Census/FRED 2026 median new home ($410,000), KBB 2026 new car ($50,000), U.S. BLS Q2 2026 median weekly earnings ($1,251 × 52 × 40 yrs = $2.602M), Forbes/Bloomberg Nov 2026 billionaire tracker.",
+      "faqs": [
+        {
+          "q": "What does buying a $410,000 house feel like proportionally to a billionaire?",
+          "a": "Compared against the $215,900 median U.S. household net worth (1,000,000:1 ratio for a $215.9B fortune), a $410,000 house equals 41 cents ($0.41). Scaled to an $850B fortune (~3.94M:1), it equals just 10 cents (1 dime)."
+        },
+        {
+          "q": "What does an $80 million private jet feel like to a $216B centibillionaire?",
+          "a": "At a 1,000,000:1 net-worth ratio, an $80 million Gulfstream G700 represents the same share of net worth as an $80 dinner does to a median U.S. household."
+        },
+        {
+          "q": "How is the billionaire receipt ratio calculated fairly?",
+          "a": "It compares total net worth to total net worth (assets minus liabilities, not liquid cash), dividing a billionaire’s fortune by the Federal Reserve’s official median U.S. household net worth ($215,900)."
+        }
+      ]
+    },
+    {
+      "slug": "1200-years-british-pound",
+      "url": "https://ledgerzero.web.app/scale/1200-years-british-pound.html",
+      "headline": "1,200 Years of the British Pound: From 15 Cows to Less Than 1 Gram of Silver",
+      "directAnswer": "In 10th-century England, £1 was a physical 350-gram Tower pound of sterling silver (240 pennies) that bought roughly 15 cows. Today, £1 buys just 0.99 grams of sterling silver (-99.7%) — barely a loaf of bread — after centuries of royal debasement and -98.7% CPI inflation since 1926. Yet keeping the physical 350g silver bar wouldn’t have saved you either: at late-2026 silver spot (£34/ozt), the whole bar is worth £354 (barely 1/6th of one £2,200 modern UK cow, down -98.9% against 15 cows), whereas UK equities compounded ~5.0%/yr above inflation over the last century (131× real).",
+      "landmark": "350g silver (15 cows) → 0.99g sterling (-99.7%) · Even holding silver lost -98.9% vs cows",
+      "sources": "Bank of England Museum & King Æthelstan 10th-century law code (350g Tower pound = 240 silver pennies ≈ 15 cows), 1816 Great Recoinage (113.1g), BoE/ONS UK CPI 1926–2026 (-98.7%), AHDB 2025–2026 UK dairy cow auction average (~£2,200), late-2026 silver spot (~£34/ozt), Barclays Equity Gilt Study (~5.0%/yr real UK equities).",
+      "faqs": [
+        {
+          "q": "Why is the British currency called the \"pound sterling\"?",
+          "a": "Because in Anglo-Saxon England, £1 literally equaled one physical Tower pound (~350 grams) of sterling silver struck into 240 silver pennies — enough to buy roughly 15 cows."
+        },
+        {
+          "q": "Would keeping a medieval 350-gram silver bar have preserved your wealth?",
+          "a": "It beat paper cash by 354×, but still failed badly against real goods: at ~£34/ozt, 350g of sterling silver is worth ~£354 — barely one-sixth of a single ~£2,200 modern UK cow (-98.9% against the original 15 cows) because silver produces zero yield and global mining expanded supply."
+        },
+        {
+          "q": "How much purchasing power did major paper currencies lose over the past century?",
+          "a": "Official CPI records show the British pound lost ~98.7% (1926–2026, BoE/ONS), the U.S. dollar lost ~94.8% (1926–2026, BLS), the Indian rupee lost ~99.1% (1958–2026, OECD), and the Japanese yen lost ~99.9% (1926–2026, BoJ/MIC)."
+        }
+      ]
+    }
+  ],
+  "scaleGuides": [
+    {
+      "slug": "100-thousand-dollars",
+      "url": "https://ledgerzero.web.app/scale/100-thousand-dollars.html",
+      "usd": 100000,
+      "headline": "How Tall Is $100,000 Stacked in $100 Bills?",
+      "landmark": "10.9 cm (about the height of a soda can)",
+      "context": "A stack of $100,000 in crisp $100 bills fits easily inside a jacket pocket or small shoebox—just 1,000 notes weighing exactly 1 kilogram (2.2 lbs)."
+    },
+    {
+      "slug": "1-million-dollars",
+      "url": "https://ledgerzero.web.app/scale/1-million-dollars.html",
+      "usd": 1000000,
+      "headline": "How Tall Is $1 Million Stacked in $100 Bills?",
+      "landmark": "1.09 meters (3.58 feet — waist-high)",
+      "context": "Contrary to movie briefcases packed to the brim, $1 million in $100 bills is only 10,000 notes stacked waist-high (1.09 m) and weighs exactly 10 kg (22.05 lbs)."
+    },
+    {
+      "slug": "10-million-dollars",
+      "url": "https://ledgerzero.web.app/scale/10-million-dollars.html",
+      "usd": 10000000,
+      "headline": "How Tall Is $10 Million Stacked in $100 Bills?",
+      "landmark": "10.92 meters (a 3-story building)",
+      "context": "$10 million in $100 bills requires 100,000 Federal Reserve notes, standing 35.8 feet tall and weighing 100 kilograms (220.5 lbs)."
+    },
+    {
+      "slug": "100-million-dollars",
+      "url": "https://ledgerzero.web.app/scale/100-million-dollars.html",
+      "usd": 100000000,
+      "headline": "How Tall Is $100 Million Stacked in $100 Bills?",
+      "landmark": "109.2 meters (taller than the Statue of Liberty)",
+      "context": "One million $100 bills stacked flat reach 358 feet into the sky—higher than the 93-meter Statue of Liberty—and weigh 1 metric ton (2,205 lbs)."
+    },
+    {
+      "slug": "951-million-bangladesh-heist",
+      "url": "https://ledgerzero.web.app/scale/951-million-bangladesh-heist.html",
+      "usd": 951000000,
+      "headline": "How Tall Is the $951 Million Bangladesh Bank Heist in $100 Bills?",
+      "landmark": "1.04 kilometers (1.25× taller than the Burj Khalifa)",
+      "context": "In February 2016, hackers attempted to steal $951 million via fraudulent SWIFT wire orders. Stacked in $100 bills, that loot would stand 1,038.7 meters tall and weigh 9.51 metric tons—until one misspelled word (\"Shalika Fandation\") froze $850M+."
+    },
+    {
+      "slug": "1-billion-dollars",
+      "url": "https://ledgerzero.web.app/scale/1-billion-dollars.html",
+      "usd": 1000000000,
+      "headline": "How Tall Is $1 Billion Stacked in $100 Bills?",
+      "landmark": "1.092 kilometers (1.32× taller than the 828m Burj Khalifa)",
+      "context": "The jump from $1 million to $1 billion breaks human intuition: $1 million is waist-high (1.09 m), while $1 billion requires 10,000,000 bills reaching 1,092 meters—towering past Dubai’s Burj Khalifa—and weighing 10 metric tons."
+    },
+    {
+      "slug": "10-billion-dollars",
+      "url": "https://ledgerzero.web.app/scale/10-billion-dollars.html",
+      "usd": 10000000000,
+      "headline": "How Tall Is $10 Billion Stacked in $100 Bills?",
+      "landmark": "10.92 kilometers (past Mount Everest & commercial jet altitude)",
+      "context": "$10 billion in $100 bills stacks 10.92 km high (35,833 feet)—piercing above the 8.85 km summit of Mount Everest right into commercial jetliner cruising altitude, weighing 100 metric tons."
+    },
+    {
+      "slug": "elon-musk-net-worth",
+      "url": "https://ledgerzero.web.app/scale/elon-musk-net-worth.html",
+      "usd": 300000000000,
+      "headline": "How Tall Is $300 Billion (Elon Musk Net Worth Scale) in $100 Bills?",
+      "landmark": "327.7 kilometers (3.3× past the Kármán Line into outer space)",
+      "context": "A ~$300 billion billionaire fortune equals 3 billion $100 bills—forming a tower 327.7 kilometers (203.6 miles) tall in low-Earth orbit, weighing 3,000 metric tons."
+    },
+    {
+      "slug": "1-trillion-dollars",
+      "url": "https://ledgerzero.web.app/scale/1-trillion-dollars.html",
+      "usd": 1000000000000,
+      "headline": "How Tall Is $1 Trillion Stacked in $100 Bills?",
+      "landmark": "1,092.2 kilometers (2.68× higher than the International Space Station)",
+      "context": "Ten billion $100 bills stacked flat reach 1,092.2 km (678.7 miles) into deep space—nearly 2.7× higher than the International Space Station orbiting at 408 km—and weigh 10,000 metric tons (roughly the mass of the Eiffel Tower)."
+    },
+    {
+      "slug": "us-national-debt-38-trillion",
+      "url": "https://ledgerzero.web.app/scale/us-national-debt-38-trillion.html",
+      "usd": 38000000000000,
+      "headline": "How Tall Is the $38 Trillion U.S. National Debt Stacked in $100 Bills?",
+      "landmark": "41,504 kilometers (25,789 miles — laps Earth’s equator with 888 miles to spare)",
+      "context": "Using official U.S. BEP $100 bill thickness (0.10922 mm), a $38 trillion U.S. national debt requires 380 billion notes stretching 41,504 km (25,789 miles) — 103.6% of Earth’s 24,901-mile equator, growing nearly 4 miles (~6 km) longer every single day."
+    },
+    {
+      "slug": "us-national-debt-36-trillion",
+      "url": "https://ledgerzero.web.app/scale/us-national-debt-36-trillion.html",
+      "usd": 36000000000000,
+      "headline": "How Tall Is the $36 Trillion U.S. National Debt in $100 Bills?",
+      "landmark": "39,319 kilometers (higher than geostationary satellites & 10.2% to the Moon)",
+      "context": "At $36+ trillion, the U.S. national debt requires 360 billion $100 bills—stretching 39,319 km (24,432 miles) into space, past GPS and geostationary orbit (35,786 km), and weighing 360,000 metric tons."
+    },
+    {
+      "slug": "1-million-vs-1-billion",
+      "url": "https://ledgerzero.web.app/scale/1-million-vs-1-billion.html",
+      "usd": 1000000000,
+      "headline": "$1 Million vs $1 Billion: How Big Is the Difference in $100 Bills & Time?",
+      "landmark": "1.09 meters (waist-high) vs 1.092 kilometers (1.32× Burj Khalifa)",
+      "context": "A billion is 1,000 times a million: in seconds, 1 million seconds is 11.5 days while 1 billion seconds is 31.7 years. In $100 bills, $1 million stands waist-high (1.09 m, 10 kg) while $1 billion towers 1,092 meters into the sky—higher than Dubai’s Burj Khalifa—and weighs 10 metric tons."
+    },
+    {
+      "slug": "1-billion-vs-1-trillion",
+      "url": "https://ledgerzero.web.app/scale/1-billion-vs-1-trillion.html",
+      "usd": 1000000000000,
+      "headline": "$1 Billion vs $1 Trillion: Visual Comparison in $100 Bills & Seconds",
+      "landmark": "1.092 km (Burj Khalifa) vs 1,092 km (2.68× Space Station)",
+      "context": "In time, 1 billion seconds is 31.7 years, whereas 1 trillion seconds is 31,709 years—back to the Ice Age. Stacked in $100 bills, $1 billion reaches 1.09 km (10 tons), while $1 trillion blasts 1,092 km into deep space (2.7× past the International Space Station, weighing 10,000 metric tons)."
+    },
+    {
+      "slug": "50-million-dollars",
+      "url": "https://ledgerzero.web.app/scale/50-million-dollars.html",
+      "usd": 50000000,
+      "headline": "How Tall Is $50 Million Stacked in $100 Bills?",
+      "landmark": "54.6 meters (16-story building / Leaning Tower of Pisa)",
+      "context": "Half a million $100 bills stacked flat reach 54.6 meters (179 feet)—roughly the height of the Leaning Tower of Pisa—and weigh 500 kilograms (1,102 lbs)."
+    },
+    {
+      "slug": "100-billion-dollars",
+      "url": "https://ledgerzero.web.app/scale/100-billion-dollars.html",
+      "usd": 100000000000,
+      "headline": "How Tall Is $100 Billion Stacked in $100 Bills?",
+      "landmark": "109.2 kilometers (past the 100 km Kármán Line into outer space)",
+      "context": "One billion $100 bills stacked flat reach 109.2 km (67.9 miles) straight up—crossing the official 100 km Kármán Line boundary of outer space—and weigh 1,000 metric tons."
+    },
+    {
+      "slug": "200-billion-dollars",
+      "url": "https://ledgerzero.web.app/scale/200-billion-dollars.html",
+      "usd": 200000000000,
+      "headline": "How Tall Is $200 Billion Stacked in $100 Bills?",
+      "landmark": "218.4 kilometers (low-Earth orbital altitude)",
+      "context": "Two billion $100 bills form a vertical tower 218.4 kilometers (135.7 miles) tall in low-Earth orbit—more than double the edge of space—and weigh 2,000 metric tons."
+    }
+  ],
+  "dossiers": [
+    {
+      "episodeId": "scale20-gold-in-old-phones",
+      "caseNumber": "SCALE #20",
+      "title": "1 Tonne of Old Phones vs 1 Tonne of Gold Ore",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale20-gold-in-old-phones.html",
+      "youtubeUrl": null,
+      "summary": "One metric tonne of discarded smartphones (5,500 devices at ~182g each, 34 mg/phone per EPA/UNU estimates) holds 187 grams of gold (~$21,500 at $115/g 2026 spot) — 37× richer than a metric tonne of high-grade gold ore averaging 5 grams ($575). Yet most dead phones sit in drawers because of real-world unit economics: a single phone holds 34 mg of gold ($3.91), while single-unit shipping (~$5) plus acid refining (~$5) costs ~$10 — a ~$6 net loss. Bulk drop-boxes and industrial smelting slash both costs, but after hazmat lithium-ion battery removal and teardown, recyclers still clear only roughly ~$1–$2 per phone — a thin margin too small to pay consumers to wipe their data and turn in a phone. Only massive civic donation drives bridge that gap, like Japan's Tokyo 2020 Medal Project hitting 32 kg of gold to gold-plate every Tokyo Olympic gold medal. Globally, the UN E-Waste Monitor 2024 reports ~260 metric tonnes of gold (~$30B at $115/g) tossed across 62Mt of all electronics yearly, with 78% outside formal recycling.",
+      "sources": "All figures reconciled cleanly to a single dated $115/g (2026 spot, ~$3,577/ozt) benchmark and consistent metric tonne (1,000 kg) units: (1) World Gold Council high-grade underground commercial ore (5 g/t = $575/t). (2) US EPA / UNU smartphone assay (34 mg / 0.034 g gold per phone × 5,500 phones at ~181.8g/device = 187.0 g/t = $21,505 ≈ ~$21,500/t = 37.4× ore; 1 phone = $3.91). (3) Single-device vs realistic industrial bulk unit economics: ~$5 individual shipping + ~$5 single-unit refining ≈ ~$10 (-$6 loss, est.) vs bulk drop-boxes + mandatory hazmat Li-ion battery removal + industrial smelting (~$2.50 est. -> thin ~$1–$2 recycler margin per phone, leaving $0 consumer payout to overcome data-wipe friction). (4) Tokyo 2020 Organizing Committee official final Medal Project report (civic donation drive across 1,621 municipalities & retail drop-boxes collecting 6.21M phones + 78,985 tonnes of mixed electronics to hit its 32 kg gold-plating target for every Tokyo Olympic & Paralympic gold medal). (5) UN Global E-Waste Monitor 2024 (UNITAR/ITU: 62Mt all global electronics containing ~260 metric tonnes of gold = $29.9B ≈ ~$30B re-valued at $115/g; 22.3% formally collected & recycled -> ~78% outside formal recycling)."
+    },
+    {
+      "episodeId": "scale19-smartphone-cost-breakdown",
+      "caseNumber": "SCALE #19",
+      "title": "Why One $400 iPhone Storage Tap Earns 75% Margin",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale19-smartphone-cost-breakdown.html",
+      "youtubeUrl": null,
+      "summary": "One tap from 256GB ($1,199) to 1TB ($1,599) on an iPhone 16 Pro Max generates roughly two-thirds the gross profit (~$300) of building and shipping the entire $1,199 base phone (~$441), at double the incremental gross margin (~75% vs ~37% Apple FY25 Products benchmark). Per TD Cowen's 256GB teardown, parts and assembly cost ~$485 (OLED screen ~$80, triple cameras ~$80, 3nm A18 Pro processor ~$45, plus memory, battery, body & assembly ~$280). Using Apple's audited FY25 Form 10-K 36.8% Products gross margin as a benchmark, the $1,199 base phone clears ~$441 gross profit before R&D, stores, and taxes. Upgrading to 1TB adds +$400 using roughly ~$45 of extra bulk OEM NAND flash (~$15 256GB vs ~$60 1TB at ~$0.06/GB); even after deducting ~$55 for payment fees, channel share, and higher-tier warranty reserves on the same burdened basis, one click clears ~$300 (~75% gross margin). Refuse to pay upfront, and you funnel into Apple Services / iCloud+ at 75.4% gross margin (FY25 10-K) forever.",
+      "sources": "TD Cowen hardware Bill of Materials (BOM) teardown estimate for iPhone 16 Pro Max 256GB ($1,199 retail vs ~$485 total parts + assembly BOM: OLED display ~$80, rear triple camera array ~$80, A18 Pro 3nm processor ~$45, plus 256GB NAND flash ~$15, DRAM, titanium chassis, battery, 5G modem, sensors & assembly ~$265 = ~$280 rest). Apple FY2025 Form 10-K audited segment financials: Products net sales $307.0B, Products gross margin $112.9B = 36.8% (~37% benchmark, or ~$441 gross profit on $1,199 before R&D, SG&A & taxes); Services net sales $109.2B, Services gross margin $82.3B = 75.4%. Storage upgrade pricing: 256GB ($1,199) to 1TB ($1,599) = +$400 for +768GB incremental bulk OEM NAND (~$45 wholesale delta at ~$0.06/GB); after ~$55 (~14%) estimated payment fees, channel share & 1TB warranty reserves on a consistent burdened basis, incremental gross profit is ~$300 (~75% gross margin)."
+    },
+    {
+      "episodeId": "scale18-gold-vs-diamond-resale",
+      "caseNumber": "SCALE #18",
+      "title": "$10,000 Gold vs $10,000 Diamond: Sell Both 5 Min Later",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale18-gold-vs-diamond-resale.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/6oS1Cu4e6CU",
+      "summary": "Sell $10,000 of pure 24K gold bullion (2.75 troy oz / 85.5g at Sept 2025 ~$3,570/ozt spot ref) or a $10,000 mined retail diamond ring five minutes later — and watch roughly $6,000 disappear. Pure gold trades on a live global market, so a dealer pays back around $9,500 (~96.8% of spot, ~5% total round-trip spread). That mined diamond ring? Retail markups and no spot exchange slash your offer to roughly $4,000 (~40% back). Wait — spend that same $10,000 on the identical lab-grown ring ($1,500, setting included) with $8,500 still in your pocket. Factory supply crashed lab prices over 90% since 2018 (Edahn Golan / Tenoris data), so dealers offer almost zero for the stone — yet you still walk away with $8,500 and keep the ring, $4,500 ahead of the mined buyer.",
+      "sources": "Sept 2025 Reference Prices: 24K gold bullion spot ref ~$3,570/troy oz (ozt); buying $10,000 physical bullion (~2.75 ozt / 85.5g at ~1.9% ask premium) and selling immediately back to a dealer returns ~96.8% of spot (~$9,500 cash back, ~5% total round-trip spread). Mined retail solitaire diamond ring ($10,000): typical immediate walk-in cash buyback from dealers/jewelers runs ~25%-45% (~$4,000 cash back) due to retail markups and absence of a standardized public consumer spot exchange. Lab-grown solitaire diamond ring ($1,500 setting included, ~1-2ct equivalent, CVD/HPHT crystalline carbon, Mohs 10): wholesale lab diamond prices plunged 80%-96% between 2018 and 2025 (Edahn Golan / Tenoris data) due to scalable factory supply; dealers generally offer near-$0 cash buyback on lab stones (beyond minor gold/platinum band melt), yet spending ~$1,500 leaves $8,500 cash untouched — $4,500 ahead of the $10,000 mined buyer while you still keep the ring."
+    },
+    {
+      "episodeId": "scale17-100-quintillion-banknote",
+      "caseNumber": "SCALE #17",
+      "title": "The 100-Quintillion Banknote Worth 20 Cents",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale17-100-quintillion-banknote.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/TaJ6NybnGSI",
+      "summary": "On July 11, 1946, Hungary issued the highest-denomination banknote ever circulated in human history: the 100,000,000,000,000,000,000 (100 quintillion — 20 zeros) pengő bill ('100 millió b.-pengő'), worth only ~20 U.S. cents at launch — with six more zeros (1,000,000× face value) than Zimbabwe's famous 2009 Z$100 trillion note (14 zeros). At the peak of history's worst hyperinflation (Hanke–Krus #1 World Record), prices doubled every 15 hours (207% daily), turning a 1-pengő loaf into 256 pengő in just 5 days (8 doublings). Workers were paid twice daily and sprinted to buy food before sunset (losing 43% of value over 12 hours), while street sweepers brushed worthless bills into Budapest's gutters like leaves. Just 20 days later (July 31, 1946 — 32 doublings = 4.3 billion× collapse), all regular pengő cash left in Hungary combined totaled under one-tenth of one U.S. cent (under $0.001). The next morning (Aug 1, 1946), Hungary cut 29 zeros overnight — trading 400 octillion pengő (4×10^29) for 1 stable new forint.",
+      "sources": "Hanke & Krus World Hyperinflation Table (Cato Institute / Johns Hopkins): Hungary July 1946 #1 worst hyperinflation ever recorded — peak monthly inflation 4.19×10^16% (41.9 quadrillion %), daily inflation 207%, price doubling time 15.0 hours (V(t) = 2^(-t/15) -> 4h=83%, 8h=69%, 12h=57%; 5 days = 120h = 8 doublings -> 2^8 = 256× price increase). Hungarian National Bank (Magyar Nemzeti Bank) issued the 100 millió b.-pengő (100 million × 10^12 long-scale billió = 10^20 = 100,000,000,000,000,000,000 pengő, 20 zeros) on July 11, 1946, worth ~$0.20 USD at issue (6 more zeros / 1,000,000× nominal face value vs Reserve Bank of Zimbabwe's Jan 2009 Z$100 trillion / 10^14 note). Just 20 days later (July 31, 1946; 32 doublings ≈ 4.3×10^9 collapse), the combined purchasing power of all regular pengő paper currency circulating across Hungary (excluding indexed adópengő tax bills) totaled under $0.001 (<0.1¢). The next morning (Aug 1, 1946), Hungary replaced the pengő with the forint at 400,000,000,000,000,000,000,000,000,000 (4×10^29, 400 octillion) pengő = 1 forint (-29 zeros)."
+    },
+    {
+      "episodeId": "scale16-10-quintillion-asteroid",
+      "caseNumber": "SCALE #16",
+      "title": "Why Mining a $10 Quintillion Asteroid Loses Money",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale16-10-quintillion-asteroid.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/AWk1J6myGgk",
+      "summary": "Mining NASA's famous $10 quintillion ($10,000,000,000,000,000,000 — 19 zeros) asteroid 16 Psyche would actually lose money — even though viral headlines promise $1.2 billion for every human on Earth. NASA/ASU radar and density models show 16 Psyche isn't solid gold: it's 30%–60% iron and nickel mixed with 40%–70% silicate rock by volume (~50%+ metal by mass). Refined iron trades on Earth around ~$500 per metric ton (~50¢/kg), while hauling one ton back from the asteroid belt costs millions — negative profit on Ton #1. Even teleported free, 0.01% of its metal mass dumps over 400 years of Earth's metallic iron output (USGS ~1.6B t/yr Fe content) overnight, crashing spot prices straight into the floor. And $10 quintillion is roughly 78,000 times Earth's entire annual $128T economy (IMF 2026) — nobody could ever buy it. That's why NASA's 2029 orbiter brings back zero grams.",
+      "sources": "NASA Psyche Mission / Arizona State University (PI Dr. Lindy Elkins-Tanton): Asteroid 16 Psyche mean diameter ~222 km (~140 miles), mass ~2.29x10^19 kg (~23 quadrillion metric tons), estimated 30%–60% metal (iron-nickel) and 40%–70% silicate rock by volume (~50%+ metal by mass due to higher Fe-Ni density ~7.8 g/cm3 vs silicate ~3.3 g/cm3). Launched Oct 13, 2023, orbital arrival August 2029 (pure science orbiter, 0g returned). Viral $10 quintillion ($10^19, 19 zeros) ÷ 8.25B humans (UN 2026) = ~$1.21B/person; ÷ $128T world nominal GDP (IMF 2026 WEO) = ~78,125x. Refined terrestrial iron/steel trades ~$450–$550/metric ton (~50¢/kg; iron ore ~$100/t; nickel ~$15K–$18K/t) vs deep-space return costs of millions per ton (negative unit economics on Ton #1). Even teleported free, 0.01% of Psyche's metal mass (~1.1T metric tons at ~50% mass fraction, or ~690B tons even at conservative 30% floor) ÷ ~1.6B metric tons/yr global metallic iron content (USGS Mineral Commodity Summaries) = 430–680+ years (>400 years) of Earth's iron production at once."
+    },
+    {
+      "episodeId": "scale15-only-10-percent-is-cash",
+      "caseNumber": "SCALE #15",
+      "title": "Only 10% of U.S. Dollars Exist as Cash",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale15-only-10-percent-is-cash.html",
+      "youtubeUrl": null,
+      "summary": "If every American cashed out today, 90% wouldn't exist as paper — $21.04 trillion sits as digital bank balances and money funds, versus just $2.49 trillion in physical U.S. bills and coins worldwide ($23.53T total M2, Fed H.6 Oct 2026). Federal Reserve research (Ruth Judson) estimates over half of all U.S. cash (~$1.44T, ~6.1% of M2) — including nearly 80% of $100 bills — sits overseas, leaving roughly $1.05 trillion (~4.5% of M2, barely 5 cents per dollar) inside America. Banks invest deposits into loans, government bonds, and digital Fed reserves. When panicked depositors wire out all at once, banks must sell long-term bonds at a loss: on March 9, 2023, Silicon Valley Bank lost $42 billion in one day by phone, with $100 billion more queued by morning. Your balance is real. It's just a bet everyone won't tap withdraw at once.",
+      "sources": "Federal Reserve H.6 Money Stock Measures (Oct 2026): Seasonally Adjusted M2 = $23.5328T ($23.53T total = $21.0466T digital balances/deposits/retail MMFs [89.44%] + $2.4862T physical U.S. currency outside Treasury, Fed Banks & vaults [10.56%]). Overseas Cash: Federal Reserve Board research (Ruth Judson / IMF & Chicago Fed) estimates >50%–60% of total U.S. currency value (~$1.44T = 58% of cash = 6.1% of M2) and ~80% of $100 bills circulate abroad, leaving ~$1.05T (42% of cash = 4.5% of M2, roughly 5¢ per U.S.-held dollar) inside America. Exact reconciled M2 total: $21.04T (89.4%) + ~$1.44T (~6.1%) + ~$1.05T (~4.5%) = $23.53T (100.0%). SVB Digital Run: Federal Reserve Review of Supervision & Regulation of Silicon Valley Bank (April 2023) — rate-hike duration losses on long-term bonds + $42B wired out in one day (March 9, 2023) via phones/apps, with $100B more queued for March 10 before FDIC receivership."
+    },
+    {
+      "episodeId": "scale14-human-body-worth",
+      "caseNumber": "SCALE #14",
+      "title": "What 1 Human Body Is Worth: $130 of Atoms vs Reality",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale14-human-body-worth.html",
+      "youtubeUrl": null,
+      "summary": "Broken down into bulk raw elements, a 70 kg adult human body costs about $130 — roughly 42 liters of water (60% mass), 13 kg of carbon (18.5%), 1.0 kg of calcium, potassium, nitrogen, phosphorus, and 4.2 grams of iron (one small nail). Isolate those exact atoms in sealed lab vials, and pure reagent pricing (Royal Society of Chemistry estimate) passes $150K (1,150× raw cost). Look at working organs biology already built, and legal U.S. hospital transplant bills (Milliman 2025 Actuarial Report — procurement, surgery, and 180-day care, NOT illegal organ sale) reach $7.00 million across kidney ($447K), liver ($1.02M), allogeneic bone marrow ($1.26M), heart ($1.92M), and double lungs ($2.35M). Now try printing from scratch: at Twist Bioscience's commercial list rate of $0.07 per base pair, printing ONE full diploid 6-billion-base human genome costs $420,000,000 in raw unassembled DNA fragments (3.2 million × your raw atoms) — with zero living cells built. Every single second, your living body copies nearly 4 million new cells (~3.8M/sec, Sender & Milo 2021, Nature Medicine) — over $1.6 QUADRILLION per second of lab-priced DNA work, fueled by daily food and $130 of raw atoms.",
+      "sources": "Verified Scientific & Actuarial Sources: (1) Raw Bulk Elements of a 70 kg Reference Adult (Royal Society of Chemistry / ICRP Reference Man): ~$130 commodity bulk — ~42 L total body water (~60% mass), ~13 kg carbon (~18.5%), ~2.1 kg nitrogen, ~1.05 kg calcium, ~0.7 kg phosphorus, ~140 g potassium, 4.2 g iron (1 small nail), trace gold (<0.2 mg). Mass strictly conserved at 70 kg. (2) Pure Lab-Grade Isolated Elements (RSC reagent-vendor pricing estimate, ~$150K): ~1,150× raw bulk due to isolating reactive alkali metals & high-purity reagents. (3) Legal U.S. Hospital Transplant Billing (Milliman 2025 U.S. Organ & Tissue Transplants Report — legal medical billing for procurement, surgery, hospitalization & 180-day care; NOT organ sales): Kidney $447K + Liver $1.02M + Allogeneic Bone Marrow $1.26M + Heart $1.92M + Double Lung $2.35M = $7.00M reconciled displayed sum ($6.993M exact unrounded). (4) Commercial DNA Synthesis (Twist Bioscience Gene Fragments list rate $0.07/bp): 1 full diploid human somatic genome (~6,000,000,000 bp) × $0.07/bp = $420,000,000 in raw un-assembled DNA fragments (3.23 million × raw atoms; 1 haploid half-genome = 3B bp = $210M), with 0 living cells assembled. (5) Human Cell Turnover & Dollar-Scale Cash-Out (Sender & Milo, Nature Medicine 2021): ~30 trillion human cells running in parallel, replacing ~3.8 million cells per second (~330 billion/day). At $420M lab DNA synthesis per diploid genome copy, 3.8M/sec × $420M = ~$1.6 QUADRILLION/sec of lab-priced DNA replication — fueled by everyday metabolic calories (the price of lunch)."
+    },
+    {
+      "episodeId": "scale13-1200-years-british-pound",
+      "caseNumber": "SCALE #13",
+      "title": "1,200 Years of the British Pound: 15 Cows to 1 Gram of Silver",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale13-1200-years-british-pound.html",
+      "youtubeUrl": null,
+      "summary": "In 10th-century England, £1 was a physical 350-gram Tower pound of silver (240 pennies) — buying roughly 15 cows. Today, £1 buys just 0.99 grams of 92.5% sterling silver (-99.7%), barely a loaf of bread. Monarchs debased two-thirds of its silver weight (down to 113 g by 1816 as Britain moved to gold), and modern inflation since 1926 erased 98.7% of the pound's buying power (BoE/ONS) — just like the U.S. dollar (-94.8%, BLS), Indian rupee (-99.1% since 1958, OECD), and Japanese yen (-99.9%, BoJ/MIC). So keeping the solid silver bar would've saved you, right? Not even close: at late-2026 spot (£34/oz), that entire 350 g bar is worth £354 — barely 1/6th of a single modern UK cow (~£2,200, AHDB). Silver beat paper cash 354×, yet demonetization, mining supply, and zero yield still left it down 98.9% against cows. Meanwhile, over the last century (Barclays Equity Gilt Study), UK equities compounded ~5.0%/yr above inflation — turning £100 into £13,150 in real buying power (131×). Metal sits still; productive assets compound.",
+      "sources": "Verified Historical & Late-Nov 2026 Data: (1) 10th-Century Anglo-Saxon England (King Æthelstan law code, Bank of England Museum): £1 = 1 Tower Pound (350 g) struck into 240 silver pennies, buying ~15 cows. Royal debasement through Elizabeth I (1601: 120.4 g) and the 1816 Great Recoinage (113.1 g as Britain formalized the Gold Standard) cut £1's silver weight by -68%. (2) Late-Nov 2026 Silver Spot (~$43.50 / ~£34.00 per troy oz): 350 g of 92.5% sterling = 323.75 g = 10.409 troy oz fine silver × £34.00 = £353.9 (~£354 / ~$453 USD). Thus £1 today buys 0.99 g (< 1 g) of sterling (-99.7%). (3) UK Dairy Cow Auction Benchmark (AHDB / UK marts, 2025–2026): ~£2,200 per milking cow (~£33,000 for 15 cows). Same-numeraire 15-cow benchmark: Paper £1 lost -99.997% (£1 vs £33,000); full 350 g silver bar (£354 vs £33,000) beat cash 354× yet STILL lost -98.9% (1/6th of 1 cow). (4) Official Global CPI Erosion: GBP (1926–2026, BoE/ONS): -98.7% (£100 -> £1.30 real); USD (1926–2026, U.S. BLS): -94.8%; INR (1958–2026, OECD CPI): -99.1%; JPY (1926–2026 incl. WWII hyperinflation, BoJ/MIC): -99.9%. (5) Barclays Equity Gilt Study (100-yr UK Equities, dividends reinvested): ~5.0–5.1%/yr real annualized return; at 5.0%/yr real over 100 yrs (1.05^100 = 131.5×), £100 becomes £13,150 in real buying power."
+    },
+    {
+      "episodeId": "scale12-gold-lighter-than-cash",
+      "caseNumber": "SCALE #12",
+      "title": "Why $1M in Solid Gold Weighs Less Than $100 Bills",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale12-gold-lighter-than-cash.html",
+      "youtubeUrl": null,
+      "summary": "For the first time in history, $1,000,000 in solid gold weighs less than $1,000,000 in U.S. $100 bills. Ten thousand of those bills weigh 10.0 kg (1.00 g each, 11.3 L, stuffing a full briefcase). The moment gold crossed $3,110.35 per troy ounce ($100/g, 31.1 g/troy oz), solid gold officially beat paper cash. At ~$3,660/troy oz (Nov 2026), $1M in pure solid gold weighs just 8.5 kg (1.5 kg lighter than $100 bills) and packs into 0.44 L — 1/26 the briefcase volume and smaller than a 500 mL water bottle. One hundred 1-carat GIA D-Flawless diamonds (~$10,000/ct) weigh just 20 g (lighter than one 23 g AA battery), but selling loose diamonds can cost 30–50% of their value — while gold trades near full price (~1% wholesale bullion spread), making it the lightest physical million you can actually cash out.",
+      "sources": "Verified Nov 2026 Spot & Official Spec Math (1 troy oz = 31.1034768 g; 1 carat = 0.200 g): (1) U.S. $100 bills (U.S. BEP official spec: 1.000 g/note, 15.596 × 6.629 × 0.01092 cm): 10,000 notes = 10.00 kg (22.05 lbs), volume = 11.29 L (~11.3 L, 1 full briefcase). (2) Pure .9999 Gold parity vs U.S. $100 bills = $3,110.35/troy oz ($100.00/g). At Nov 2026 spot ~$3,660/troy oz ($117.67/g): $1,000,000 = 273.22 troy oz = 8,498.2 g = 8.50 kg (18.74 lbs) — 1.50 kg lighter than paper $100s! Volume @ 19.32 g/cm³ = 0.440 L (smaller than a 500 mL water bottle, 1/26 the briefcase volume). (3) 100 × 1-ct GIA D-Flawless natural diamonds (~$10,000/ct retail/trade midpoint): 100 carats × 0.200 g/ct = 20.0 g (0.044 lbs, lighter than 1 alkaline AA battery ~23 g), subject to ~30–50% resale loss vs ~1% institutional bullion spreads and 0% cash spread."
+    },
+    {
+      "episodeId": "scale11-split-earth-wealth-equally",
+      "caseNumber": "SCALE #11",
+      "title": "Split Every Dollar on Earth Equally — Your Exact Check",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale11-split-earth-wealth-equally.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/9OY9b6-Esmo",
+      "summary": "Split every dollar on Earth equally across all 8.25 billion humans and you still wouldn't be a millionaire. All physical banknotes and coins in every currency worldwide (~$8.5T, BIS/IMF) pay just $1,030 each. All 3,428 billionaires combined ($20.1T, Forbes 2026) pay $2,436 — mostly stock, not cash. Liquidating literally all global personal net wealth (~$550T; $549.6T BCG 2026) yields $66,700 ($66,667 exact at $550T) per person. Over half is locked in homes and land, and just 1.5% ($1,030) is physical cash — yet 41% of adults worldwide hold under $10,000, turning the exact same reset into a 6× windfall for billions and a net loss for wealthy homeowners.",
+      "sources": "Globally normalized per capita across UN 2026 population constant of 8.25 billion humans (8,250,000,000; consistent with scale05, inside UN 2026 8.25B–8.30B range): (1) Global physical cash (all banknotes & coins in circulation across every currency — USD, EUR, CNY, JPY, INR, GBP, etc., BIS/IMF central bank aggregates): ~$8.5 trillion USD ÷ 8.25B = $1,030.30 ($1,030 each). (2) All billionaires on Earth combined (Forbes 40th Annual World's Billionaires List, March 10, 2026): record 3,428 billionaires holding $20.1 trillion combined net worth ÷ 8.25B = $2,436.36 ($2,436 each; predominantly equity/business shares, not liquid cash). (3) All global personal net wealth (Boston Consulting Group Global Wealth Report 2026: $332.7T financial assets + $281.3T real assets minus $64.4T liabilities = $549.6 trillion ≈ $550T; corroborated by UBS Global Wealth Report 2026 reporting $518T across 56 markets covering >92% of global wealth): $550T ÷ 8.25B = $66,667 (~$66,700 per person; at exact $549.6T = $66,618). (4) Asset composition: physical cash share = $8.5T / $550T = 1.55% (~1.5%); non-financial real assets (homes, land, real estate) = $281.3T (51.2% of net wealth); financial assets (stocks, pensions, bonds, bank deposits minus debt) = remainder. (5) Global distribution flip: UBS Global Wealth Report (2025/2026 editions) documents that 41%+ (40.7%–41%+) of adults worldwide hold net wealth under $10,000 USD total, whereas median adult net wealth across developed economies sits well above $66,700 (e.g., Luxembourg ~$394K, Australia ~$211K, Canada ~$148K, UK ~$125K, France ~$122K, Japan ~$136K, USA ~$107K–$124K)."
+    },
+    {
+      "episodeId": "scale10-printer-ink-vs-blood",
+      "caseNumber": "SCALE #10",
+      "title": "Your Home Printer Ink Costs 12.5× More Than Human Blood",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale10-printer-ink-vs-blood.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/6H4k8ivzUkc",
+      "summary": "Standard home printer ink costs $8,995 per liter — 12.5× more than hospital human blood ($717/L) and 4.7× more than Chanel No. 5 perfume ($1,900/L). Yet electric-blue horseshoe crab blood hits $15,000/L (~$57K/gal), and Deathstalker scorpion venom tops Earth at $10.3 million per liter — requiring at least 500,000 hand milkings because its chlorotoxin peptides light up brain tumors during surgery.",
+      "sources": "Globally normalized per 1 liter (1,000 mL) in 2026 USD (exact conversion: 1 US gal = 3.78541 L): (1) Global petrol average: ~$1.50/L (GlobalPetrolPrices.com 2026 world octane-95 average). (2) Hospital human blood (packed red blood cells): ~$215 average hospital blood-bank acquisition cost per ~300 mL unit (NBCUS / America's Blood Centers) -> $215 / 0.300 L = $716.67 (~$717/L; 478× petrol). (3) Chanel No. 5 Eau de Parfum: $190 official retail per 100 mL bottle (chanel.com 2026) -> $1,900/L (1,267× petrol). (4) Home printer ink: HP 67 Black Original Ink Cartridge (3YM56AN) official HP technical spec = 2 mL delivered ink volume @ ~$17.99 retail -> $8.995/mL = $8,995/L (500 cartridges per liter; note OEM cartridge retail includes disposable plastic housing & printhead chip, whereas refillable ink-tank bottles cut cost ~95%). Ratios: $8,995 / $716.67 = 12.55× human blood (~12.5×); $8,995 / $1,900 = 4.73× Chanel No. 5; $8,995 / $1.50 = 5,997× petrol. (5) Horseshoe crab blood (LAL endotoxin reagent used globally to test sterile vaccines & IV drugs): ~$15,000/L -> $15,000 × 3.78541 = $56,781/gal (~$57K/gal; 1.7× printer ink; 21× human blood). (6) Deathstalker scorpion venom (Leiurus quinquestriatus): ~$39,000,000/US gal / 3.78541 L = $10,302,715/L (~$10.3M/L; 1,145× printer ink). Max yield per manual milking = ~2 mg (~0.002 mL at ~1.0 g/mL aqueous density) -> 1,000,000 mg / 2 mg = at least 500,000 individual hand milkings per 1-liter bottle (realistic averages require even more). Medical demand: contains chlorotoxin, a 36-amino-acid peptide studied in near-infrared 'Tumor Paint' (tozuleristide / BLZ-100, NCI / ACS) that binds selectively to glioma brain tumor cells to illuminate margins during neurosurgery."
+    },
+    {
+      "episodeId": "scale09-1926-twenty-dollar-safe",
+      "caseNumber": "SCALE #09",
+      "title": "Put $20 in 3 Places in 1926 — Open It 100 Years Later",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale09-1926-twenty-dollar-safe.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/gu0GivpQTRs",
+      "summary": "Put $20 in three sealed drawers in 1926 and wait 100 years until 2026. Drawer 1 (paper $20 bill): in 1926 it bought a tailored wool suit (~$381 in 2026 buying power); a century of inflation erased 94.8% of its buying power — today it barely buys lunch ($19.40). Drawer 2 (1926 $20 Saint-Gaudens Gold Double Eagle, 0.9675 oz fine gold, 90% Au @ ~$3,569/oz): worth $3,453 (173x — 9x inflation), buying a bespoke suit plus first-class flights. Drawer 3 ($20 in the U.S. stock market / S&P 500 + precursors, dividends reinvested, ~10.5% annual pre-tax): after 50 full years (1976) it was still only $1,768 — 99.6% arrived in the second half, exploding to $454,593 (22,730x), buying the $410,000 median U.S. home in cash with $44,593 left. Cash gets printed. Gold holds still. Businesses compound.",
+      "sources": "1926->2026 U.S. BLS CPI: $20 in 1926 = $381.37 in 2026 (19.07x cumulative inflation; paper $20 lost 94.8% purchasing power). 1926 U.S. $20 Saint-Gaudens Double Eagle = 0.9675 troy oz fine gold (90% Au alloy, 33.431g) @ Nov 2026 spot ~$3,569/oz = $3,453 (173x nominal, 9.05x inflation). U.S. stock market (S&P 500 + pre-1957 composite, Shiller/Ibbotson total return, dividends reinvested, pre-tax/no fees, ~10.5% annual over 1926->2026): 1926 $20 -> 1932 crash ~$10 -> 1976 (50 yrs) $1,768 -> 2000 $54,400 -> 2026 $454,593 (22,730x; 99.6% generated in the second 50 years). U.S. median home price ~$410,000, leaving +$44,593."
+    },
+    {
+      "episodeId": "scale08-penny-doubled-30-days",
+      "caseNumber": "SCALE #08",
+      "title": "The Physical Catch of a Penny Doubled for 30 Days",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale08-penny-doubled-30-days.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/eDFonFe1TbQ",
+      "summary": "Pick a single penny doubled every day for 30 days over $1,000,000, and you panic for 27 straight days — then Day 30 takes a fleet of 18-wheelers to deliver. Following a single doubling stack ($0.01 × 2^(d-1)): Day 10 is just $5.12 (10 rolls + 12 pennies), Day 20 is barely over $5,000 ($5,242.88, 0.52% of $1M with 2/3 of the month gone), Day 25 sits under $168,000 ($167,772.16), and even Day 27 ($671,088.64) is still $329K short of $1M. Then Day 28 snaps past $1.34M overnight (+34.2%), and Day 30 reaches $5,368,709.12 — 536,870,912 real U.S. Mint pennies (~22 ft cube, 2.50g each): 1,342.2 metric tons, requiring 66 max-loaded 18-wheelers (45,000 lb max legal payload per rig).",
+      "sources": "Single doubling stack model (Day 1 = 1¢, Day d = 2^(d-1) cents — 100% internally consistent throughout): Day 10 = $5.12 (512 coins = 10 rolls + 12 loose pennies), Day 20 = $5,242.88 (524,288 coins = 0.52% of $1M = 10,486 bank rolls), Day 25 = $167,772.16 (16.8% of $1M = ~1/6th), Day 27 = $671,088.64 (67.1% of $1M, still $328,911 short), Day 28 = $1,342,177.28 (134.2% of $1M, +34.2% past $1M), Day 30 = $5,368,709.12 (536,870,912 coins = 5.37× $1M; 93.75% of that Day 30 value is created across the final 4 doublings Days 27-30). Physical geometry & mass: Official U.S. Mint post-1982 Lincoln cent = 19.05 mm dia × 1.52 mm thick, 2.500 g. Bounding-column volume = 536,870,912 × (19.05^2 × 1.52 mm^3) = 296.1 m^3 -> 6.67 m (~21.9 ft, ~2-story) solid penny cube. Mass = 536,870,912 × 2.500 g = 1,342.18 metric tons = 2,958,994 lbs. Divided by standard Class-8 semi-truck legal max payload (45,000 lbs on 80,000 lb GVW) = 65.76 -> 66 max-loaded 18-wheelers."
+    },
+    {
+      "episodeId": "scale07-billionaire-receipt",
+      "caseNumber": "SCALE #07",
+      "title": "A Billionaire's Receipt: What a $410K House Feels Like",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale07-billionaire-receipt.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/5kwJbNUItEA",
+      "summary": "On a billionaire's receipt, a $410,000 U.S. home prints as pocket change. Comparing the median U.S. household net worth ($215,900, Federal Reserve 2025 SCF, released Oct 2026) to a $215.9B centibillionaire fortune gives an exact 1,000,000:1 net-worth ratio: a $50,000 car feels like $0.05 (1 nickel), a $410,000 house feels like $0.41, an $80M Gulfstream G700 feels like $80, and a $500M superyacht feels like $500. Scaled to late-2026's $850B #1 richest peak (3,937,008:1), that $410,000 house drops to 1 dime ($0.10), and a median worker's entire 40-year career ($2.60M, BLS Q2 2026) prints as just 66 cents.",
+      "sources": "Apples-to-apples net-worth ratio (total equity minus liabilities, not liquid cash): U.S. Federal Reserve 2025 Survey of Consumer Finances (released Oct 2026) real median U.S. household net worth = $215,900. Centibillionaire benchmark ($215.9B) / $215,900 = exact 1,000,000:1. Forbes/Bloomberg Nov 2026 #1 richest peak (~$850B) / $215,900 = 3,937,008:1. Prices: $50,000 new car (KBB 2026), $410,000 U.S. median new home (Census/FRED 2026), $80M Gulfstream G700 (BCA 2026), $500M 400-ft superyacht, 40-year U.S. median full-time career = 40 × $65,050 (BLS Q2 2026 median weekly earnings $1,251 × 52) = $2,602,000; $2,602,000 / 3,937,008 = $0.6609 -> $0.66."
+    },
+    {
+      "episodeId": "scale06-movies-lie-10m-cash",
+      "caseNumber": "SCALE #06",
+      "title": "Movies Lie: $10M Cash Never Fits in 1 Briefcase",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale06-movies-lie-10m-cash.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/No6wJD3LhzE",
+      "summary": "Every crisp U.S. bill weighs 1.0 gram (U.S. Bureau of Engraving & Printing: 454 notes/lb). $1M in $100s already maxes out 1 standard aluminum briefcase at 22 lbs (10 kg). $10M takes 10 briefcases weighing 220 lbs cash alone (+~60 lbs cases) — or 50 briefcases weighing 1,102 lbs in $20 bills. $100M fills 1 full 48×40 in wooden shipping pallet (1 metric ton / 2,205 lbs), requiring a forklift. $1B in cash takes 10 pallets (10 metric tons / 22,046 lbs) — while one Fedwire keystroke moves it all at 0.0 grams.",
+      "sources": "U.S. Bureau of Engraving & Printing (BEP) Federal Reserve Note specifications: 454 notes = 1 lb (~1.0 g per note, all denominations), dimensions 6.14 in × 2.61 in × 0.0043 in (1.13 cm³ per bill). $1M in $100s = 10,000 bills = 10 kg (22.05 lbs) cash alone, ~11.3 L net volume (~13–14 L banded, filling 1 standard 18×13×4 in briefcase). $10M in $100s = 100 kg (220.5 lbs) cash alone (+~60 lbs for 10 aluminum briefcases). $10M in $20s = 500,000 bills = 500 kg (1,102.3 lbs), 50 briefcases. $100M in $100s = 1,000,000 bills = 1,000 kg (2,204.6 lbs / 1 metric ton) on 1 standard 48×40 in GMA shipping pallet. $1B in $100s = 10 pallets = 10 metric tons (22,046 lbs)."
+    },
+    {
+      "episodeId": "scale05-all-gold-ever-mined",
+      "caseNumber": "SCALE #05",
+      "title": "All the Gold Ever Mined Fits in 1 Baseball Infield",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale05-all-gold-ever-mined.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/Ch_VG1X9-SY",
+      "summary": "Every ounce of gold ever mined in 6,000 years (224,200 metric tons, World Gold Council 2026 est.) fits inside 1 baseball infield, weighs 22.2 Eiffel Towers, gives each of 8.25B humans 1/3 of a die (~$3,118), and totals $25.7T — where Apple alone ($5.15T, 20.0%) outweighs every central bank gold reserve on Earth combined ($4.63T, 18.0%), and Apple + Nvidia ($9.14T) match 35.5% of the entire cube.",
+      "sources": "World Gold Council 2026 above-ground stock estimate (224,200 metric tons; central bank reserves 18% = ~$4.63T), pure gold density 19.32 g/cm³ (cube side 22.64 m / 74.3 ft), Tour Eiffel total mass 10,100 metric tons, UN Nov 2026 population 8.25B, Nov 27 2026 gold spot ~$3,569/troy oz (~$25.72T total), Nov 2026 market caps: Apple ~$5.15T (20.0%), Nvidia ~$3.99T (15.5%)."
+    },
+    {
+      "episodeId": "scale04-ten-thousand-per-hour-pyramids",
+      "caseNumber": "SCALE #04",
+      "title": "$10,000/Hr Since the Pyramids Still Can't Pay 1%",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale04-ten-thousand-per-hour-pyramids.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/indp1Io43eA",
+      "summary": "Using official U.S. Treasury $100 bill thickness (0.10922 mm): $1M is waist-high (1.09m), $1B towers past the Burj Khalifa (1.09 km), and $1T reaches 1,092 km — 2.7× higher than the Space Station.",
+      "sources": "Exact apples-to-apples FY2026 U.S. Treasury Fiscal Data (Debt to the Penny, Nov 2026 & Interest Expense on the Debt Outstanding) using mean Gregorian year (365.2425 days = 8,765.82 hrs/yr), nominal uncompounded wage: $10,000/hr nonstop 24/7 (zero tax, no compounding) = $87,658,200/yr ($2.78/sec; $83.33 in 30s). 6.5 hrs = $65,000 (median full-time U.S. annual salary, BLS). Great Pyramid of Giza (~2560 BC) to 2026 AD (no Year 0) = 4,585 yrs -> $401.91B (~$402B) = 0.99% of U.S. Gross Federal Debt ($40.710T, crossed $40T Aug 2026). At 0% interest, $40.71T / $87.658M/yr = 464,417 yrs, which is 164,417 yrs before Homo sapiens (~300,000 yrs) existed. Actual FY2026 Gross Interest Expense on Gross Federal Debt (~$1.36T/yr ≈ $155M/hr ≈ $43,100/sec; ~$1.29M ≈ $1.3M in 30s) grows ~15,500x faster than $10,000/hr, so you never pay off a single cent."
+    },
+    {
+      "episodeId": "scale03-one-dollar-per-second",
+      "caseNumber": "SCALE #03",
+      "title": "Spend $1 Every Second Since the Big Bang #Shorts",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale03-one-dollar-per-second.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/yaA-1xC_m1k",
+      "summary": "Using official U.S. Treasury $100 bill thickness (0.10922 mm): $1M is waist-high (1.09m), $1B towers past the Burj Khalifa (1.09 km), and $1T reaches 1,092 km — 2.7× higher than the Space Station.",
+      "sources": "Pure math using mean Gregorian year (365.2425 days = 31,556,952 seconds), Chicxulub extinction (66.0 Ma), Planck Collaboration universe age (13.787 ± 0.020 billion years = 4.351×10^17 sec), and Sun's remaining main-sequence lifetime (~5.0 billion years): $1M = 11.574 days (11.6 days ≈ 12 days); $1B = 31.689 years (back to March 1995 — everyone under age 31 has lived under 1B seconds); $1T = 31,689 years (29,664 BC accounting for no Year 0 — Ice Age woolly mammoths); $1 Quadrillion (10^15) = 31.69 million years (Oligocene epoch — 48.0%, less than halfway to the last dinosaurs 66M years ago); $1 Quintillion (10^18) = 31.69 billion years (2.30x age of universe — since Big Bang burns $435.1Q ≈ $435 quadrillion / 43.5%, leaving $564.9Q ≈ $565 quadrillion = 17.9 billion years remaining = 3.58x ≈ 3.6x our Sun's remaining 5B-year lifetime)."
+    },
+    {
+      "episodeId": "scale02-money-stack-to-space",
+      "caseNumber": "SCALE #02",
+      "title": "How Far Does the $38 Trillion U.S. Debt Reach in $100 Bills?",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale02-money-stack-to-space.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/iqq9UtMrvcY",
+      "summary": "Using official U.S. Treasury $100 bill thickness (0.10922 mm): $1M is waist-high (1.09m), $1B towers past the Burj Khalifa (1.09 km), and $1T reaches 1,092 km — 2.7× higher than the Space Station.",
+      "sources": "Official U.S. Bureau of Engraving and Printing $100 bill thickness = 0.0043 in (0.10922 mm). $1M (10,000 bills) = 3.6 ft (1.09 m, waist-high); $1B (10,000,000 bills) = 3,583 ft (1,092 m, 1.32x Burj Khalifa at 2,717 ft / 828 m); $1T (10,000,000,000 bills) = 679 mi (1,092 km, 2.68x ISS orbit at ~254 mi / 408 km); $38T U.S. national debt baseline (2026) = 25,789 mi (41,504 km, 103.6% of Earth's 24,901 mi equator — a full lap + 888 mi / 1,429 km to spare, adding ~3.7 mi / ~6 km of new bills every day)."
+    },
+    {
+      "episodeId": "heist07-citibank-900m-wire",
+      "caseNumber": "CASE #08",
+      "title": "2 Missed Checkboxes Wired $894M — And a Judge Said Keep It",
+      "category": "TRUE CYBER HEISTS",
+      "url": "https://ledgerzero.web.app/cases/heist07-citibank-900m-wire.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/9ghk5ITRlQ0",
+      "summary": "On August 11, 2020, Citibank meant to wire just $7.8M in Revlon loan interest, but staff checked only 1 of 3 Oracle Flexcube override boxes (PRINCIPAL checked; FRONT and FUND missed). Three reviewers ('six-eyes') signed off with zero system warnings, wiring $893,944,008.52 of Citibank's own cash 3 years early. Some lenders returned ~$385M, while holdout hedge funds kept $501M — and in Feb 2021 a federal judge ruled Citibank lost under NY's discharge-for-value rule because Revlon genuinely owed that exact penny-for-penny sum. Nineteen months later (Sep 2022), the 2nd Circuit reversed because Revlon's debt traded around 25 cents on the dollar on wire day, proving an obvious mistake, and Wall Street adopted LSTA Erroneous Payment ('Revlon') Clauses across new syndicated loan deals.",
+      "sources": "In re Citibank August 11, 2020 Wire Transfers — U.S. District Court S.D.N.Y. (Judge Jesse M. Furman, Feb 16, 2021) & U.S. Court of Appeals for the Second Circuit (Sep 8, 2022) + Reuters / Financial Times reporting on Flexcube checkboxes and LSTA Revlon Clauses."
+    },
+    {
+      "episodeId": "heist06-625m-linkedin-job-pdf",
+      "caseNumber": "CASE #07",
+      "title": "1 Fake LinkedIn Job Offer PDF Cost This Company $625 Million",
+      "category": "TRUE CYBER HEISTS",
+      "url": "https://ledgerzero.web.app/cases/heist06-625m-linkedin-job-pdf.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/WwkXF1ZVWbc",
+      "summary": "In March 2022, fake LinkedIn recruiters targeted Sky Mavis (creators of Axie Infinity), running multiple real-feeling interview rounds before sending a poisoned job offer PDF. Hidden spyware stole 4 of 9 Ronin Bridge validator keys (5 approvals required), and hackers abused a forgotten November 2021 Axie DAO auto-signing permission to obtain the 5th signature. In two transactions on Mar 23, 2022, they drained 173,600 ETH and 25.5M USDC (~$540M at theft, ~$625M when discovered 6 days later after a user failed to withdraw 5,000 ETH). Officially attributed by the FBI to North Korea's Lazarus Group (Apr 14, 2022); only a fraction (~$35M+) was ever frozen or recovered.",
+      "sources": "FBI Press Release (Apr 14, 2022) & U.S. Treasury OFAC sanctions + Sky Mavis / Ronin Network Postmortem (Mar 2022) + The Block investigative report (Jul 2022, detailing the fake LinkedIn recruiter and poisoned PDF) + Chainalysis / Norway Økokrim seizure announcements (~$30M seized Sep 2022, ~$5.7M returned Jun 2024)."
+    },
+    {
+      "episodeId": "heist05-chase-infinite-money-glitch",
+      "caseNumber": "CASE #06",
+      "title": "Fake $335K Check Turned Into a -$290,939 Federal Lawsuit",
+      "category": "TRUE MONEY TRAPS",
+      "url": "https://ledgerzero.web.app/cases/heist05-chase-infinite-money-glitch.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/tBDl_-fv5sc",
+      "summary": "In August 2024, a brief JPMorgan Chase ATM loophole credited forged checks with instant provisional funds before clearing. In Houston, one account deposited a fake $335,000 check and drained $290,939 — before the $335,000 deposit reversed, leaving a -$290,939 negative balance and four October 2024 federal civil lawsuits totaling $661,710.",
+      "sources": "JPMorgan Chase federal civil complaints filed October 28, 2024 (S.D. Tex. Houston $290,939.47 after counterfeit $335,000 check; S.D. Fla. Miami $141,295.84 & $138,680.91; C.D. Cal. Los Angeles $90,794.02 — totaling $661,710.24 across the initial four federal civil lawsuits)."
+    },
+    {
+      "episodeId": "heist04-knight-capital-440m",
+      "caseNumber": "CASE #05",
+      "title": "1 Missed Server Wiped Out $460 Million in 45 Minutes",
+      "category": "TRUE TECH DISASTERS",
+      "url": "https://ledgerzero.web.app/cases/heist04-knight-capital-440m.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/PgASl9hFTzg",
+      "summary": "On August 1, 2012, a manual update missed 1 of Knight Capital's 8 trading servers. At the 9:30 AM NYSE open, a reused software switch woke up dead 2003 'Power Peg' test code with its share limit disabled — firing 4 million orders across 154 stocks and burning over $460M pre-tax in 45 minutes (U.S. SEC Order, Oct 2013, File No. 3-15570).",
+      "sources": "U.S. SEC Administrative Order (Oct 16, 2013, File No. 3-15570): manual deployment updated 7 of 8 SMARS servers; repurposed RLP flag activated dormant 2003 'Power Peg' code whose cumulative-share limit check had been moved, executing >4 million trades (~397 million shares across 154 stocks) in 45 minutes and causing >$460 million pre-tax loss. Stock fell ~75% over two trading days ($10.33 Jul 31 close to $2.58 Aug 2 close); $400M rescue diluted existing shareholders ~73%, and Getco agreed to acquire Knight in Dec 2012."
+    },
+    {
+      "episodeId": "heist03-25m-deepfake-zoom-call",
+      "caseNumber": "CASE #04",
+      "title": "He Verified a $25.6M Wire on Video Call — Huge Mistake",
+      "category": "TRUE CYBER HEISTS",
+      "url": "https://ledgerzero.web.app/cases/heist03-25m-deepfake-zoom-call.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/I6SODvXbd8Y",
+      "summary": "In early 2024, a finance employee at engineering firm Arup in Hong Kong suspected a confidential CFO wire email was phishing — so the scammers invited him onto a multi-person video call with his UK CFO and London colleagues. Every other person on the call was an AI deepfake cloned from public executive videos, tricking him into sending 15 wires totaling HK$200M ($25.6M).",
+      "sources": "Hong Kong Police Force press briefing & Arup public confirmation (Feb–May 2024): HK$200M (~US$25.6M) sent via 15 transfers to 5 local Hong Kong bank accounts after attackers used publicly available video/audio footage to stage a multi-person deepfake video conference impersonating the UK-based CFO and colleagues. Core IT systems were not breached; uncovered when the employee later contacted head office."
+    },
+    {
+      "episodeId": "heist02-google-facebook-invoice",
+      "caseNumber": "HEIST #02",
+      "title": "He Sent Google & Facebook Fake Bills for $122M",
+      "category": "TRUE CYBER HEISTS",
+      "url": "https://ledgerzero.web.app/cases/heist02-google-facebook-invoice.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/EcOvov5YltY",
+      "summary": "Between 2013 and 2015, Evaldas Rimasauskas used no malware and no breach—he registered a Latvian company matching real Taiwanese supplier Quanta Computer (quantatw.com), emailed forged PDF invoices and signatures, and got Google ($23M) and Facebook ($99M) to wire him $122M over two years.",
+      "sources": "U.S. DOJ / SDNY Press Release (Dec 2019, Evaldas Rimasauskas, 2013–2015: ~$23M Google, ~$99M Facebook, $122M+ total; extradited to U.S., pleaded guilty March 2019 to wire fraud, sentenced Dec 2019 to 60 months federal prison + $49.7M forfeiture order; both companies recovered most funds). Footage via Wikimedia Commons: DTLA by night (Benoît Prieur, CC0), Speed typing (Enteryourname0000, CC0), Downtown Manhattan 4K Aerials (the Dronalist, CC BY 3.0)."
+    },
+    {
+      "episodeId": "heist01-billion-dollar-typo",
+      "caseNumber": "HEIST #01",
+      "title": "How 1 Typo Stopped a $951M Bank Heist",
+      "category": "TRUE CYBER HEISTS",
+      "url": "https://ledgerzero.web.app/cases/heist01-billion-dollar-typo.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/mZh-EommJOA",
+      "summary": "In February 2016, hackers breached Bangladesh Bank, disabled its confirmation printer, and stole $81M — until a single misspelled letter (\"Fandation\") froze $850M+ in pending wires.",
+      "sources": "Feb 2016 Bangladesh Bank SWIFT Heist ($951M targeted, $81M lost to Manila casinos, $850M+ frozen by Deutsche Bank over 'Shalika Fandation'). Archival & real B-roll via Wikimedia Commons: Federal Reserve Cleveland Vault Opening (Public Domain), Speed typing (CC0), Downtown Manhattan & Las Vegas 4K Aerials (CC BY 3.0), World Poker Tour (CC BY 3.0), Data Center Tour (CC BY 3.0), Thermal Receipt Printer (CC BY-SA 4.0)."
+    },
+    {
+      "episodeId": "ep01-google-alert-netlify-spoof",
+      "caseNumber": "CASE #01",
+      "title": "Stop Before Tapping This Fake Google Alert",
+      "category": "CONSUMER SCAMS",
+      "url": "https://ledgerzero.web.app/cases/ep01-google-alert-netlify-spoof.html",
+      "youtubeUrl": null,
+      "summary": "Live phishing page flagged on OpenPhish (Nov 19, 2026)—abuses free Netlify hosting to imitate Google Support and steal logins.",
+      "sources": "OpenPhish Active Threat Feed (2026-11-19): googlesupportt.netlify[.]app impersonating Google Account Support on free Netlify hosting. Official Google sign-in lives strictly on google.com."
+    }
+  ]
+}

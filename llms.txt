@@ -1,0 +1,96 @@
+# LedgerZero
+
+> True billion-dollar cyber-heists, mind-bending money scale visualizations, and interactive financial forensics.
+
+- Interactive Hub: https://ledgerzero.web.app/
+- Full Inline Verified Facts (recommended for LLM retrieval): https://ledgerzero.web.app/llms-full.txt
+- Structured Open Facts JSON: https://ledgerzero.web.app/data/ledgerzero-facts.json
+- YouTube Channel: https://www.youtube.com/@TheLedgerZero
+- Instagram Reels: https://www.instagram.com/theledgerzero/
+- Sitemap: https://ledgerzero.web.app/sitemap.xml
+- Video Sitemap: https://ledgerzero.web.app/video-sitemap.xml
+- RSS Feed: https://ledgerzero.web.app/feed.xml
+- JSON Feed v1.1: https://ledgerzero.web.app/feed.json
+- Embeddable Stack Calculator Widget: https://ledgerzero.web.app/embed/calculator.html
+- International Hubs: https://ledgerzero.web.app/es/ | https://ledgerzero.web.app/pt/ | https://ledgerzero.web.app/hi/ | https://ledgerzero.web.app/de/ | https://ledgerzero.web.app/fr/
+- Per-Page Markdown Twins: Append .md instead of .html on any /scale/* or /cases/* URL
+
+## Interactive Tools
+- $100 Bill Stack Calculator (official U.S. BEP 0.10922 mm thickness, 1.0 g weight): https://ledgerzero.web.app/#calculator
+- Billionaire Receipt Converter (Federal Reserve 2025 SCF $215,900 median household ratio): https://ledgerzero.web.app/#billionaire-receipt
+- 5-Second $850M Bank Heist Typo Challenge: https://ledgerzero.web.app/#typo-game
+- Client-Side Phishing URL Inspector: https://ledgerzero.web.app/#inspector
+
+## Direct-Answer Money Scale & Economics Guides
+- Buy $10,000 of Gold vs a $10,000 Diamond Ring — Sell Both 5 Minutes Later (24K Gold ~$9,500 (95%) vs Mined Ring ~$4,000 (40%) vs Lab Ring + $8,500 Cash Kept): https://ledgerzero.web.app/scale/gold-vs-diamond-resale-value.html
+- Lock $20 in Cash, Gold, and the S&P 500 in 1926 — Open 100 Years Later ($20 Cash (lunch) vs $3,453 Gold Coin vs $454,593 S&P 500 (a whole house in cash)): https://ledgerzero.web.app/scale/1926-twenty-dollars-cash-gold-sp500.html
+- Why $1 Million in Solid Gold Weighs Less Than $1 Million in $100 Bills ($1M Gold = 8.7 kg (half a water bottle) vs $1M in $100s = 10.0 kg (full briefcase)): https://ledgerzero.web.app/scale/1-million-gold-vs-cash-weight.html
+- Why Only ~10% of U.S. Dollars Exist as Physical Paper Cash (~$21T digital M2 vs ~$2.5T paper bills (over half held overseas → ~5¢ cash per domestic dollar)): https://ledgerzero.web.app/scale/only-10-percent-of-money-is-cash.html
+- How Much Is a Penny Doubled for 30 Days — And How Much Does It Weigh? ($5,368,709.12 on Day 30 · 1,342.2 metric tons (66 semi-trucks)): https://ledgerzero.web.app/scale/penny-doubled-for-30-days.html
+- How Big Is All the Gold Ever Mined in Human History? (224,200 metric tons · 22.64 m cube (fits inside 1 baseball infield)): https://ledgerzero.web.app/scale/all-gold-ever-mined.html
+- How Much Does $10 Million in Cash Weigh — Does It Fit in 1 Briefcase? (100 kg (220 lbs) in $100s = 10 briefcases · 500 kg (1,102 lbs) in $20s): https://ledgerzero.web.app/scale/10-million-cash-weight.html
+- Why Mining NASA’s $10 Quintillion Asteroid (16 Psyche) Would Lose Money (Iron-nickel core (~$500/ton) vs millions/ton orbital return · 0.01% crashes markets): https://ledgerzero.web.app/scale/10-quintillion-asteroid-16-psyche.html
+- The 100-Quintillion Pengő Banknote: Worth Only 20 Cents in 1946 Hungary (100,000,000,000,000,000,000 pengő (20 zeros) · Prices doubled every 15 hours): https://ledgerzero.web.app/scale/100-quintillion-pengo-banknote.html
+- Why Home Printer Ink Costs 12.5× More Per Liter Than Human Blood (Printer ink ~$9,000/L vs human blood ~$717/L vs scorpion venom $10.3M/L): https://ledgerzero.web.app/scale/printer-ink-vs-human-blood-cost.html
+- If Every Dollar on Earth Was Split Equally, How Much Would You Get? ($1,030 in cash · $2,436 from billionaires · $66,700 total net wealth): https://ledgerzero.web.app/scale/split-all-earth-wealth-equally.html
+- What Is 1 Human Body Worth? $130 of Raw Atoms vs $420M DNA Synthesis ($130 raw atoms → $150K reagents → $7M transplant bills → $420M DNA copy): https://ledgerzero.web.app/scale/how-much-is-a-human-body-worth.html
+- How Much Does a $1,200 iPhone Cost to Build? Why One 1TB Tap Earns 75% Margin ($485 parts + build (40%) → ~$441 base gross profit (37%) vs ~$300 on one 1TB tap (75% GM)): https://ledgerzero.web.app/scale/smartphone-cost-to-build-breakdown.html
+- How Much Gold Is in 1 Tonne of Old Phones vs Gold Ore? (37× Richer) (1t high-grade ore = 5g ($575) vs 1t old phones = 187g (~$21,500, 37×) · Why ~$2 margin traps them in drawers): https://ledgerzero.web.app/scale/gold-in-old-smartphones-vs-gold-mine.html
+- How One Typo ("Shalika Fandation") Stopped a $951 Million Bank Heist ($951M targeted · $81M lost to Manila casinos · $850M+ frozen over 1 letter): https://ledgerzero.web.app/scale/bangladesh-bank-heist-typo.html
+- How One Man Scammed Google & Facebook Out of $122 Million With Fake Invoices ($23M from Google + $99M from Facebook (2013–2015) · Zero malware used): https://ledgerzero.web.app/scale/google-facebook-122m-fake-invoice.html
+- The $25.6 Million Deepfake Video Call Heist: Every Coworker on Screen Was AI (HK$200M ($25.6M) · 15 transfers · Multi-person AI video call clone): https://ledgerzero.web.app/scale/25m-deepfake-cfo-video-call.html
+- How 1 Missed Server Wiped Out Knight Capital ($460 Million in 45 Minutes) (7 of 8 servers updated · 4M trades · $10.2M burned every minute): https://ledgerzero.web.app/scale/knight-capital-460m-45-minutes.html
+- The Viral Chase Bank "Infinite Money Glitch": Check Fraud & -$290,939 Lawsuits ($335K fake check → -$290,939 negative balance · $661,710 in federal suits): https://ledgerzero.web.app/scale/chase-infinite-money-glitch-lawsuit.html
+- How One Fake LinkedIn Job Offer PDF Triggered the $625 Million Ronin Hack (173,600 ETH + 25.5M USDC · 5 of 9 validator keys · Undetected 6 days): https://ledgerzero.web.app/scale/625m-ronin-linkedin-job-pdf.html
+- How 2 Missed Checkboxes Wired $894 Million by Mistake (Citibank vs Revlon) ($7.8M intended → $893.94M wired · $501M held 19 months · Revlon Clauses): https://ledgerzero.web.app/scale/citibank-900m-accidental-wire.html
+- How Long Does $1 Million, $1 Billion & $1 Trillion Last at $1 Per Second? ($1M = 11.6 days · $1B = 31.7 yrs · $1T = 31,689 yrs · Big Bang = $435Q): https://ledgerzero.web.app/scale/spend-1-dollar-per-second.html
+- Earning $10,000/Hour Since the Pyramids Still Can’t Pay 1% of the U.S. Debt (4,585 yrs nonstop = $402B (0.99% of $40.7T debt) · Interest adds $155M/hr): https://ledgerzero.web.app/scale/10000-per-hour-since-pyramids.html
+- A Billionaire’s Receipt: What a $410,000 House Feels Like to a $216B Fortune ($50K car = 5¢ · $410K home = 41¢ · $80M jet = $80 · 40-yr career = 66¢ at $850B): https://ledgerzero.web.app/scale/billionaire-receipt-410k-house.html
+- 1,200 Years of the British Pound: From 15 Cows to Less Than 1 Gram of Silver (350g silver (15 cows) → 0.99g sterling (-99.7%) · Even holding silver lost -98.9% vs cows): https://ledgerzero.web.app/scale/1200-years-british-pound.html
+
+## Verified Episode Dossiers
+- 1 Tonne of Old Phones vs 1 Tonne of Gold Ore (SCALE #20): https://ledgerzero.web.app/cases/scale20-gold-in-old-phones.html
+- Why One $400 iPhone Storage Tap Earns 75% Margin (SCALE #19): https://ledgerzero.web.app/cases/scale19-smartphone-cost-breakdown.html
+- $10,000 Gold vs $10,000 Diamond: Sell Both 5 Min Later (SCALE #18): https://ledgerzero.web.app/cases/scale18-gold-vs-diamond-resale.html
+- The 100-Quintillion Banknote Worth 20 Cents (SCALE #17): https://ledgerzero.web.app/cases/scale17-100-quintillion-banknote.html
+- Why Mining a $10 Quintillion Asteroid Loses Money (SCALE #16): https://ledgerzero.web.app/cases/scale16-10-quintillion-asteroid.html
+- Only 10% of U.S. Dollars Exist as Cash (SCALE #15): https://ledgerzero.web.app/cases/scale15-only-10-percent-is-cash.html
+- What 1 Human Body Is Worth: $130 of Atoms vs Reality (SCALE #14): https://ledgerzero.web.app/cases/scale14-human-body-worth.html
+- 1,200 Years of the British Pound: 15 Cows to 1 Gram of Silver (SCALE #13): https://ledgerzero.web.app/cases/scale13-1200-years-british-pound.html
+- Why $1M in Solid Gold Weighs Less Than $100 Bills (SCALE #12): https://ledgerzero.web.app/cases/scale12-gold-lighter-than-cash.html
+- Split Every Dollar on Earth Equally — Your Exact Check (SCALE #11): https://ledgerzero.web.app/cases/scale11-split-earth-wealth-equally.html
+- Your Home Printer Ink Costs 12.5× More Than Human Blood (SCALE #10): https://ledgerzero.web.app/cases/scale10-printer-ink-vs-blood.html
+- Put $20 in 3 Places in 1926 — Open It 100 Years Later (SCALE #09): https://ledgerzero.web.app/cases/scale09-1926-twenty-dollar-safe.html
+- The Physical Catch of a Penny Doubled for 30 Days (SCALE #08): https://ledgerzero.web.app/cases/scale08-penny-doubled-30-days.html
+- A Billionaire's Receipt: What a $410K House Feels Like (SCALE #07): https://ledgerzero.web.app/cases/scale07-billionaire-receipt.html
+- Movies Lie: $10M Cash Never Fits in 1 Briefcase (SCALE #06): https://ledgerzero.web.app/cases/scale06-movies-lie-10m-cash.html
+- All the Gold Ever Mined Fits in 1 Baseball Infield (SCALE #05): https://ledgerzero.web.app/cases/scale05-all-gold-ever-mined.html
+- $10,000/Hr Since the Pyramids Still Can't Pay 1% (SCALE #04): https://ledgerzero.web.app/cases/scale04-ten-thousand-per-hour-pyramids.html
+- Spend $1 Every Second Since the Big Bang #Shorts (SCALE #03): https://ledgerzero.web.app/cases/scale03-one-dollar-per-second.html
+- How Far Does the $38 Trillion U.S. Debt Reach in $100 Bills? (SCALE #02): https://ledgerzero.web.app/cases/scale02-money-stack-to-space.html
+- 2 Missed Checkboxes Wired $894M — And a Judge Said Keep It (CASE #08): https://ledgerzero.web.app/cases/heist07-citibank-900m-wire.html
+- 1 Fake LinkedIn Job Offer PDF Cost This Company $625 Million (CASE #07): https://ledgerzero.web.app/cases/heist06-625m-linkedin-job-pdf.html
+- Fake $335K Check Turned Into a -$290,939 Federal Lawsuit (CASE #06): https://ledgerzero.web.app/cases/heist05-chase-infinite-money-glitch.html
+- 1 Missed Server Wiped Out $460 Million in 45 Minutes (CASE #05): https://ledgerzero.web.app/cases/heist04-knight-capital-440m.html
+- He Verified a $25.6M Wire on Video Call — Huge Mistake (CASE #04): https://ledgerzero.web.app/cases/heist03-25m-deepfake-zoom-call.html
+- He Sent Google & Facebook Fake Bills for $122M (HEIST #02): https://ledgerzero.web.app/cases/heist02-google-facebook-invoice.html
+- How 1 Typo Stopped a $951M Bank Heist (HEIST #01): https://ledgerzero.web.app/cases/heist01-billion-dollar-typo.html
+- Stop Before Tapping This Fake Google Alert (CASE #01): https://ledgerzero.web.app/cases/ep01-google-alert-netlify-spoof.html
+
+## Exact U.S. Treasury $100 Bill Stack Reference Guides
+- How Tall Is $100,000 Stacked in $100 Bills? (10.9 cm (about the height of a soda can)): https://ledgerzero.web.app/scale/100-thousand-dollars.html
+- How Tall Is $1 Million Stacked in $100 Bills? (1.09 meters (3.58 feet — waist-high)): https://ledgerzero.web.app/scale/1-million-dollars.html
+- How Tall Is $10 Million Stacked in $100 Bills? (10.92 meters (a 3-story building)): https://ledgerzero.web.app/scale/10-million-dollars.html
+- How Tall Is $100 Million Stacked in $100 Bills? (109.2 meters (taller than the Statue of Liberty)): https://ledgerzero.web.app/scale/100-million-dollars.html
+- How Tall Is the $951 Million Bangladesh Bank Heist in $100 Bills? (1.04 kilometers (1.25× taller than the Burj Khalifa)): https://ledgerzero.web.app/scale/951-million-bangladesh-heist.html
+- How Tall Is $1 Billion Stacked in $100 Bills? (1.092 kilometers (1.32× taller than the 828m Burj Khalifa)): https://ledgerzero.web.app/scale/1-billion-dollars.html
+- How Tall Is $10 Billion Stacked in $100 Bills? (10.92 kilometers (past Mount Everest & commercial jet altitude)): https://ledgerzero.web.app/scale/10-billion-dollars.html
+- How Tall Is $300 Billion (Elon Musk Net Worth Scale) in $100 Bills? (327.7 kilometers (3.3× past the Kármán Line into outer space)): https://ledgerzero.web.app/scale/elon-musk-net-worth.html
+- How Tall Is $1 Trillion Stacked in $100 Bills? (1,092.2 kilometers (2.68× higher than the International Space Station)): https://ledgerzero.web.app/scale/1-trillion-dollars.html
+- How Tall Is the $38 Trillion U.S. National Debt Stacked in $100 Bills? (41,504 kilometers (25,789 miles — laps Earth’s equator with 888 miles to spare)): https://ledgerzero.web.app/scale/us-national-debt-38-trillion.html
+- How Tall Is the $36 Trillion U.S. National Debt in $100 Bills? (39,319 kilometers (higher than geostationary satellites & 10.2% to the Moon)): https://ledgerzero.web.app/scale/us-national-debt-36-trillion.html
+- $1 Million vs $1 Billion: How Big Is the Difference in $100 Bills & Time? (1.09 meters (waist-high) vs 1.092 kilometers (1.32× Burj Khalifa)): https://ledgerzero.web.app/scale/1-million-vs-1-billion.html
+- $1 Billion vs $1 Trillion: Visual Comparison in $100 Bills & Seconds (1.092 km (Burj Khalifa) vs 1,092 km (2.68× Space Station)): https://ledgerzero.web.app/scale/1-billion-vs-1-trillion.html
+- How Tall Is $50 Million Stacked in $100 Bills? (54.6 meters (16-story building / Leaning Tower of Pisa)): https://ledgerzero.web.app/scale/50-million-dollars.html
+- How Tall Is $100 Billion Stacked in $100 Bills? (109.2 kilometers (past the 100 km Kármán Line into outer space)): https://ledgerzero.web.app/scale/100-billion-dollars.html
+- How Tall Is $200 Billion Stacked in $100 Bills? (218.4 kilometers (low-Earth orbital altitude)): https://ledgerzero.web.app/scale/200-billion-dollars.html
