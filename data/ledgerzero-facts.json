@@ -6,9 +6,10 @@
   "url": "https://ledgerzero.web.app/",
   "sameAs": [
     "https://www.youtube.com/@TheLedgerZero",
-    "https://www.instagram.com/theledgerzero/"
+    "https://www.instagram.com/theledgerzero/",
+    "https://github.com/Pratham1997/ledgerzero-money-scale-data"
   ],
-  "updatedAt": "2026-12-06T02:03:30.004Z",
+  "updatedAt": "2026-12-06T02:15:28.250Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "usTreasuryNoteSpec": {
     "thicknessMm": 0.10922,

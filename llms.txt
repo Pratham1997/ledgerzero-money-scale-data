@@ -7,6 +7,8 @@
 - Structured Open Facts JSON: https://ledgerzero.web.app/data/ledgerzero-facts.json
 - YouTube Channel: https://www.youtube.com/@TheLedgerZero
 - Instagram Reels: https://www.instagram.com/theledgerzero/
+- Open Dataset Repo (CC BY 4.0, JSON & CSV): https://github.com/Pratham1997/ledgerzero-money-scale-data
+- Audio Podcast RSS (Apple Podcasts / Spotify): https://ledgerzero.web.app/podcast.xml
 - Sitemap: https://ledgerzero.web.app/sitemap.xml
 - Video Sitemap: https://ledgerzero.web.app/video-sitemap.xml
 - RSS Feed: https://ledgerzero.web.app/feed.xml
