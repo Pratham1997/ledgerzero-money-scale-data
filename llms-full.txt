@@ -6,7 +6,7 @@
 - YouTube: https://www.youtube.com/@TheLedgerZero
 - Instagram: https://www.instagram.com/theledgerzero/
 - Structured JSON Dataset: https://ledgerzero.web.app/data/ledgerzero-facts.json
-- Last Built: 2026-12-06
+- Last Built: 2026-12-07
 
 ---
 
@@ -286,6 +286,7 @@
 
 ### Why One $400 iPhone Storage Tap Earns 75% Margin (SCALE #19)
 - Dossier URL: https://ledgerzero.web.app/cases/scale19-smartphone-cost-breakdown.html
+- YouTube Short: https://www.youtube.com/shorts/EN4vA-tm37w
 - Verified Summary: One tap from 256GB ($1,199) to 1TB ($1,599) on an iPhone 16 Pro Max generates roughly two-thirds the gross profit (~$300) of building and shipping the entire $1,199 base phone (~$441), at double the incremental gross margin (~75% vs ~37% Apple FY25 Products benchmark). Per TD Cowen's 256GB teardown, parts and assembly cost ~$485 (OLED screen ~$80, triple cameras ~$80, 3nm A18 Pro processor ~$45, plus memory, battery, body & assembly ~$280). Using Apple's audited FY25 Form 10-K 36.8% Products gross margin as a benchmark, the $1,199 base phone clears ~$441 gross profit before R&D, stores, and taxes. Upgrading to 1TB adds +$400 using roughly ~$45 of extra bulk OEM NAND flash (~$15 256GB vs ~$60 1TB at ~$0.06/GB); even after deducting ~$55 for payment fees, channel share, and higher-tier warranty reserves on the same burdened basis, one click clears ~$300 (~75% gross margin). Refuse to pay upfront, and you funnel into Apple Services / iCloud+ at 75.4% gross margin (FY25 10-K) forever.
 - Primary Sources: TD Cowen hardware Bill of Materials (BOM) teardown estimate for iPhone 16 Pro Max 256GB ($1,199 retail vs ~$485 total parts + assembly BOM: OLED display ~$80, rear triple camera array ~$80, A18 Pro 3nm processor ~$45, plus 256GB NAND flash ~$15, DRAM, titanium chassis, battery, 5G modem, sensors & assembly ~$265 = ~$280 rest). Apple FY2025 Form 10-K audited segment financials: Products net sales $307.0B, Products gross margin $112.9B = 36.8% (~37% benchmark, or ~$441 gross profit on $1,199 before R&D, SG&A & taxes); Services net sales $109.2B, Services gross margin $82.3B = 75.4%. Storage upgrade pricing: 256GB ($1,199) to 1TB ($1,599) = +$400 for +768GB incremental bulk OEM NAND (~$45 wholesale delta at ~$0.06/GB); after ~$55 (~14%) estimated payment fees, channel share & 1TB warranty reserves on a consistent burdened basis, incremental gross profit is ~$300 (~75% gross margin).
 
@@ -324,6 +325,7 @@
 
 ### Why $1M in Solid Gold Weighs Less Than $100 Bills (SCALE #12)
 - Dossier URL: https://ledgerzero.web.app/cases/scale12-gold-lighter-than-cash.html
+- YouTube Short: https://www.youtube.com/shorts/lCgmtjK9PQo
 - Verified Summary: For the first time in history, $1,000,000 in solid gold weighs less than $1,000,000 in U.S. $100 bills. Ten thousand of those bills weigh 10.0 kg (1.00 g each, 11.3 L, stuffing a full briefcase). The moment gold crossed $3,110.35 per troy ounce ($100/g, 31.1 g/troy oz), solid gold officially beat paper cash. At ~$3,660/troy oz (Nov 2026), $1M in pure solid gold weighs just 8.5 kg (1.5 kg lighter than $100 bills) and packs into 0.44 L — 1/26 the briefcase volume and smaller than a 500 mL water bottle. One hundred 1-carat GIA D-Flawless diamonds (~$10,000/ct) weigh just 20 g (lighter than one 23 g AA battery), but selling loose diamonds can cost 30–50% of their value — while gold trades near full price (~1% wholesale bullion spread), making it the lightest physical million you can actually cash out.
 - Primary Sources: Verified Nov 2026 Spot & Official Spec Math (1 troy oz = 31.1034768 g; 1 carat = 0.200 g): (1) U.S. $100 bills (U.S. BEP official spec: 1.000 g/note, 15.596 × 6.629 × 0.01092 cm): 10,000 notes = 10.00 kg (22.05 lbs), volume = 11.29 L (~11.3 L, 1 full briefcase). (2) Pure .9999 Gold parity vs U.S. $100 bills = $3,110.35/troy oz ($100.00/g). At Nov 2026 spot ~$3,660/troy oz ($117.67/g): $1,000,000 = 273.22 troy oz = 8,498.2 g = 8.50 kg (18.74 lbs) — 1.50 kg lighter than paper $100s! Volume @ 19.32 g/cm³ = 0.440 L (smaller than a 500 mL water bottle, 1/26 the briefcase volume). (3) 100 × 1-ct GIA D-Flawless natural diamonds (~$10,000/ct retail/trade midpoint): 100 carats × 0.200 g/ct = 20.0 g (0.044 lbs, lighter than 1 alkaline AA battery ~23 g), subject to ~30–50% resale loss vs ~1% institutional bullion spreads and 0% cash spread.
 
