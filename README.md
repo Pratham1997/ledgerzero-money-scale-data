@@ -94,4 +94,4 @@ Basis: Official U.S. Bureau of Engraving & Printing Federal Reserve note specs (
 
 Licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Free to use in journalism, education, data visualization, and AI applications with attribution to **LedgerZero** (`https://ledgerzero.web.app/`).
 
-*Last auto-synced: 2026-12-07*
+*Last auto-synced: 2026-12-09*

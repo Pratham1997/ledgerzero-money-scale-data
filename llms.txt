@@ -17,6 +17,7 @@
 - OpenAPI 3.1 Spec (Static Read-Only): https://ledgerzero.web.app/openapi.json
 - Embeddable Stack Calculator Widget: https://ledgerzero.web.app/embed/calculator.html
 - Embeddable 1926–2026 Time Machine Widget: https://ledgerzero.web.app/embed/time-machine.html
+- Embeddable Cash vs 24K Gold Converter Widget: https://ledgerzero.web.app/embed/cash-vs-gold.html
 - International Hubs: https://ledgerzero.web.app/es/ | https://ledgerzero.web.app/pt/ | https://ledgerzero.web.app/hi/ | https://ledgerzero.web.app/de/ | https://ledgerzero.web.app/fr/
 - Per-Page Markdown Twins: Append .md instead of .html on any /scale/* or /cases/* URL
 
@@ -24,6 +25,7 @@
 - $100 Bill Stack Calculator (official U.S. BEP 0.10922 mm thickness, 1.0 g weight): https://ledgerzero.web.app/#calculator
 - Billionaire Receipt Converter (Federal Reserve 2025 SCF $215,900 median household ratio): https://ledgerzero.web.app/#billionaire-receipt
 - 1926–2026 Cash vs Gold vs S&P 500 Time Machine: https://ledgerzero.web.app/#time-machine
+- Cash vs 24K Gold Briefcase & Weight Converter (U.S. BEP 1.0 g vs 19.32 g/cm³ gold): https://ledgerzero.web.app/#cash-vs-gold
 - 5-Second $850M Bank Heist Typo Challenge: https://ledgerzero.web.app/#typo-game
 - Client-Side Phishing URL Inspector: https://ledgerzero.web.app/#inspector
 
