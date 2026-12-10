@@ -9,7 +9,7 @@
     "https://www.instagram.com/theledgerzero/",
     "https://github.com/Pratham1997/ledgerzero-money-scale-data"
   ],
-  "updatedAt": "2026-12-09T10:09:53.508Z",
+  "updatedAt": "2026-12-10T05:12:57.512Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "usTreasuryNoteSpec": {
     "thicknessMm": 0.10922,
@@ -550,6 +550,28 @@
           "a": "Official CPI records show the British pound lost ~98.7% (1926–2026, BoE/ONS), the U.S. dollar lost ~94.8% (1926–2026, BLS), the Indian rupee lost ~99.1% (1958–2026, OECD), and the Japanese yen lost ~99.9% (1926–2026, BoJ/MIC)."
         }
       ]
+    },
+    {
+      "slug": "all-physical-cash-1-percent-world-money",
+      "url": "https://ledgerzero.web.app/scale/all-physical-cash-1-percent-world-money.html",
+      "headline": "How Much of the World’s Money Is Physical Cash vs. Gold, Stocks, Real Estate & Derivatives?",
+      "directAnswer": "Every physical banknote and coin circulating across the entire planet totals roughly $8T–$9 trillion (including ~$2.43T in U.S. currency). Zoom out across the full global financial pyramid and physical cash shrinks to barely ~1% — a single pixel next to all gold ever mined (~$25T, World Gold Council), global stock markets (~$120T, WFE), global real estate ($393.3T, Savills), and $845 trillion in notional OTC derivatives (BIS H2 2025: $669.5T interest rate, $148.7T FX). While the actual gross market value of those derivatives is ~$21.8T, notional contract exposure stands at ~94× all physical cash on Earth.",
+      "landmark": "$9T Cash (~1%) vs $25T Gold vs $120T Stocks vs $393T Real Estate vs $845T Derivatives Notional",
+      "sources": "Bank for International Settlements (BIS) Semiannual OTC Derivatives Statistics (mid/end-2025: $845.7T / $844.6T notional, $21.8T gross market value), Savills Global Real Estate Research ($393.3T), World Federation of Exchanges (~$120T equities), World Gold Council (~224,200 tonnes / ~$25T), Federal Reserve H.6 (~$2.43T U.S. currency in circulation).",
+      "faqs": [
+        {
+          "q": "How much physical cash exists in the entire world?",
+          "a": "Roughly $8 trillion to $9 trillion in physical banknotes and coins combined across every country (with U.S. dollars accounting for about $2.43 trillion at year-end 2025)."
+        },
+        {
+          "q": "Is the $845 trillion derivatives market real cash?",
+          "a": "No — $845 trillion is the notional face value of interest-rate swaps, FX contracts, and leveraged derivatives tracked by the BIS. Their actual gross market replacement value is ~$21.8 trillion, yet notional exposure is ~94× all physical cash on Earth."
+        },
+        {
+          "q": "What is the largest tangible asset class in the world?",
+          "a": "Global real estate at $393.3 trillion (Savills: $286.9T residential, $58.5T commercial, $47.9T agricultural land) — more than triple all global stock markets (~$120T) and ~15× all gold ever mined (~$25T)."
+        }
+      ]
     }
   ],
   "scaleGuides": [
@@ -684,6 +706,16 @@
   ],
   "dossiers": [
     {
+      "episodeId": "scale21-world-money-pyramid",
+      "caseNumber": "SCALE #21",
+      "title": "All Physical Cash on Earth Is Just 1% of World Money",
+      "category": "MONEY SCALE",
+      "url": "https://ledgerzero.web.app/cases/scale21-world-money-pyramid.html",
+      "youtubeUrl": null,
+      "summary": "Every physical banknote and coin circulating across the entire planet totals roughly $9 trillion (BIS / central banks; ~$2.43T in U.S. currency). Zoom out across the global wealth pyramid and physical cash shrinks to a single pixel: all gold ever mined totals ~$25 trillion (World Gold Council), global stock markets reach ~$120 trillion (WFE), and global real estate towers to $393 trillion (Savills 2025). Above them sits the hidden derivatives layer — $845 trillion in notional OTC contracts (BIS H2 2025: $669.5T interest-rate, $148.7T FX). While actual gross market value is ~$22 trillion, notional exposure is 94× all physical cash on Earth, leaving paper bills and coins at barely ~1% of the global financial stack.",
+      "sources": "Primary institutional 2025–2026 benchmarks: (1) Global physical currency in circulation (banknotes & coins worldwide): ~$8T–$9T aggregate estimate (BIS / IMF / Federal Reserve H.6 U.S. currency in circulation ~$2.43T at year-end 2025). (2) All above-ground gold ever mined: ~224,200 metric tons ≈ ~$25T (World Gold Council 2026 benchmark). (3) Global stock market capitalization: ~$120T across global exchanges (World Federation of Exchanges 2025–2026; U.S. equities ~$80T). (4) Global real estate total value: $393.3T ($286.9T residential, $58.5T commercial, $47.9T agricultural land — Savills Global Research 2025). (5) Global OTC derivatives outstanding: $844.6T year-end 2025 / $845.7T mid-2025 notional face value vs. $21.8T (~$22T) gross market value (Bank for International Settlements [BIS] Semiannual OTC Derivatives Statistics, 2025)."
+    },
+    {
       "episodeId": "scale20-gold-in-old-phones",
       "caseNumber": "SCALE #20",
       "title": "1 Tonne of Old Phones vs 1 Tonne of Gold Ore",
@@ -739,7 +771,7 @@
       "title": "Only 10% of U.S. Dollars Exist as Cash",
       "category": "MONEY SCALE",
       "url": "https://ledgerzero.web.app/cases/scale15-only-10-percent-is-cash.html",
-      "youtubeUrl": null,
+      "youtubeUrl": "https://www.youtube.com/shorts/cpBKiFKbv3c",
       "summary": "If every American cashed out today, 90% wouldn't exist as paper — $21.04 trillion sits as digital bank balances and money funds, versus just $2.49 trillion in physical U.S. bills and coins worldwide ($23.53T total M2, Fed H.6 Oct 2026). Federal Reserve research (Ruth Judson) estimates over half of all U.S. cash (~$1.44T, ~6.1% of M2) — including nearly 80% of $100 bills — sits overseas, leaving roughly $1.05 trillion (~4.5% of M2, barely 5 cents per dollar) inside America. Banks invest deposits into loans, government bonds, and digital Fed reserves. When panicked depositors wire out all at once, banks must sell long-term bonds at a loss: on March 9, 2023, Silicon Valley Bank lost $42 billion in one day by phone, with $100 billion more queued by morning. Your balance is real. It's just a bet everyone won't tap withdraw at once.",
       "sources": "Federal Reserve H.6 Money Stock Measures (Oct 2026): Seasonally Adjusted M2 = $23.5328T ($23.53T total = $21.0466T digital balances/deposits/retail MMFs [89.44%] + $2.4862T physical U.S. currency outside Treasury, Fed Banks & vaults [10.56%]). Overseas Cash: Federal Reserve Board research (Ruth Judson / IMF & Chicago Fed) estimates >50%–60% of total U.S. currency value (~$1.44T = 58% of cash = 6.1% of M2) and ~80% of $100 bills circulate abroad, leaving ~$1.05T (42% of cash = 4.5% of M2, roughly 5¢ per U.S.-held dollar) inside America. Exact reconciled M2 total: $21.04T (89.4%) + ~$1.44T (~6.1%) + ~$1.05T (~4.5%) = $23.53T (100.0%). SVB Digital Run: Federal Reserve Review of Supervision & Regulation of Silicon Valley Bank (April 2023) — rate-hike duration losses on long-term bonds + $42B wired out in one day (March 9, 2023) via phones/apps, with $100B more queued for March 10 before FDIC receivership."
     },
