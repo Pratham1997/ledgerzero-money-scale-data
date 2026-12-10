@@ -62,7 +62,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 | [Earning $10,000/Hour Since the Pyramids Still Can’t Pay 1% of the U.S. Debt](https://ledgerzero.web.app/scale/10000-per-hour-since-pyramids.html) | 4,585 yrs nonstop = $402B (0.99% of $40.7T debt) · Interest adds $155M/hr |
 | [A Billionaire’s Receipt: What a $410,000 House Feels Like to a $216B Fortune](https://ledgerzero.web.app/scale/billionaire-receipt-410k-house.html) | $50K car = 5¢ · $410K home = 41¢ · $80M jet = $80 · 40-yr career = 66¢ at $850B |
 | [1,200 Years of the British Pound: From 15 Cows to Less Than 1 Gram of Silver](https://ledgerzero.web.app/scale/1200-years-british-pound.html) | 350g silver (15 cows) → 0.99g sterling (-99.7%) · Even holding silver lost -98.9% vs cows |
-| [How Much of the World’s Money Is Physical Cash vs. Gold, Stocks, Real Estate & Derivatives?](https://ledgerzero.web.app/scale/all-physical-cash-1-percent-world-money.html) | $9T Cash (~1%) vs $25T Gold vs $120T Stocks vs $393T Real Estate vs $845T Derivatives Notional |
+| [How Much Physical Cash Exists Per Person on Earth vs. M2 Money, Gold, Stocks, Bonds & Real Estate?](https://ledgerzero.web.app/scale/all-physical-cash-1-percent-world-money.html) | $9T Cash (~$1,100/person, 1.3%) inside ~$105T M2 Money vs $687T Gross Global Assets ($393T Real Estate = 44× Cash) |
 
 ---
 
