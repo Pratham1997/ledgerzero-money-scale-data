@@ -14,7 +14,8 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 ## Interactive Tools & Embeddable Widgets
 
 - **[$100 Bill Stack Calculator](https://ledgerzero.web.app/#calculator)** — Convert any dollar figure into exact stack height (0.10922 mm / note) and metric weight (1.0 g / note).
-- **[Embeddable Stack Calculator Widget](https://ledgerzero.web.app/embed/calculator.html)** — Free responsive `<iframe>` widget for journalists, educators, blogs, and newsletters.
+- **[Side-by-Side Comparison Hub](https://ledgerzero.web.app/compare/)** — 8 primary-source comparison matrices (HTML + Markdown twins).
+- **[Embeddable Widgets](https://ledgerzero.web.app/embed/calculator.html)** — Free responsive `<iframe>` widgets: [Stack Calculator](https://ledgerzero.web.app/embed/calculator.html) · [1926–2026 Time Machine](https://ledgerzero.web.app/embed/time-machine.html) · [Cash vs 24K Gold Converter](https://ledgerzero.web.app/embed/cash-vs-gold.html).
 - **[Billionaire Receipt Converter](https://ledgerzero.web.app/#billionaire-receipt)** — Compare any purchase against the Federal Reserve 2025 SCF median U.S. household net worth ($215,900) vs billionaire fortunes.
 - **[5-Second $850M Bank Heist Typo Challenge](https://ledgerzero.web.app/#typo-game)** — Interactive SWIFT compliance test based on the 2016 Bangladesh Bank heist.
 - **Global Language Hubs:** [Español](https://ledgerzero.web.app/es/) · [Português](https://ledgerzero.web.app/pt/) · [हिन्दी](https://ledgerzero.web.app/hi/) · [Deutsch](https://ledgerzero.web.app/de/) · [Français](https://ledgerzero.web.app/fr/)
@@ -25,11 +26,27 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 | File | Format | Contents |
 | :--- | :--- | :--- |
-| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (26 direct-answer guides, 16 bill-stack benchmarks, 28 episode dossiers) |
+| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (26 direct-answer guides, 8 comparisons, 16 bill-stack benchmarks, 28 episode dossiers) |
+| [`data/comparisons.csv`](./data/comparisons.csv) | CSV | All 8 head-to-head Money Scale comparison matrices + Markdown links |
 | [`data/topic-guides.csv`](./data/topic-guides.csv) | CSV | All 26 direct-answer Money Scale & Cyber Heist benchmarks + primary sources |
 | [`data/dollar-stack-heights.csv`](./data/dollar-stack-heights.csv) | CSV | Exact U.S. BEP `$100` bill counts, stack heights (meters), and weights (kg) |
 | [`data/episode-dossiers.csv`](./data/episode-dossiers.csv) | CSV | All 28 LedgerZero documentary dossiers + YouTube Short links |
 | [`llms-full.txt`](./llms-full.txt) | Markdown | Single-file LLM / RAG grounding compendium |
+
+---
+
+## Side-by-Side Comparison Matrices (8 Benchmarks)
+
+| Comparison Matrix | Verified Primary-Source Verdict |
+| :--- | :--- |
+| [$1M vs $1B vs $1T](https://ledgerzero.web.app/compare/million-vs-billion-vs-trillion.html) ([.md](https://ledgerzero.web.app/compare/million-vs-billion-vs-trillion.md)) | 1,000× Jump Each Tier — $1B Clears the Burj Khalifa; $1T Clears the ISS by 2.7× |
+| [Cash vs 24K Gold Weight](https://ledgerzero.web.app/compare/cash-vs-gold-weight.html) ([.md](https://ledgerzero.web.app/compare/cash-vs-gold-weight.md)) | 24K Gold Is Lighter AND 25× Smaller Than $100 Bills at $1M (At ~$115/g Spot) |
+| [$10K Gold vs Diamond Resale](https://ledgerzero.web.app/compare/gold-vs-diamond-resale.html) ([.md](https://ledgerzero.web.app/compare/gold-vs-diamond-resale.md)) | Gold Retains ~95% Instantly; Mined Diamonds Lose ~55%–65%; Lab Ring + Cash Keeps $8,500+ Liquid |
+| [Cash vs Gold vs S&P 500 (100 Yrs)](https://ledgerzero.web.app/compare/cash-vs-gold-vs-sp500-100-years.html) ([.md](https://ledgerzero.web.app/compare/cash-vs-gold-vs-sp500-100-years.md)) | Paper Cash Erodes (-94.8%), Gold Preserves Purchasing Power (~173×), Equities Compound Generational Wealth (~22,730×) |
+| [Cash vs M2 vs Global Assets](https://ledgerzero.web.app/compare/physical-cash-vs-m2-vs-global-assets.html) ([.md](https://ledgerzero.web.app/compare/physical-cash-vs-m2-vs-global-assets.md)) | Only 1.3% Is Paper Cash & 15.3% Is M2 Money — In a Simultaneous Exit, Asset Prices Crash First |
+| [Penny Doubled vs $1M Cash](https://ledgerzero.web.app/compare/penny-doubled-vs-1-million.html) ([.md](https://ledgerzero.web.app/compare/penny-doubled-vs-1-million.md)) | The Penny Wins 5.4× on Paper ($5.37M vs $1M) — But Weighs 148,000× More in Physical Coins |
+| [Old Phones vs Gold Ore](https://ledgerzero.web.app/compare/old-phones-vs-gold-ore.html) ([.md](https://ledgerzero.web.app/compare/old-phones-vs-gold-ore.md)) | Old Phones Are 37× Richer in Gold Than Ore — But Lithium Batteries & Reverse Logistics Shrink Net Profit to ~$2/Phone |
+| [Printer Ink vs Blood vs Gold](https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.html) ([.md](https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.md)) | Branded Home Printer Ink Costs 12.5× More Per Liter Than Human Blood — Only Beaten by Extreme Bio-Venoms & Liquid Gold |
 
 ---
 
@@ -95,4 +112,4 @@ Basis: Official U.S. Bureau of Engraving & Printing Federal Reserve note specs (
 
 Licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Free to use in journalism, education, data visualization, and AI applications with attribution to **LedgerZero** (`https://ledgerzero.web.app/`).
 
-*Last auto-synced: 2026-12-10*
+*Last auto-synced: 2026-12-11*
