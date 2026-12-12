@@ -26,11 +26,11 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 | File | Format | Contents |
 | :--- | :--- | :--- |
-| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (26 direct-answer guides, 8 comparisons, 16 bill-stack benchmarks, 28 episode dossiers) |
+| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (27 direct-answer guides, 8 comparisons, 16 bill-stack benchmarks, 29 episode dossiers) |
 | [`data/comparisons.csv`](./data/comparisons.csv) | CSV | All 8 head-to-head Money Scale comparison matrices + Markdown links |
-| [`data/topic-guides.csv`](./data/topic-guides.csv) | CSV | All 26 direct-answer Money Scale & Cyber Heist benchmarks + primary sources |
+| [`data/topic-guides.csv`](./data/topic-guides.csv) | CSV | All 27 direct-answer Money Scale & Cyber Heist benchmarks + primary sources |
 | [`data/dollar-stack-heights.csv`](./data/dollar-stack-heights.csv) | CSV | Exact U.S. BEP `$100` bill counts, stack heights (meters), and weights (kg) |
-| [`data/episode-dossiers.csv`](./data/episode-dossiers.csv) | CSV | All 28 LedgerZero documentary dossiers + YouTube Short links |
+| [`data/episode-dossiers.csv`](./data/episode-dossiers.csv) | CSV | All 29 LedgerZero documentary dossiers + YouTube Short links |
 | [`llms-full.txt`](./llms-full.txt) | Markdown | Single-file LLM / RAG grounding compendium |
 
 ---
@@ -50,7 +50,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 ---
 
-## Verified Money Scale & Cyber Heist Benchmarks (26 Guides)
+## Verified Money Scale & Cyber Heist Benchmarks (27 Guides)
 
 | Topic & Primary-Source Breakdown | Verified Key Benchmark |
 | :--- | :--- |
@@ -80,6 +80,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 | [A Billionaire’s Receipt: What a $410,000 House Feels Like to a $216B Fortune](https://ledgerzero.web.app/scale/billionaire-receipt-410k-house.html) | $50K car = 5¢ · $410K home = 41¢ · $80M jet = $80 · 40-yr career = 66¢ at $850B |
 | [1,200 Years of the British Pound: From 15 Cows to Less Than 1 Gram of Silver](https://ledgerzero.web.app/scale/1200-years-british-pound.html) | 350g silver (15 cows) → 0.99g sterling (-99.7%) · Even holding silver lost -98.9% vs cows |
 | [How Much Physical Cash Exists Per Person on Earth vs. M2 Money, Gold, Stocks, Bonds & Real Estate?](https://ledgerzero.web.app/scale/all-physical-cash-1-percent-world-money.html) | $9T Cash (~$1,100/person, 1.3%) inside ~$105T M2 Money vs $687T Gross Global Assets ($393T Real Estate = 44× Cash) |
+| [Why Does 1 Gram of Antimatter Cost $62.5 Trillion — And How Much Energy Does It Actually Pack?](https://ledgerzero.web.app/scale/antimatter-cost-62-trillion-per-gram.html) | $62.5T/gram (1.64× U.S. $38T Debt) · 10⁻¹⁰ CERN Yield (< 1 ng Ever Made = 1 Bulb for Minutes) · 43 kt (~3× Hiroshima) in 1 Paperclip Mass |
 
 ---
 
@@ -112,4 +113,4 @@ Basis: Official U.S. Bureau of Engraving & Printing Federal Reserve note specs (
 
 Licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Free to use in journalism, education, data visualization, and AI applications with attribution to **LedgerZero** (`https://ledgerzero.web.app/`).
 
-*Last auto-synced: 2026-12-11*
+*Last auto-synced: 2026-12-12*
