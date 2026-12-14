@@ -14,7 +14,8 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 ## Interactive Tools & Embeddable Widgets
 
 - **[$100 Bill Stack Calculator](https://ledgerzero.web.app/#calculator)** — Convert any dollar figure into exact stack height (0.10922 mm / note) and metric weight (1.0 g / note).
-- **[Side-by-Side Comparison Hub](https://ledgerzero.web.app/compare/)** — 8 primary-source comparison matrices (HTML + Markdown twins).
+- **[Side-by-Side Comparison Hub](https://ledgerzero.web.app/compare/)** — 9 primary-source comparison matrices (HTML + Markdown twins).
+- **[Decision Glossary (18 DefinedTerms)](https://ledgerzero.web.app/glossary/)** — Schema.org `DefinedTermSet` financial scale, physics & cyber-forensics definitions ([Markdown](https://ledgerzero.web.app/glossary/index.md)).
 - **[Embeddable Widgets](https://ledgerzero.web.app/embed/calculator.html)** — Free responsive `<iframe>` widgets: [Stack Calculator](https://ledgerzero.web.app/embed/calculator.html) · [1926–2026 Time Machine](https://ledgerzero.web.app/embed/time-machine.html) · [Cash vs 24K Gold Converter](https://ledgerzero.web.app/embed/cash-vs-gold.html).
 - **[Billionaire Receipt Converter](https://ledgerzero.web.app/#billionaire-receipt)** — Compare any purchase against the Federal Reserve 2025 SCF median U.S. household net worth ($215,900) vs billionaire fortunes.
 - **[5-Second $850M Bank Heist Typo Challenge](https://ledgerzero.web.app/#typo-game)** — Interactive SWIFT compliance test based on the 2016 Bangladesh Bank heist.
@@ -26,8 +27,9 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 | File | Format | Contents |
 | :--- | :--- | :--- |
-| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (27 direct-answer guides, 8 comparisons, 16 bill-stack benchmarks, 29 episode dossiers) |
-| [`data/comparisons.csv`](./data/comparisons.csv) | CSV | All 8 head-to-head Money Scale comparison matrices + Markdown links |
+| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (27 direct-answer guides, 9 comparisons, 18 glossary terms, 16 bill-stack benchmarks, 29 episode dossiers) |
+| [`data/comparisons.csv`](./data/comparisons.csv) | CSV | All 9 head-to-head Money Scale comparison matrices + Markdown links |
+| [`data/glossary.csv`](./data/glossary.csv) | CSV | All 18 Schema.org `DefinedTerm` glossary entries + institutional sources |
 | [`data/topic-guides.csv`](./data/topic-guides.csv) | CSV | All 27 direct-answer Money Scale & Cyber Heist benchmarks + primary sources |
 | [`data/dollar-stack-heights.csv`](./data/dollar-stack-heights.csv) | CSV | Exact U.S. BEP `$100` bill counts, stack heights (meters), and weights (kg) |
 | [`data/episode-dossiers.csv`](./data/episode-dossiers.csv) | CSV | All 29 LedgerZero documentary dossiers + YouTube Short links |
@@ -35,7 +37,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 ---
 
-## Side-by-Side Comparison Matrices (8 Benchmarks)
+## Side-by-Side Comparison Matrices (9 Benchmarks)
 
 | Comparison Matrix | Verified Primary-Source Verdict |
 | :--- | :--- |
@@ -47,6 +49,32 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 | [Penny Doubled vs $1M Cash](https://ledgerzero.web.app/compare/penny-doubled-vs-1-million.html) ([.md](https://ledgerzero.web.app/compare/penny-doubled-vs-1-million.md)) | The Penny Wins 5.4× on Paper ($5.37M vs $1M) — But Weighs 148,000× More in Physical Coins |
 | [Old Phones vs Gold Ore](https://ledgerzero.web.app/compare/old-phones-vs-gold-ore.html) ([.md](https://ledgerzero.web.app/compare/old-phones-vs-gold-ore.md)) | Old Phones Are 37× Richer in Gold Than Ore — But Lithium Batteries & Reverse Logistics Shrink Net Profit to ~$2/Phone |
 | [Printer Ink vs Blood vs Gold](https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.html) ([.md](https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.md)) | Branded Home Printer Ink Costs 12.5× More Per Liter Than Human Blood — Only Beaten by Extreme Bio-Venoms & Liquid Gold |
+| [Antimatter vs Nuclear vs Gold](https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.html) ([.md](https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.md)) | 1 Gram of Antimatter Costs 540 Billion× More Than Gold and Packs ~2,200× More Energy Than Uranium-235 — Yet Requires −269°C Magnetic Traps |
+
+---
+
+## Financial Scale, Physics & Forensics Glossary (18 Terms)
+
+| Verified Term | Key Benchmark | Category |
+| :--- | :--- | :--- |
+| [M2 Money Supply](https://ledgerzero.web.app/glossary/#m2-money-supply) | ~$22T U.S. · ~$105T Global | Monetary Scale |
+| [Notional Derivatives Value](https://ledgerzero.web.app/glossary/#notional-derivatives-value) | ~$845T Face · ~$21.8T Market · ~$3–4T Net | Monetary Scale |
+| [Physical Cash Ratio](https://ledgerzero.web.app/glossary/#physical-cash-ratio) | ~$9T Worldwide · ~$1,100 / Person (1.31%) | Monetary Scale |
+| [Antimatter Production Cost (Antihydrogen)](https://ledgerzero.web.app/glossary/#antimatter-production-cost) | ~$62.5T/g (1999 Nominal) · ~$120T Today | Extreme Physics & Cost Scale |
+| [Mass-Energy Equivalence (E = mc²)](https://ledgerzero.web.app/glossary/#mass-energy-equivalence) | 1g + 1g = 1.80 × 10¹⁴ J (~43 kt TNT) | Extreme Physics & Cost Scale |
+| [Cryogenic Penning-Malmberg Magnetic Trap](https://ledgerzero.web.app/glossary/#cryogenic-penning-trap) | −269°C (4 K) Liquid Helium · Ultra-High Vacuum | Extreme Physics & Cost Scale |
+| [U.S. Federal Reserve Note Physical Specs](https://ledgerzero.web.app/glossary/#currency-stack-physics) | 0.10922 mm Thick · 1.00 g Mass / Note | Currency & Density Physics |
+| [Gold vs. Cash Density Paradox](https://ledgerzero.web.app/glossary/#gold-vs-cash-density-paradox) | $1M Gold ≈ 8.7 kg vs $1M Cash = 10.0 kg | Currency & Density Physics |
+| [Troy Ounce vs. Avoirdupois Ounce](https://ledgerzero.web.app/glossary/#troy-ounce-vs-avoirdupois) | 31.1035 g (Troy) vs 28.3495 g (Standard) | Currency & Density Physics |
+| [Urban Mining Gold Yield](https://ledgerzero.web.app/glossary/#urban-mining-gold-yield) | ~187 g/t Old Phones vs ~5 g/t Gold Ore (37×) | Commodity & Tech Economics |
+| [Retail Jewelry Markup vs. Bullion Spot Spread](https://ledgerzero.web.app/glossary/#retail-markup-vs-spot-melt) | ~95% Bullion Resale vs ~35%–45% Mined Ring | Commodity & Tech Economics |
+| [NAND Storage-Tier Margin Arbitrage](https://ledgerzero.web.app/glossary/#storage-tier-gross-margin) | +$400 Upgrade · ~$55 Cost · ~75% Margin | Commodity & Tech Economics |
+| [Cumulative CPI Purchasing-Power Erosion](https://ledgerzero.web.app/glossary/#cumulative-cpi-erosion) | 1926–2026: USD −94.8% · GBP −98.7% · JPY −99.9% | Historical Purchasing Power |
+| [Tower Pound (Pound Sterling Origin)](https://ledgerzero.web.app/glossary/#tower-pound-sterling) | 350 g Silver (~15 Cows) → 0.99 g Silver Today | Historical Purchasing Power |
+| [Hyperinflation Doubling Time](https://ledgerzero.web.app/glossary/#hyperinflation-doubling-time) | Hungary 1946: Prices Doubled Every 15.6 Hours | Historical Purchasing Power |
+| [SWIFT Payment Routing & Sanctions Filter](https://ledgerzero.web.app/glossary/#swift-routing-typo) | $81M Stolen · $850M Blocked by "Fandation" Typo | Financial & Cyber Forensics |
+| [Business Email Compromise (BEC) Invoice Fraud](https://ledgerzero.web.app/glossary/#business-email-compromise) | $122M Wired by Google & Facebook (Zero Malware) | Financial & Cyber Forensics |
+| [Discharge-for-Value Mistake Wire Doctrine](https://ledgerzero.web.app/glossary/#discharge-for-value-doctrine) | $893.9M Wired by Citibank · 2 Missed Checkboxes | Financial & Cyber Forensics |
 
 ---
 
@@ -113,4 +141,4 @@ Basis: Official U.S. Bureau of Engraving & Printing Federal Reserve note specs (
 
 Licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Free to use in journalism, education, data visualization, and AI applications with attribution to **LedgerZero** (`https://ledgerzero.web.app/`).
 
-*Last auto-synced: 2026-12-12*
+*Last auto-synced: 2026-12-14*

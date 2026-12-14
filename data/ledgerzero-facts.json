@@ -9,7 +9,7 @@
     "https://www.instagram.com/theledgerzero/",
     "https://github.com/Pratham1997/ledgerzero-money-scale-data"
   ],
-  "updatedAt": "2026-12-12T16:11:41.446Z",
+  "updatedAt": "2026-12-14T10:17:03.735Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "usTreasuryNoteSpec": {
     "thicknessMm": 0.10922,
@@ -814,6 +814,216 @@
       "url": "https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.html",
       "markdownUrl": "https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.md",
       "sources": "Consumer Reports / OEM cartridge yield specs (4 ml / $36), U.S. hospital blood acquisition benchmarks (AABB / Red Cross ~$320/unit), horseshoe crab LAL lysate market pricing, World Gold Council spot."
+    },
+    {
+      "slug": "antimatter-vs-gold-vs-nuclear-fuel",
+      "shortTitle": "Antimatter vs Nuclear vs Gold",
+      "headline": "1 Gram of Antimatter ($62.5T) vs. Uranium-235 vs. 24K Gold: Exact Cost & Energy Density Compared",
+      "verdict": "1 Gram of Antimatter Costs 540 Billion× More Than Gold and Packs ~2,200× More Energy Than Uranium-235 — Yet Requires −269°C Magnetic Traps",
+      "directAnswer": "Comparing 1 gram of 24K gold (~$115), 1 gram of nuclear fission fuel (Uranium-235, releasing ~8.2 × 10¹⁰ joules ≈ 20 tons of TNT via ~0.09% mass conversion), and 1 gram of antihydrogen antimatter reveals the absolute ceiling of physical energy density. Under Einstein’s E = mc², 1g of antimatter annihilating with 1g of ordinary matter converts 100% of its 2-gram mass into 1.80 × 10¹⁴ joules (~43 kilotons of TNT — nearly 3× Hiroshima, or ~2,200× Uranium-235 per gram) inside the mass of a single paperclip. However, NASA’s 1999 production benchmark put antihydrogen at ~$62.5 trillion per gram (~$120T in 2026 USD) because CERN’s accelerators operate at ~10⁻¹⁰ efficiency and every atom CERN has ever made (< 1 nanogram) would barely light one electric bulb for a few minutes.",
+      "url": "https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.html",
+      "markdownUrl": "https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.md",
+      "sources": "NASA Marshall Space Flight Center (Dr. Harold Gerrish, 1999 antihydrogen cost benchmark), CERN Antimatter Factory FAQ (10⁻¹⁰ efficiency, <1 ng total CERN output), IAEA nuclear fission/fusion energy densities, World Gold Council spot (~$115/g)."
+    }
+  ],
+  "glossary": [
+    {
+      "slug": "m2-money-supply",
+      "term": "M2 Money Supply",
+      "category": "Monetary Scale",
+      "keyFigure": "~$22T U.S. · ~$105T Global",
+      "definition": "M2 money supply measures a nation’s broadly liquid money: all physical banknotes and coins in circulation plus checking accounts, savings deposits, small time deposits, and retail money market funds.",
+      "nuance": "Physical paper cash is only ~10.6% of U.S. M2 (~$2.43T inside ~$22T) and ~8.6% of global M2 (~$9T inside ~$105T, IMF/central banks). Gross global assets (~$687T) are 6.5× larger than all global M2.",
+      "sources": "Federal Reserve H.6 Monetary Aggregates; IMF Global Monetary Statistics (2025–2026).",
+      "url": "https://ledgerzero.web.app/glossary/#m2-money-supply",
+      "relatedUrl": "https://ledgerzero.web.app/compare/physical-cash-vs-m2-vs-global-assets.html"
+    },
+    {
+      "slug": "notional-derivatives-value",
+      "term": "Notional Derivatives Value",
+      "category": "Monetary Scale",
+      "keyFigure": "~$845T Face · ~$21.8T Market · ~$3–4T Net",
+      "definition": "Notional derivatives value is the face principal used to calculate contractual interest-rate, FX, or equity swap payments — not cash sitting in bank vaults or actual capital at risk.",
+      "nuance": "Bank for International Settlements (BIS H2 2025) data shows ~$845 trillion in gross OTC derivatives notional corresponds to ~$21.8 trillion in gross market replacement value and roughly ~$3T–$4T in net credit exposure after bilateral netting.",
+      "sources": "Bank for International Settlements (BIS) Semiannual OTC Derivatives Statistics (H2 2025).",
+      "url": "https://ledgerzero.web.app/glossary/#notional-derivatives-value",
+      "relatedUrl": "https://ledgerzero.web.app/scale/all-physical-cash-1-percent-world-money.html"
+    },
+    {
+      "slug": "physical-cash-ratio",
+      "term": "Physical Cash Ratio",
+      "category": "Monetary Scale",
+      "keyFigure": "~$9T Worldwide · ~$1,100 / Person (1.31%)",
+      "definition": "The physical cash ratio is the share of total monetary supply or gross asset wealth that exists as tangible paper banknotes and coins rather than digital bank ledger entries or titled assets.",
+      "nuance": "Dividing all ~$9 trillion of circulating global currency across 8.2 billion people leaves barely ~$1,100 per person — just 1.31% of the ~$687 trillion global asset stack ($393.3T real estate, $260T stocks/bonds, $25T gold).",
+      "sources": "BIS Currency Statistics; Federal Reserve H.6; Savills Global Real Estate Research (2025).",
+      "url": "https://ledgerzero.web.app/glossary/#physical-cash-ratio",
+      "relatedUrl": "https://ledgerzero.web.app/cases/scale21-world-money-pyramid.html"
+    },
+    {
+      "slug": "antimatter-production-cost",
+      "term": "Antimatter Production Cost (Antihydrogen)",
+      "category": "Extreme Physics & Cost Scale",
+      "keyFigure": "~$62.5T/g (1999 Nominal) · ~$120T Today",
+      "definition": "Antimatter production cost is NASA’s 1999 theoretical extrapolation of manufacturing one full gram of antihydrogen using particle accelerators, estimated at ~$62.5 trillion per gram (~$120T inflation-adjusted to 2026 USD).",
+      "nuance": "CERN’s Antimatter Factory operates near 10⁻¹⁰ energy efficiency (10 billion joules input per joule trapped). At CERN’s nanogram-scale production rate, 1 gram would take billions of years, and all antimatter ever made at CERN (< 1 nanogram) would barely light one electric bulb for a few minutes.",
+      "sources": "NASA Marshall Space Flight Center (Dr. Harold Gerrish, 1999); CERN Antimatter Factory FAQ (home.cern).",
+      "url": "https://ledgerzero.web.app/glossary/#antimatter-production-cost",
+      "relatedUrl": "https://ledgerzero.web.app/scale/antimatter-cost-62-trillion-per-gram.html"
+    },
+    {
+      "slug": "mass-energy-equivalence",
+      "term": "Mass-Energy Equivalence (E = mc²)",
+      "category": "Extreme Physics & Cost Scale",
+      "keyFigure": "1g + 1g = 1.80 × 10¹⁴ J (~43 kt TNT)",
+      "definition": "Mass-energy equivalence (E = mc²) states that matter and energy are interchangeable at the speed of light squared, meaning 1 gram of antimatter annihilating with 1 gram of ordinary matter converts 2 grams of mass into 1.80 × 10¹⁴ joules.",
+      "nuance": "That 43-kiloton total energy yield equals roughly 2.87× the 15-kiloton Hiroshima bomb packed into the 1.0-gram mass of a single metal paperclip — though hadronic proton-antiproton annihilation emits a significant share as penetrating neutrinos and high-energy gamma rays.",
+      "sources": "Einstein Special Relativity (E = mc²); CERN Antiproton Annihilation Physics.",
+      "url": "https://ledgerzero.web.app/glossary/#mass-energy-equivalence",
+      "relatedUrl": "https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.html"
+    },
+    {
+      "slug": "cryogenic-penning-trap",
+      "term": "Cryogenic Penning-Malmberg Magnetic Trap",
+      "category": "Extreme Physics & Cost Scale",
+      "keyFigure": "−269°C (4 K) Liquid Helium · Ultra-High Vacuum",
+      "definition": "A cryogenic Penning-Malmberg trap is an ultra-high-vacuum electromagnetic chamber cooled by liquid helium near 4 Kelvin (−269°C) that suspends charged antimatter particles using magnetic and electric fields so they never touch ordinary matter walls.",
+      "nuance": "Because any wall contact triggers immediate annihilation into radiation, losing magnetic containment power for even a split second causes trapped antimatter to drift into the chamber wall and vanish.",
+      "sources": "CERN ALPHA Collaboration Technical Specifications (home.cern).",
+      "url": "https://ledgerzero.web.app/glossary/#cryogenic-penning-trap",
+      "relatedUrl": "https://ledgerzero.web.app/cases/scale22-antimatter-cost-per-gram.html"
+    },
+    {
+      "slug": "currency-stack-physics",
+      "term": "U.S. Federal Reserve Note Physical Specs",
+      "category": "Currency & Density Physics",
+      "keyFigure": "0.10922 mm Thick · 1.00 g Mass / Note",
+      "definition": "Every modern U.S. Federal Reserve banknote — from $1 to $100 — has identical official dimensions of 155.956 × 66.294 × 0.10922 millimeters (0.0043 inches thick) and weighs exactly 1.0 gram.",
+      "nuance": "Those exact Bureau of Engraving and Printing specs mean $1M in $100 bills stacks 1.09 m (10 kg), $1B rises 1.09 km (past the Burj Khalifa), $1T reaches 1,092 km (2.7× the ISS), and $38T in U.S. national debt towers 41,500 km (25,800 miles) past GPS satellite orbit.",
+      "sources": "U.S. Bureau of Engraving and Printing (BEP) Official Currency Dimensions.",
+      "url": "https://ledgerzero.web.app/glossary/#currency-stack-physics",
+      "relatedUrl": "https://ledgerzero.web.app/#calculator"
+    },
+    {
+      "slug": "gold-vs-cash-density-paradox",
+      "term": "Gold vs. Cash Density Paradox",
+      "category": "Currency & Density Physics",
+      "keyFigure": "$1M Gold ≈ 8.7 kg vs $1M Cash = 10.0 kg",
+      "definition": "The gold vs. cash density paradox occurs whenever gold trades above $100 per gram ($3,110.35/troy oz): at that threshold, $1 million in solid 24K gold becomes strictly lighter — and 25× smaller in volume — than $1 million in U.S. $100 bills.",
+      "nuance": "At ~$115/g (~$3,570/ozt) and 19.32 g/cm³ density, $1M in 24K gold weighs ~8.7 kg (0.45 liters — fitting in a 500 ml bottle), compared to 10.0 kg (11.4 liters — one full briefcase) in $100 bills.",
+      "sources": "U.S. BEP (1.0 g/note); World Gold Council / LBMA Spot; IUPAC Density of Gold (19.32 g/cm³).",
+      "url": "https://ledgerzero.web.app/glossary/#gold-vs-cash-density-paradox",
+      "relatedUrl": "https://ledgerzero.web.app/compare/cash-vs-gold-weight.html"
+    },
+    {
+      "slug": "troy-ounce-vs-avoirdupois",
+      "term": "Troy Ounce vs. Avoirdupois Ounce",
+      "category": "Currency & Density Physics",
+      "keyFigure": "31.1035 g (Troy) vs 28.3495 g (Standard)",
+      "definition": "A troy ounce (ozt) is the global precious-metals mass standard equal to exactly 31.1034768 grams — roughly 9.7% heavier than a standard U.S. avoirdupois food ounce (28.3495 grams).",
+      "nuance": "Precious-metal spot prices for gold, silver, and platinum are always quoted per troy ounce (12 troy ounces per troy pound = 373.24 g), whereas everyday retail goods use 16 avoirdupois ounces per pound (453.59 g).",
+      "sources": "NIST Handbook 44 Weights and Measures; London Bullion Market Association (LBMA).",
+      "url": "https://ledgerzero.web.app/glossary/#troy-ounce-vs-avoirdupois",
+      "relatedUrl": "https://ledgerzero.web.app/#cash-vs-gold"
+    },
+    {
+      "slug": "urban-mining-gold-yield",
+      "term": "Urban Mining Gold Yield",
+      "category": "Commodity & Tech Economics",
+      "keyFigure": "~187 g/t Old Phones vs ~5 g/t Gold Ore (37×)",
+      "definition": "Urban mining gold yield measures recoverable precious-metal concentration in discarded electronic waste versus natural mineral ore: one metric tonne of old smartphones (~5,500 units) holds ~187 grams of gold compared to ~5 grams in high-grade mine ore.",
+      "nuance": "Despite being 37× richer in gold (~$21,500/tonne at $115/g), over 75% of 62M tonnes of annual global e-waste goes unrecycled because reverse logistics, fire-risk lithium battery removal, data wiping, and smelting compress net profit to ~$2–$4 per phone.",
+      "sources": "U.S. EPA / United Nations University (~34 mg Au/phone); UN Global E-Waste Monitor 2024.",
+      "url": "https://ledgerzero.web.app/glossary/#urban-mining-gold-yield",
+      "relatedUrl": "https://ledgerzero.web.app/compare/old-phones-vs-gold-ore.html"
+    },
+    {
+      "slug": "retail-markup-vs-spot-melt",
+      "term": "Retail Jewelry Markup vs. Bullion Spot Spread",
+      "category": "Commodity & Tech Economics",
+      "keyFigure": "~95% Bullion Resale vs ~35%–45% Mined Ring",
+      "definition": "Retail markup vs. spot spread contrasts investment bullion (which trades within ~3%–6% of live melt price) against retail diamond jewelry (whose 100%–200% showroom markup disappears instantly upon secondary resale).",
+      "nuance": "Selling $10,000 of 24K gold five minutes later typically recovers ~$9,400–$9,600, whereas a $10,000 mined diamond ring draws ~$3,500–$4,500 wholesale bids; buying a $1,500 lab ring and keeping $8,500 cash retains more liquidity even if the lab stone resells near $0.",
+      "sources": "World Gold Council; Edahn Golan / Tenoris Jewelry Retail & Wholesale Index.",
+      "url": "https://ledgerzero.web.app/glossary/#retail-markup-vs-spot-melt",
+      "relatedUrl": "https://ledgerzero.web.app/compare/gold-vs-diamond-resale.html"
+    },
+    {
+      "slug": "storage-tier-gross-margin",
+      "term": "NAND Storage-Tier Margin Arbitrage",
+      "category": "Commodity & Tech Economics",
+      "keyFigure": "+$400 Upgrade · ~$55 Cost · ~75% Margin",
+      "definition": "Storage-tier margin arbitrage is the hardware pricing strategy of charging $100–$400+ retail step-ups for higher-capacity flash memory tiers whose incremental NAND component cost is only a small fraction of the upgrade price.",
+      "nuance": "While a flagship smartphone’s base bill of materials leaves roughly ~36%–38% hardware gross margin, upgrading from base storage to 1TB uses the exact same display, camera, and SoC while capturing ~75% incremental margin — or steering users into ~75%+ gross-margin recurring cloud subscriptions.",
+      "sources": "Apple FY2025 Form 10-K (Products vs Services Gross Margin); Counterpoint / TechInsights BOM Audits.",
+      "url": "https://ledgerzero.web.app/glossary/#storage-tier-gross-margin",
+      "relatedUrl": "https://ledgerzero.web.app/scale/smartphone-cost-to-build-breakdown.html"
+    },
+    {
+      "slug": "cumulative-cpi-erosion",
+      "term": "Cumulative CPI Purchasing-Power Erosion",
+      "category": "Historical Purchasing Power",
+      "keyFigure": "1926–2026: USD −94.8% · GBP −98.7% · JPY −99.9%",
+      "definition": "Cumulative CPI erosion measures how much real goods-and-services purchasing power a fixed unit of uninvested paper currency loses over decades of compounding consumer price inflation.",
+      "nuance": "Between 1926 and 2026, a paper $20 bill lost 94.8% of its real value ($1.05 in 1926 terms), while a 1926 $20 gold coin rose to ~$3,453 (9× real) and $20 in the S&P 500 with dividends reinvested compounded to ~$454,593 (1,193× real).",
+      "sources": "U.S. Bureau of Labor Statistics CPI-U; Bank of England / ONS; Ibbotson SBBI Total Return.",
+      "url": "https://ledgerzero.web.app/glossary/#cumulative-cpi-erosion",
+      "relatedUrl": "https://ledgerzero.web.app/#time-machine"
+    },
+    {
+      "slug": "tower-pound-sterling",
+      "term": "Tower Pound (Pound Sterling Origin)",
+      "category": "Historical Purchasing Power",
+      "keyFigure": "350 g Silver (~15 Cows) → 0.99 g Silver Today",
+      "definition": "The Tower pound was the Anglo-Saxon monetary weight standard equal to ~350 grams of 92.5% sterling silver struck into 240 silver pennies — the literal origin of the British currency name \"pound sterling.\"",
+      "nuance": "In 10th-century England, £1 bought roughly 15 cows; today £1 buys 0.99 grams of sterling silver (−99.7%). Even keeping the original 350g silver bar yields ~£354 at ~£34/ozt — beating paper cash 354× yet still losing 98.9% against 15 modern UK cows (~£33,000).",
+      "sources": "Bank of England Museum; King Æthelstan Law Code; Barclays Equity Gilt Study; AHDB.",
+      "url": "https://ledgerzero.web.app/glossary/#tower-pound-sterling",
+      "relatedUrl": "https://ledgerzero.web.app/scale/1200-years-british-pound.html"
+    },
+    {
+      "slug": "hyperinflation-doubling-time",
+      "term": "Hyperinflation Doubling Time",
+      "category": "Historical Purchasing Power",
+      "keyFigure": "Hungary 1946: Prices Doubled Every 15.6 Hours",
+      "definition": "Hyperinflation doubling time measures how many hours or days it takes for general consumer prices to double during a monetary collapse — reaching an all-time recorded extreme of 15.6 hours in July 1946 Hungary.",
+      "nuance": "Hungary’s central bank issued the 100-quintillion (10²⁰) pengő banknote — the highest denomination ever printed — before retiring the entire currency on August 1, 1946 at 400 octillion (4 × 10²⁹) pengő per new forint.",
+      "sources": "Cato Institute Hanke-Krus World Hyperinflation Table; Magyar Nemzeti Bank Archives.",
+      "url": "https://ledgerzero.web.app/glossary/#hyperinflation-doubling-time",
+      "relatedUrl": "https://ledgerzero.web.app/scale/100-quintillion-pengo-banknote.html"
+    },
+    {
+      "slug": "swift-routing-typo",
+      "term": "SWIFT Payment Routing & Sanctions Filter",
+      "category": "Financial & Cyber Forensics",
+      "keyFigure": "$81M Stolen · $850M Blocked by \"Fandation\" Typo",
+      "definition": "SWIFT (Society for Worldwide Interbank Financial Telecommunication) is the interbank messaging rail connecting 11,000+ global financial institutions; automated compliance filters flag misspelled beneficiary names or sanctioned street strings before settlement.",
+      "nuance": "In February 2016, Lazarus Group hackers queued $951M in fraudulent Bangladesh Bank SWIFT orders at the New York Fed; $81M cleared to Manila casinos, while $850M was halted after a typo (\"Fandation\") and a branch on \"Jupiter Street\" tripped manual review.",
+      "sources": "U.S. DOJ Criminal Complaint (2018); Federal Reserve Bank of New York; FBI Attribution.",
+      "url": "https://ledgerzero.web.app/glossary/#swift-routing-typo",
+      "relatedUrl": "https://ledgerzero.web.app/#typo-game"
+    },
+    {
+      "slug": "business-email-compromise",
+      "term": "Business Email Compromise (BEC) Invoice Fraud",
+      "category": "Financial & Cyber Forensics",
+      "keyFigure": "$122M Wired by Google & Facebook (Zero Malware)",
+      "definition": "Business Email Compromise (BEC) is a social-engineering financial attack where fraudsters register lookalike shell companies, spoof executive or vendor emails, and submit authentic-looking invoices to divert legitimate corporate wire transfers.",
+      "nuance": "Between 2013 and 2015, Evaldas Rimasauskas incorporated a lookalike \"Quanta Computer\" entity in Latvia and billed Google (~$23M) and Facebook (~$99M) for $122M in real hardware — succeeding without exploiting a single line of software code.",
+      "sources": "U.S. DOJ Southern District of New York Guilty Plea & Forfeiture Order (2019).",
+      "url": "https://ledgerzero.web.app/glossary/#business-email-compromise",
+      "relatedUrl": "https://ledgerzero.web.app/scale/google-facebook-122m-fake-invoice.html"
+    },
+    {
+      "slug": "discharge-for-value-doctrine",
+      "term": "Discharge-for-Value Mistake Wire Doctrine",
+      "category": "Financial & Cyber Forensics",
+      "keyFigure": "$893.9M Wired by Citibank · 2 Missed Checkboxes",
+      "definition": "Under New York law, the discharge-for-value defense lets a creditor keep an accidental bank payment only if the creditor is owed the exact sum, had no notice of the mistake, and did not induce the error.",
+      "nuance": "When Citibank missed 2 of 3 Oracle Flexcube override checkboxes in August 2020 and wired $893.9M instead of $7.8M in Revlon loan interest, a federal district judge initially ruled lenders could keep $501M before the U.S. Second Circuit overturned the ruling in 2022 because red flags put recipients on inquiry notice.",
+      "sources": "In re Citibank Aug. 11, 2020 Wire Transfers (S.D.N.Y. 2021; 2d Cir. 2022).",
+      "url": "https://ledgerzero.web.app/glossary/#discharge-for-value-doctrine",
+      "relatedUrl": "https://ledgerzero.web.app/scale/citibank-900m-accidental-wire.html"
     }
   ],
   "dossiers": [
