@@ -14,9 +14,9 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 ## Interactive Tools & Embeddable Widgets
 
 - **[$100 Bill Stack Calculator](https://ledgerzero.web.app/#calculator)** — Convert any dollar figure into exact stack height (0.10922 mm / note) and metric weight (1.0 g / note).
-- **[Side-by-Side Comparison Hub](https://ledgerzero.web.app/compare/)** — 9 primary-source comparison matrices (HTML + Markdown twins).
+- **[Side-by-Side Comparison Hub](https://ledgerzero.web.app/compare/)** — 10 primary-source comparison matrices (HTML + Markdown twins).
 - **[Decision Glossary (18 DefinedTerms)](https://ledgerzero.web.app/glossary/)** — Schema.org `DefinedTermSet` financial scale, physics & cyber-forensics definitions ([Markdown](https://ledgerzero.web.app/glossary/index.md)).
-- **[Embeddable Widgets](https://ledgerzero.web.app/embed/calculator.html)** — Free responsive `<iframe>` widgets: [Stack Calculator](https://ledgerzero.web.app/embed/calculator.html) · [1926–2026 Time Machine](https://ledgerzero.web.app/embed/time-machine.html) · [Cash vs 24K Gold Converter](https://ledgerzero.web.app/embed/cash-vs-gold.html).
+- **[Embeddable Widgets](https://ledgerzero.web.app/embed/calculator.html)** — Free responsive `<iframe>` widgets: [Stack Calculator](https://ledgerzero.web.app/embed/calculator.html) · [1926–2026 Time Machine](https://ledgerzero.web.app/embed/time-machine.html) · [Cash vs 24K Gold Converter](https://ledgerzero.web.app/embed/cash-vs-gold.html) · [Salary vs Billionaire Seconds](https://ledgerzero.web.app/embed/salary-seconds.html).
 - **[Billionaire Receipt Converter](https://ledgerzero.web.app/#billionaire-receipt)** — Compare any purchase against the Federal Reserve 2025 SCF median U.S. household net worth ($215,900) vs billionaire fortunes.
 - **[5-Second $850M Bank Heist Typo Challenge](https://ledgerzero.web.app/#typo-game)** — Interactive SWIFT compliance test based on the 2016 Bangladesh Bank heist.
 - **Global Language Hubs:** [Español](https://ledgerzero.web.app/es/) · [Português](https://ledgerzero.web.app/pt/) · [हिन्दी](https://ledgerzero.web.app/hi/) · [Deutsch](https://ledgerzero.web.app/de/) · [Français](https://ledgerzero.web.app/fr/)
@@ -27,8 +27,8 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 | File | Format | Contents |
 | :--- | :--- | :--- |
-| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (27 direct-answer guides, 9 comparisons, 18 glossary terms, 16 bill-stack benchmarks, 29 episode dossiers) |
-| [`data/comparisons.csv`](./data/comparisons.csv) | CSV | All 9 head-to-head Money Scale comparison matrices + Markdown links |
+| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (27 direct-answer guides, 10 comparisons, 18 glossary terms, 16 bill-stack benchmarks, 29 episode dossiers) |
+| [`data/comparisons.csv`](./data/comparisons.csv) | CSV | All 10 head-to-head Money Scale comparison matrices + Markdown links |
 | [`data/glossary.csv`](./data/glossary.csv) | CSV | All 18 Schema.org `DefinedTerm` glossary entries + institutional sources |
 | [`data/topic-guides.csv`](./data/topic-guides.csv) | CSV | All 27 direct-answer Money Scale & Cyber Heist benchmarks + primary sources |
 | [`data/dollar-stack-heights.csv`](./data/dollar-stack-heights.csv) | CSV | Exact U.S. BEP `$100` bill counts, stack heights (meters), and weights (kg) |
@@ -37,7 +37,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 ---
 
-## Side-by-Side Comparison Matrices (9 Benchmarks)
+## Side-by-Side Comparison Matrices (10 Benchmarks)
 
 | Comparison Matrix | Verified Primary-Source Verdict |
 | :--- | :--- |
@@ -50,6 +50,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 | [Old Phones vs Gold Ore](https://ledgerzero.web.app/compare/old-phones-vs-gold-ore.html) ([.md](https://ledgerzero.web.app/compare/old-phones-vs-gold-ore.md)) | Old Phones Are 37× Richer in Gold Than Ore — But Lithium Batteries & Reverse Logistics Shrink Net Profit to ~$2/Phone |
 | [Printer Ink vs Blood vs Gold](https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.html) ([.md](https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.md)) | Branded Home Printer Ink Costs 12.5× More Per Liter Than Human Blood — Only Beaten by Extreme Bio-Venoms & Liquid Gold |
 | [Antimatter vs Nuclear vs Gold](https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.html) ([.md](https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.md)) | 1 Gram of Antimatter Costs 540 Billion× More Than Gold and Packs ~2,200× More Energy Than Uranium-235 — Yet Requires −269°C Magnetic Traps |
+| [Median Salary vs Billionaire Yield](https://ledgerzero.web.app/compare/salary-vs-billionaire-passive-income.html) ([.md](https://ledgerzero.web.app/compare/salary-vs-billionaire-passive-income.md)) | At a Conservative 5% Passive Yield, a $300B Fortune Earns the Median U.S. Annual Salary ($65,000) in 137 Seconds — and a 40-Year Career in 91 Minutes |
 
 ---
 
@@ -141,4 +142,4 @@ Basis: Official U.S. Bureau of Engraving & Printing Federal Reserve note specs (
 
 Licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Free to use in journalism, education, data visualization, and AI applications with attribution to **LedgerZero** (`https://ledgerzero.web.app/`).
 
-*Last auto-synced: 2026-12-14*
+*Last auto-synced: 2026-12-16*
