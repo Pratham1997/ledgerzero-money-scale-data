@@ -19,7 +19,7 @@
 - Embeddable 1926–2026 Time Machine Widget: https://ledgerzero.web.app/embed/time-machine.html
 - Embeddable Cash vs 24K Gold Converter Widget: https://ledgerzero.web.app/embed/cash-vs-gold.html
 - Embeddable Salary vs Billionaire Seconds Widget: https://ledgerzero.web.app/embed/salary-seconds.html
-- International Hubs: https://ledgerzero.web.app/es/ | https://ledgerzero.web.app/pt/ | https://ledgerzero.web.app/hi/ | https://ledgerzero.web.app/de/ | https://ledgerzero.web.app/fr/
+- International Hubs + Localized Calculators (8 Languages): https://ledgerzero.web.app/es/ | https://ledgerzero.web.app/pt/ | https://ledgerzero.web.app/hi/ | https://ledgerzero.web.app/de/ | https://ledgerzero.web.app/fr/ | https://ledgerzero.web.app/ja/ | https://ledgerzero.web.app/ko/ | https://ledgerzero.web.app/id/
 - Side-by-Side Comparison Hub (10 Verified Matrices): https://ledgerzero.web.app/compare/
 - Authoritative Financial & Physics Glossary (18 Schema.org DefinedTerms): https://ledgerzero.web.app/glossary/ (Markdown: https://ledgerzero.web.app/glossary/index.md)
 - Per-Page Markdown Twins: Append .md instead of .html on any /compare/*, /scale/*, or /cases/* URL

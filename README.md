@@ -19,7 +19,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 - **[Embeddable Widgets](https://ledgerzero.web.app/embed/calculator.html)** — Free responsive `<iframe>` widgets: [Stack Calculator](https://ledgerzero.web.app/embed/calculator.html) · [1926–2026 Time Machine](https://ledgerzero.web.app/embed/time-machine.html) · [Cash vs 24K Gold Converter](https://ledgerzero.web.app/embed/cash-vs-gold.html) · [Salary vs Billionaire Seconds](https://ledgerzero.web.app/embed/salary-seconds.html).
 - **[Billionaire Receipt Converter](https://ledgerzero.web.app/#billionaire-receipt)** — Compare any purchase against the Federal Reserve 2025 SCF median U.S. household net worth ($215,900) vs billionaire fortunes.
 - **[5-Second $850M Bank Heist Typo Challenge](https://ledgerzero.web.app/#typo-game)** — Interactive SWIFT compliance test based on the 2016 Bangladesh Bank heist.
-- **Global Language Hubs:** [Español](https://ledgerzero.web.app/es/) · [Português](https://ledgerzero.web.app/pt/) · [हिन्दी](https://ledgerzero.web.app/hi/) · [Deutsch](https://ledgerzero.web.app/de/) · [Français](https://ledgerzero.web.app/fr/)
+- **Global Language Hubs + Localized Calculators (8 Languages):** [Español](https://ledgerzero.web.app/es/) · [Português](https://ledgerzero.web.app/pt/) · [हिन्दी](https://ledgerzero.web.app/hi/) · [Deutsch](https://ledgerzero.web.app/de/) · [Français](https://ledgerzero.web.app/fr/) · [日本語](https://ledgerzero.web.app/ja/) · [한국어](https://ledgerzero.web.app/ko/) · [Bahasa Indonesia](https://ledgerzero.web.app/id/)
 
 ---
 
@@ -142,4 +142,4 @@ Basis: Official U.S. Bureau of Engraving & Printing Federal Reserve note specs (
 
 Licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Free to use in journalism, education, data visualization, and AI applications with attribution to **LedgerZero** (`https://ledgerzero.web.app/`).
 
-*Last auto-synced: 2026-12-16*
+*Last auto-synced: 2026-12-18*
