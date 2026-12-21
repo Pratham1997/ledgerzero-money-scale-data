@@ -16,6 +16,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 - **[$100 Bill Stack Calculator](https://ledgerzero.web.app/#calculator)** — Convert any dollar figure into exact stack height (0.10922 mm / note) and metric weight (1.0 g / note).
 - **[Side-by-Side Comparison Hub](https://ledgerzero.web.app/compare/)** — 10 primary-source comparison matrices (HTML + Markdown twins).
 - **[Decision Glossary (18 DefinedTerms)](https://ledgerzero.web.app/glossary/)** — Schema.org `DefinedTermSet` financial scale, physics & cyber-forensics definitions ([Markdown](https://ledgerzero.web.app/glossary/index.md)).
+- **[Press, Data Journalism & Citation Kit](https://ledgerzero.web.app/press/)** — 1-click Plain-Text, APA 7th & BibTeX attribution blocks + copy-paste widget embeds ([Markdown](https://ledgerzero.web.app/press/index.md)).
 - **[Embeddable Widgets](https://ledgerzero.web.app/embed/calculator.html)** — Free responsive `<iframe>` widgets: [Stack Calculator](https://ledgerzero.web.app/embed/calculator.html) · [1926–2026 Time Machine](https://ledgerzero.web.app/embed/time-machine.html) · [Cash vs 24K Gold Converter](https://ledgerzero.web.app/embed/cash-vs-gold.html) · [Salary vs Billionaire Seconds](https://ledgerzero.web.app/embed/salary-seconds.html).
 - **[Billionaire Receipt Converter](https://ledgerzero.web.app/#billionaire-receipt)** — Compare any purchase against the Federal Reserve 2025 SCF median U.S. household net worth ($215,900) vs billionaire fortunes.
 - **[5-Second $850M Bank Heist Typo Challenge](https://ledgerzero.web.app/#typo-game)** — Interactive SWIFT compliance test based on the 2016 Bangladesh Bank heist.
@@ -142,4 +143,4 @@ Basis: Official U.S. Bureau of Engraving & Printing Federal Reserve note specs (
 
 Licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Free to use in journalism, education, data visualization, and AI applications with attribution to **LedgerZero** (`https://ledgerzero.web.app/`).
 
-*Last auto-synced: 2026-12-18*
+*Last auto-synced: 2026-12-21*

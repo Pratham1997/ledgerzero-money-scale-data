@@ -6,7 +6,7 @@
 - YouTube: https://www.youtube.com/@TheLedgerZero
 - Instagram: https://www.instagram.com/theledgerzero/
 - Structured JSON Dataset: https://ledgerzero.web.app/data/ledgerzero-facts.json
-- Last Built: 2026-12-18
+- Last Built: 2026-12-21
 
 ---
 
