@@ -9,7 +9,7 @@
     "https://www.instagram.com/theledgerzero/",
     "https://github.com/Pratham1997/ledgerzero-money-scale-data"
   ],
-  "updatedAt": "2026-12-21T10:04:55.267Z",
+  "updatedAt": "2026-12-23T10:05:15.952Z",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "usTreasuryNoteSpec": {
     "thicknessMm": 0.10922,
@@ -602,6 +602,82 @@
           "a": "Any physical container is made of ordinary matter, and touching ordinary matter triggers instant annihilation into high-energy radiation. CERN’s ALPHA experiment suspends antihydrogen atoms in near-absolute-zero (−273°C) ultra-high-vacuum magnetic traps where losing magnetic containment for a split second causes wall contact and instant loss."
         }
       ]
+    },
+    {
+      "slug": "ipad-tip-screen-25-percent-psychology",
+      "url": "https://ledgerzero.web.app/scale/ipad-tip-screen-25-percent-psychology.html",
+      "headline": "Why Every iPad Tip Screen Flips Around at 25% — And How $5/Day Drains $1,825/Year",
+      "directAnswer": "Point-of-sale software processors like Toast, Square, and Clover calculate their ~2.4%–3.0% card processing fee on the ENTIRE gross transaction — including the tip. Raising default touchscreen anchors from 15% to 20%–30% while hiding \"No Tip\" in tiny grey text leverages default anchoring and public social pressure (documented by Haggag & Paci in AEJ: Applied Economics), pushing average tips up over 20% on counter purchases where zero table service occurred. Just $5/day in awkward counter guilt-tipping drains $1,825 per year.",
+      "landmark": "POS ~2.4%–3.0% fee on gross total (incl. tip) · Default anchors lift tips >20% · $5/day = $1,825/yr",
+      "sources": "Toast & Square published merchant card-processing fee disclosures (percentage assessed on total gross charge including gratuity); Haggag & Paci (American Economic Journal: Applied Economics) default tip anchoring research; $5/day × 365 = $1,825/year.",
+      "faqs": [
+        {
+          "q": "Do POS companies like Square and Toast take a percentage of tips?",
+          "a": "Yes — card processing percentage fees (~2.4%–3.0%) are calculated on the total gross card charge, which includes subtotal, sales tax, and tip. Higher default tip buttons expand gross payment volume."
+        },
+        {
+          "q": "How much does $5 per day of counter guilt-tipping cost over a year?",
+          "a": "$5 per day multiplied by 365 days equals $1,825 per year — money that invested at 8% annually over 20 years would grow to over $83,000."
+        },
+        {
+          "q": "Why do touchscreen tip prompts increase tips even on grab-and-go items?",
+          "a": "Empirical economics research (Haggag & Paci, AEJ: Applied Economics) shows pre-set default buttons establish a psychological anchor while the flipped screen creates social-observability friction around tapping \"No Tip.\""
+        }
+      ]
+    },
+    {
+      "slug": "big-bank-001-savings-account-vs-hysa",
+      "url": "https://ledgerzero.web.app/scale/big-bank-001-savings-account-vs-hysa.html",
+      "headline": "0.01% Big-Bank Savings ($1/Yr) vs. 4.2% HYSA ($420/Yr): How Banks Keep $650 From Your $10,000",
+      "directAnswer": "Leaving $10,000 in a standard Chase, Bank of America, or Wells Fargo savings account paying 0.01% APY earns exactly $1.00 all year — while ~3% annual inflation erodes ~$300 of purchasing power (a ~$299 real loss). Behind the vault, banks lend deposit funding out at ~6.5% 30-year mortgages ($650/yr per $10K, Freddie Mac) and ~21% credit cards ($2,100/yr, Fed G.19). Moving that exact same FDIC-insured cash into a ~4.2% high-yield savings account (HYSA) pays ~$420/year — 420× more than 0.01% and ~9.3× the ~0.45% FDIC national average ($45/yr).",
+      "landmark": "0.01% APY = $1/yr (−$299 after 3% CPI) vs 6.5% Bank Mortgages ($650/yr) vs 4.2% HYSA ($420/yr — 420×)",
+      "sources": "Published standard savings APYs for JPMorgan Chase, Bank of America, and Wells Fargo (0.01% APY); FDIC National Rate & Rate Cap (~0.45%); Freddie Mac Primary Mortgage Market Survey (~6.5%); Federal Reserve G.19 Consumer Credit credit-card APR (~21%).",
+      "faqs": [
+        {
+          "q": "How much interest does $10,000 earn in a 0.01% APY big-bank savings account?",
+          "a": "Exactly $1.00 over an entire year — compared to roughly $420 per year in an FDIC-insured 4.2% high-yield savings account (420× more interest with identical federal deposit protection up to $250,000)."
+        },
+        {
+          "q": "Why can major U.S. banks pay 0.01% APY when interest rates are above 4%?",
+          "a": "Deposit inertia: tens of billions in checking-linked savings balances sit unmoved at mega-banks, giving them ultra-low-cost funding to lend into ~6.5% mortgages, Treasuries, and ~21% credit-card portfolios."
+        }
+      ]
+    },
+    {
+      "slug": "84-month-car-loan-real-cost-trap",
+      "url": "https://ledgerzero.web.app/scale/84-month-car-loan-real-cost-trap.html",
+      "headline": "How a $572/Month 84-Month Car Payment Quietly Costs You $73,145",
+      "directAnswer": "Never tell a dealership what monthly payment you can afford. To make a $35,000 car look manageable at $572.04/month, dealers stretch the loan to 84 months (7 years) at 9.5% APR. Over 84 payments you spend $48,051 — burning $13,051 in pure interest while the vehicle depreciates by more than half. Had that $13,051 of wasted interest compounded in an index fund at 9% nominal for 20 years, it would grow to $73,145. Always negotiate the Out-The-Door (OTD) total price — never the monthly payment.",
+      "landmark": "$35K @ 9.5% / 84 mo = $572/mo · $48,051 paid ($13,051 interest) · 20-yr opportunity cost = $73,145",
+      "sources": "Standard fixed-rate monthly amortization formula ($35,000 principal, 9.5% APR, 84 months = $572.04/mo, $48,051.36 total, $13,051.36 interest; 48 months = $879.31/mo, $42,206.88 total); 20-year future value at 9% nominal annual return ($13,051.36 × 1.09²⁰ = $73,145).",
+      "faqs": [
+        {
+          "q": "How much total interest do you pay on a $35,000 car loan for 84 months at 9.5% APR?",
+          "a": "You pay $13,051 in pure interest ($48,051 total across 84 monthly payments of $572.04) — equal to 37.3% of the vehicle’s purchase price before taxes, insurance, or depreciation."
+        },
+        {
+          "q": "Why should you never negotiate a car by monthly payment?",
+          "a": "Dealers can hit almost any target monthly payment simply by stretching the term to 72–84 months or inflating the APR while keeping the vehicle price high — costing thousands in hidden interest and leaving you underwater on the loan for years."
+        }
+      ]
+    },
+    {
+      "slug": "100k-salary-after-taxes-breakdown",
+      "url": "https://ledgerzero.web.app/scale/100k-salary-after-taxes-breakdown.html",
+      "headline": "Where a $100,000 U.S. Salary Actually Goes: Taxes, Rent, Car & Bills Leave ~$16,000",
+      "directAnswer": "Hitting a $100,000 gross salary in a mid-to-high-cost U.S. metro feels far tighter than the headline number suggests. Before money hits your account, effective Federal income tax, FICA (Social Security + Medicare), and mid-tier State tax slice off roughly ~$28,000 (leaving ~$72,000 take-home). Average 1-bedroom metro rent (~$26,000/yr), vehicle ownership + gas + insurance (~$12,000/yr per AAA), and groceries + utilities + healthcare (~$18,000/yr per BLS CES) consume $56,000 more — leaving roughly ~$16,000/year (~$1,333/month) to actually live, save, travel, and invest.",
+      "landmark": "$100K Gross → −$28K Taxes → −$26K Rent → −$12K Car → −$18K Bills = ~$16K/Yr (~$1,333/Mo Left)",
+      "sources": "U.S. single-filer effective Federal + FICA (7.65%) + mid-tier State income tax estimate (~28% = ~$28,000 on $100K); U.S. BLS Consumer Expenditure Survey; AAA Your Driving Costs annual vehicle ownership benchmark (~$12,000/yr).",
+      "faqs": [
+        {
+          "q": "How much is a $100,000 salary after taxes in the United States?",
+          "a": "For a single filer in a mid-tier state-tax state, Federal income tax, 7.65% FICA, and state income tax typically total roughly 26%–30% (~$28,000), leaving approximately ~$72,000 (~$6,000/month) in net take-home pay before 401(k) or health premiums."
+        },
+        {
+          "q": "How much money is left over from a $100K salary after typical metro living costs?",
+          "a": "After roughly $26K/yr for rent, $12K/yr for a car, gas, and insurance, and $18K/yr for food, utilities, and healthcare, roughly ~$16,000/year (~$1,333/month) remains for discretionary spending, emergency savings, and investing."
+        }
+      ]
     }
   ],
   "scaleGuides": [
@@ -834,6 +910,16 @@
       "url": "https://ledgerzero.web.app/compare/salary-vs-billionaire-passive-income.html",
       "markdownUrl": "https://ledgerzero.web.app/compare/salary-vs-billionaire-passive-income.md",
       "sources": "U.S. Bureau of Labor Statistics (BLS Q2 2026 median weekly earnings $1,251 × 52 = $65,052/yr), Federal Reserve 2025 Survey of Consumer Finances ($215,900 median household net worth), U.S. BEP note thickness (0.10922 mm, 1.0 g), standard 5% annual passive yield benchmark (31,536,000 seconds/year)."
+    },
+    {
+      "slug": "big-bank-savings-vs-hysa-vs-inflation",
+      "shortTitle": "0.01% Bank vs 4.2% HYSA vs Inflation",
+      "headline": "$10,000 in a 0.01% Big-Bank Savings Account vs. 4.2% HYSA vs. Bank Lending Spread",
+      "verdict": "A 4.2% FDIC High-Yield Savings Account Pays 420× More Than a 0.01% Big-Bank Account ($420 vs $1 on $10K) While Beating 3% Inflation",
+      "directAnswer": "Leaving $10,000 in a standard 0.01% APY savings account at Chase, Bank of America, or Wells Fargo pays just $1.00 per year — losing ~$299 in real buying power after ~3% inflation — while the bank lends your deposits into ~6.5% mortgages ($650/yr) and ~21% credit cards ($2,100/yr). Even the ~0.45% FDIC national average pays only ~$45/yr. Moving that exact same FDIC-insured cash into a ~4.2% high-yield savings account earns ~$420/yr — 420× more than 0.01% and net positive after inflation.",
+      "url": "https://ledgerzero.web.app/compare/big-bank-savings-vs-hysa-vs-inflation.html",
+      "markdownUrl": "https://ledgerzero.web.app/compare/big-bank-savings-vs-hysa-vs-inflation.md",
+      "sources": "Published standard savings APY disclosures (Chase, Bank of America, Wells Fargo 0.01%), FDIC National Rate Cap (~0.45%), Freddie Mac 30-yr mortgage survey (~6.5%), Federal Reserve G.19 credit card APR (~21%)."
     }
   ],
   "glossary": [
@@ -1326,6 +1412,46 @@
       "youtubeUrl": null,
       "summary": "Live phishing page flagged on OpenPhish (Nov 19, 2026)—abuses free Netlify hosting to imitate Google Support and steal logins.",
       "sources": "OpenPhish Active Threat Feed (2026-11-19): googlesupportt.netlify[.]app impersonating Google Account Support on free Netlify hosting. Official Google sign-in lives strictly on google.com."
+    },
+    {
+      "episodeId": "trap03-car-payment-trap",
+      "caseNumber": "TRAP #03",
+      "title": "How a $572 Car Payment Quietly Costs You $73,000",
+      "category": "WALLET TRAP",
+      "url": "https://ledgerzero.web.app/cases/trap03-car-payment-trap.html",
+      "youtubeUrl": null,
+      "summary": "Financing a $35,000 car over 84 months (7 years) at 9.5% APR lowers the monthly bill to $572/mo — but totals $48,051 ($13,051 in pure interest) while the vehicle depreciates by more than half. Investing that $13,051 of wasted interest at 9% nominal for 20 years grows to ~$73,145.",
+      "sources": "Exact amortization ($35,000 principal, 9.5% APR, 84 months = $572.04/mo, $48,051 total, $13,051 interest); 20-year compound opportunity cost at 9% nominal = $73,145."
+    },
+    {
+      "episodeId": "trap02-savings-account-scam",
+      "caseNumber": "TRAP #02",
+      "title": "Your Bank Pays You $1 and Keeps $650 From Your Own Cash",
+      "category": "WALLET TRAP",
+      "url": "https://ledgerzero.web.app/cases/trap02-savings-account-scam.html",
+      "youtubeUrl": null,
+      "summary": "Major U.S. banks (Chase, Bank of America, Wells Fargo) pay 0.01% APY on standard savings ($1/year on $10,000; FDIC national average ~0.45% = $45/year), while lending deposits out at ~6.5% mortgages ($650/yr) and ~21% credit cards ($2,100/yr). After ~3% inflation, cash in a 0.01% account loses ~$300/year in buying power versus ~$420/year in an FDIC-insured 4.2% high-yield savings account.",
+      "sources": "Chase/Bank of America/Wells Fargo published standard savings rate (0.01% APY), FDIC National Rate Cap (~0.45%), Freddie Mac 30-year mortgage average (~6.5%), Federal Reserve G.19 credit card APR (~21%)."
+    },
+    {
+      "episodeId": "trap01-tip-screen-psychology",
+      "caseNumber": "TRAP #01",
+      "title": "Why Every iPad Tip Screen Flips Around at 25%",
+      "category": "WALLET TRAP",
+      "url": "https://ledgerzero.web.app/cases/trap01-tip-screen-psychology.html",
+      "youtubeUrl": "https://www.youtube.com/shorts/sLWAQ32RneU",
+      "summary": "POS software processors like Toast and Square calculate card processing fees (~2.4%–3.0%) on the entire gross charge — including the tip. Raising default tip prompts from 15% to 20%–30% lifts average tips over 20% through default anchoring and public social pressure, costing ~$1,825/year at just $5/day of guilt tipping.",
+      "sources": "Toast & Square published card processing fee structures (percentage charged on gross ticket including tip); Haggag & Paci (AEJ: Applied Economics) POS default tip anchoring research; $5/day × 365 = $1,825/year."
+    },
+    {
+      "episodeId": "eevee01-salary-after-tax-3d",
+      "caseNumber": "3D #01",
+      "title": "Where a $100,000 Salary Actually Goes (Visualized in 3D)",
+      "category": "WALLET TRAP",
+      "url": "https://ledgerzero.web.app/cases/eevee01-salary-after-tax-3d.html",
+      "youtubeUrl": null,
+      "summary": "A 3D visual breakdown of what actually remains of a $100,000 U.S. gross salary after federal/FICA/state taxes (~$28K), average rent (~$26K/yr), car & insurance (~$12K/yr), and food, utilities & healthcare (~$18K/yr) — leaving roughly $16,000 (~$1,333/month) to actually live, save, and invest.",
+      "sources": "U.S. single-filer effective Federal + FICA + mid-tier State tax (~28% = ~$28K on $100K); BLS Consumer Expenditure Survey & AAA Your Driving Costs benchmarks (~$26K housing, ~$12K vehicle/gas/insurance, ~$18K food/utilities/healthcare)."
     }
   ]
 }

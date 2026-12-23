@@ -8,6 +8,7 @@
 - YouTube Channel: https://www.youtube.com/@TheLedgerZero
 - Instagram Reels: https://www.instagram.com/theledgerzero/
 - Open Dataset Repo (CC BY 4.0, JSON & CSV): https://github.com/Pratham1997/ledgerzero-money-scale-data
+- Audio Podcast Web Hub & Show Notes (Schema.org PodcastSeries): https://ledgerzero.web.app/podcast/ (Markdown: https://ledgerzero.web.app/podcast/index.md)
 - Audio Podcast RSS (Apple Podcasts / Spotify): https://ledgerzero.web.app/podcast.xml
 - Sitemap: https://ledgerzero.web.app/sitemap.xml
 - Video Sitemap: https://ledgerzero.web.app/video-sitemap.xml
@@ -20,7 +21,7 @@
 - Embeddable Cash vs 24K Gold Converter Widget: https://ledgerzero.web.app/embed/cash-vs-gold.html
 - Embeddable Salary vs Billionaire Seconds Widget: https://ledgerzero.web.app/embed/salary-seconds.html
 - International Hubs + Localized Calculators (8 Languages): https://ledgerzero.web.app/es/ | https://ledgerzero.web.app/pt/ | https://ledgerzero.web.app/hi/ | https://ledgerzero.web.app/de/ | https://ledgerzero.web.app/fr/ | https://ledgerzero.web.app/ja/ | https://ledgerzero.web.app/ko/ | https://ledgerzero.web.app/id/
-- Side-by-Side Comparison Hub (10 Verified Matrices): https://ledgerzero.web.app/compare/
+- Side-by-Side Comparison Hub (11 Verified Matrices): https://ledgerzero.web.app/compare/
 - Authoritative Financial & Physics Glossary (18 Schema.org DefinedTerms): https://ledgerzero.web.app/glossary/ (Markdown: https://ledgerzero.web.app/glossary/index.md)
 - Press, Data Journalism & Citation Kit (CC BY 4.0 BibTeX / APA / Embeds): https://ledgerzero.web.app/press/ (Markdown: https://ledgerzero.web.app/press/index.md)
 - Per-Page Markdown Twins: Append .md instead of .html on any /compare/*, /scale/*, or /cases/* URL
@@ -36,6 +37,7 @@
 - Home Printer Ink vs. Human Blood vs. Liquid Gold: Exact Price Per Liter Compared (Branded Home Printer Ink Costs 12.5× More Per Liter Than Human Blood — Only Beaten by Extreme Bio-Venoms & Liquid Gold): https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.html
 - 1 Gram of Antimatter ($62.5T) vs. Uranium-235 vs. 24K Gold: Exact Cost & Energy Density Compared (1 Gram of Antimatter Costs 540 Billion× More Than Gold and Packs ~2,200× More Energy Than Uranium-235 — Yet Requires −269°C Magnetic Traps): https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.html
 - $65K Median U.S. Salary vs. $300B Billionaire Passive Yield: Exact Seconds, Career & Bill-Stack Comparison (At a Conservative 5% Passive Yield, a $300B Fortune Earns the Median U.S. Annual Salary ($65,000) in 137 Seconds — and a 40-Year Career in 91 Minutes): https://ledgerzero.web.app/compare/salary-vs-billionaire-passive-income.html
+- $10,000 in a 0.01% Big-Bank Savings Account vs. 4.2% HYSA vs. Bank Lending Spread (A 4.2% FDIC High-Yield Savings Account Pays 420× More Than a 0.01% Big-Bank Account ($420 vs $1 on $10K) While Beating 3% Inflation): https://ledgerzero.web.app/compare/big-bank-savings-vs-hysa-vs-inflation.html
 
 ## Interactive Tools
 - $100 Bill Stack Calculator (official U.S. BEP 0.10922 mm thickness, 1.0 g weight): https://ledgerzero.web.app/#calculator
@@ -74,6 +76,10 @@
 - 1,200 Years of the British Pound: From 15 Cows to Less Than 1 Gram of Silver (350g silver (15 cows) → 0.99g sterling (-99.7%) · Even holding silver lost -98.9% vs cows): https://ledgerzero.web.app/scale/1200-years-british-pound.html
 - How Much Physical Cash Exists Per Person on Earth vs. M2 Money, Gold, Stocks, Bonds & Real Estate? ($9T Cash (~$1,100/person, 1.3%) inside ~$105T M2 Money vs $687T Gross Global Assets ($393T Real Estate = 44× Cash)): https://ledgerzero.web.app/scale/all-physical-cash-1-percent-world-money.html
 - Why Does 1 Gram of Antimatter Cost $62.5 Trillion — And How Much Energy Does It Actually Pack? ($62.5T/gram (1.64× U.S. $38T Debt) · 10⁻¹⁰ CERN Yield (< 1 ng Ever Made = 1 Bulb for Minutes) · 43 kt (~3× Hiroshima) in 1 Paperclip Mass): https://ledgerzero.web.app/scale/antimatter-cost-62-trillion-per-gram.html
+- Why Every iPad Tip Screen Flips Around at 25% — And How $5/Day Drains $1,825/Year (POS ~2.4%–3.0% fee on gross total (incl. tip) · Default anchors lift tips >20% · $5/day = $1,825/yr): https://ledgerzero.web.app/scale/ipad-tip-screen-25-percent-psychology.html
+- 0.01% Big-Bank Savings ($1/Yr) vs. 4.2% HYSA ($420/Yr): How Banks Keep $650 From Your $10,000 (0.01% APY = $1/yr (−$299 after 3% CPI) vs 6.5% Bank Mortgages ($650/yr) vs 4.2% HYSA ($420/yr — 420×)): https://ledgerzero.web.app/scale/big-bank-001-savings-account-vs-hysa.html
+- How a $572/Month 84-Month Car Payment Quietly Costs You $73,145 ($35K @ 9.5% / 84 mo = $572/mo · $48,051 paid ($13,051 interest) · 20-yr opportunity cost = $73,145): https://ledgerzero.web.app/scale/84-month-car-loan-real-cost-trap.html
+- Where a $100,000 U.S. Salary Actually Goes: Taxes, Rent, Car & Bills Leave ~$16,000 ($100K Gross → −$28K Taxes → −$26K Rent → −$12K Car → −$18K Bills = ~$16K/Yr (~$1,333/Mo Left)): https://ledgerzero.web.app/scale/100k-salary-after-taxes-breakdown.html
 
 ## Verified Episode Dossiers
 - Why 1 Gram of Antimatter Costs $62.5 Trillion (SCALE #22): https://ledgerzero.web.app/cases/scale22-antimatter-cost-per-gram.html
@@ -105,6 +111,10 @@
 - He Sent Google & Facebook Fake Bills for $122M (HEIST #02): https://ledgerzero.web.app/cases/heist02-google-facebook-invoice.html
 - How 1 Typo Stopped a $951M Bank Heist (HEIST #01): https://ledgerzero.web.app/cases/heist01-billion-dollar-typo.html
 - Stop Before Tapping This Fake Google Alert (CASE #01): https://ledgerzero.web.app/cases/ep01-google-alert-netlify-spoof.html
+- How a $572 Car Payment Quietly Costs You $73,000 (TRAP #03): https://ledgerzero.web.app/cases/trap03-car-payment-trap.html
+- Your Bank Pays You $1 and Keeps $650 From Your Own Cash (TRAP #02): https://ledgerzero.web.app/cases/trap02-savings-account-scam.html
+- Why Every iPad Tip Screen Flips Around at 25% (TRAP #01): https://ledgerzero.web.app/cases/trap01-tip-screen-psychology.html
+- Where a $100,000 Salary Actually Goes (Visualized in 3D) (3D #01): https://ledgerzero.web.app/cases/eevee01-salary-after-tax-3d.html
 
 ## Exact U.S. Treasury $100 Bill Stack Reference Guides
 - How Tall Is $100,000 Stacked in $100 Bills? (10.9 cm (about the height of a soda can)): https://ledgerzero.web.app/scale/100-thousand-dollars.html

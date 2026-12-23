@@ -14,9 +14,10 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 ## Interactive Tools & Embeddable Widgets
 
 - **[$100 Bill Stack Calculator](https://ledgerzero.web.app/#calculator)** — Convert any dollar figure into exact stack height (0.10922 mm / note) and metric weight (1.0 g / note).
-- **[Side-by-Side Comparison Hub](https://ledgerzero.web.app/compare/)** — 10 primary-source comparison matrices (HTML + Markdown twins).
+- **[Side-by-Side Comparison Hub](https://ledgerzero.web.app/compare/)** — 11 primary-source comparison matrices (HTML + Markdown twins).
 - **[Decision Glossary (18 DefinedTerms)](https://ledgerzero.web.app/glossary/)** — Schema.org `DefinedTermSet` financial scale, physics & cyber-forensics definitions ([Markdown](https://ledgerzero.web.app/glossary/index.md)).
 - **[Press, Data Journalism & Citation Kit](https://ledgerzero.web.app/press/)** — 1-click Plain-Text, APA 7th & BibTeX attribution blocks + copy-paste widget embeds ([Markdown](https://ledgerzero.web.app/press/index.md)).
+- **[Audio Micro-Podcast Hub](https://ledgerzero.web.app/podcast/)** — Broadcast-mastered (−15 LUFS) audio dossiers with chapter citations & [Podcast RSS](https://ledgerzero.web.app/podcast.xml) ([Markdown](https://ledgerzero.web.app/podcast/index.md)).
 - **[Embeddable Widgets](https://ledgerzero.web.app/embed/calculator.html)** — Free responsive `<iframe>` widgets: [Stack Calculator](https://ledgerzero.web.app/embed/calculator.html) · [1926–2026 Time Machine](https://ledgerzero.web.app/embed/time-machine.html) · [Cash vs 24K Gold Converter](https://ledgerzero.web.app/embed/cash-vs-gold.html) · [Salary vs Billionaire Seconds](https://ledgerzero.web.app/embed/salary-seconds.html).
 - **[Billionaire Receipt Converter](https://ledgerzero.web.app/#billionaire-receipt)** — Compare any purchase against the Federal Reserve 2025 SCF median U.S. household net worth ($215,900) vs billionaire fortunes.
 - **[5-Second $850M Bank Heist Typo Challenge](https://ledgerzero.web.app/#typo-game)** — Interactive SWIFT compliance test based on the 2016 Bangladesh Bank heist.
@@ -28,17 +29,17 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 | File | Format | Contents |
 | :--- | :--- | :--- |
-| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (27 direct-answer guides, 10 comparisons, 18 glossary terms, 16 bill-stack benchmarks, 29 episode dossiers) |
-| [`data/comparisons.csv`](./data/comparisons.csv) | CSV | All 10 head-to-head Money Scale comparison matrices + Markdown links |
+| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (31 direct-answer guides, 11 comparisons, 18 glossary terms, 16 bill-stack benchmarks, 33 episode dossiers) |
+| [`data/comparisons.csv`](./data/comparisons.csv) | CSV | All 11 head-to-head Money Scale comparison matrices + Markdown links |
 | [`data/glossary.csv`](./data/glossary.csv) | CSV | All 18 Schema.org `DefinedTerm` glossary entries + institutional sources |
-| [`data/topic-guides.csv`](./data/topic-guides.csv) | CSV | All 27 direct-answer Money Scale & Cyber Heist benchmarks + primary sources |
+| [`data/topic-guides.csv`](./data/topic-guides.csv) | CSV | All 31 direct-answer Money Scale & Cyber Heist benchmarks + primary sources |
 | [`data/dollar-stack-heights.csv`](./data/dollar-stack-heights.csv) | CSV | Exact U.S. BEP `$100` bill counts, stack heights (meters), and weights (kg) |
-| [`data/episode-dossiers.csv`](./data/episode-dossiers.csv) | CSV | All 29 LedgerZero documentary dossiers + YouTube Short links |
+| [`data/episode-dossiers.csv`](./data/episode-dossiers.csv) | CSV | All 33 LedgerZero documentary dossiers + YouTube Short links |
 | [`llms-full.txt`](./llms-full.txt) | Markdown | Single-file LLM / RAG grounding compendium |
 
 ---
 
-## Side-by-Side Comparison Matrices (10 Benchmarks)
+## Side-by-Side Comparison Matrices (11 Benchmarks)
 
 | Comparison Matrix | Verified Primary-Source Verdict |
 | :--- | :--- |
@@ -52,6 +53,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 | [Printer Ink vs Blood vs Gold](https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.html) ([.md](https://ledgerzero.web.app/compare/printer-ink-vs-blood-vs-gold.md)) | Branded Home Printer Ink Costs 12.5× More Per Liter Than Human Blood — Only Beaten by Extreme Bio-Venoms & Liquid Gold |
 | [Antimatter vs Nuclear vs Gold](https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.html) ([.md](https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.md)) | 1 Gram of Antimatter Costs 540 Billion× More Than Gold and Packs ~2,200× More Energy Than Uranium-235 — Yet Requires −269°C Magnetic Traps |
 | [Median Salary vs Billionaire Yield](https://ledgerzero.web.app/compare/salary-vs-billionaire-passive-income.html) ([.md](https://ledgerzero.web.app/compare/salary-vs-billionaire-passive-income.md)) | At a Conservative 5% Passive Yield, a $300B Fortune Earns the Median U.S. Annual Salary ($65,000) in 137 Seconds — and a 40-Year Career in 91 Minutes |
+| [0.01% Bank vs 4.2% HYSA vs Inflation](https://ledgerzero.web.app/compare/big-bank-savings-vs-hysa-vs-inflation.html) ([.md](https://ledgerzero.web.app/compare/big-bank-savings-vs-hysa-vs-inflation.md)) | A 4.2% FDIC High-Yield Savings Account Pays 420× More Than a 0.01% Big-Bank Account ($420 vs $1 on $10K) While Beating 3% Inflation |
 
 ---
 
@@ -80,7 +82,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 ---
 
-## Verified Money Scale & Cyber Heist Benchmarks (27 Guides)
+## Verified Money Scale & Cyber Heist Benchmarks (31 Guides)
 
 | Topic & Primary-Source Breakdown | Verified Key Benchmark |
 | :--- | :--- |
@@ -111,6 +113,10 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 | [1,200 Years of the British Pound: From 15 Cows to Less Than 1 Gram of Silver](https://ledgerzero.web.app/scale/1200-years-british-pound.html) | 350g silver (15 cows) → 0.99g sterling (-99.7%) · Even holding silver lost -98.9% vs cows |
 | [How Much Physical Cash Exists Per Person on Earth vs. M2 Money, Gold, Stocks, Bonds & Real Estate?](https://ledgerzero.web.app/scale/all-physical-cash-1-percent-world-money.html) | $9T Cash (~$1,100/person, 1.3%) inside ~$105T M2 Money vs $687T Gross Global Assets ($393T Real Estate = 44× Cash) |
 | [Why Does 1 Gram of Antimatter Cost $62.5 Trillion — And How Much Energy Does It Actually Pack?](https://ledgerzero.web.app/scale/antimatter-cost-62-trillion-per-gram.html) | $62.5T/gram (1.64× U.S. $38T Debt) · 10⁻¹⁰ CERN Yield (< 1 ng Ever Made = 1 Bulb for Minutes) · 43 kt (~3× Hiroshima) in 1 Paperclip Mass |
+| [Why Every iPad Tip Screen Flips Around at 25% — And How $5/Day Drains $1,825/Year](https://ledgerzero.web.app/scale/ipad-tip-screen-25-percent-psychology.html) | POS ~2.4%–3.0% fee on gross total (incl. tip) · Default anchors lift tips >20% · $5/day = $1,825/yr |
+| [0.01% Big-Bank Savings ($1/Yr) vs. 4.2% HYSA ($420/Yr): How Banks Keep $650 From Your $10,000](https://ledgerzero.web.app/scale/big-bank-001-savings-account-vs-hysa.html) | 0.01% APY = $1/yr (−$299 after 3% CPI) vs 6.5% Bank Mortgages ($650/yr) vs 4.2% HYSA ($420/yr — 420×) |
+| [How a $572/Month 84-Month Car Payment Quietly Costs You $73,145](https://ledgerzero.web.app/scale/84-month-car-loan-real-cost-trap.html) | $35K @ 9.5% / 84 mo = $572/mo · $48,051 paid ($13,051 interest) · 20-yr opportunity cost = $73,145 |
+| [Where a $100,000 U.S. Salary Actually Goes: Taxes, Rent, Car & Bills Leave ~$16,000](https://ledgerzero.web.app/scale/100k-salary-after-taxes-breakdown.html) | $100K Gross → −$28K Taxes → −$26K Rent → −$12K Car → −$18K Bills = ~$16K/Yr (~$1,333/Mo Left) |
 
 ---
 
@@ -143,4 +149,4 @@ Basis: Official U.S. Bureau of Engraving & Printing Federal Reserve note specs (
 
 Licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Free to use in journalism, education, data visualization, and AI applications with attribution to **LedgerZero** (`https://ledgerzero.web.app/`).
 
-*Last auto-synced: 2026-12-21*
+*Last auto-synced: 2026-12-23*
