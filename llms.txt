@@ -20,8 +20,9 @@
 - Embeddable 1926–2026 Time Machine Widget: https://ledgerzero.web.app/embed/time-machine.html
 - Embeddable Cash vs 24K Gold Converter Widget: https://ledgerzero.web.app/embed/cash-vs-gold.html
 - Embeddable Salary vs Billionaire Seconds Widget: https://ledgerzero.web.app/embed/salary-seconds.html
+- Embeddable 84-Month Car Loan Trap Widget: https://ledgerzero.web.app/embed/car-loan-trap.html
 - International Hubs + Localized Calculators (8 Languages): https://ledgerzero.web.app/es/ | https://ledgerzero.web.app/pt/ | https://ledgerzero.web.app/hi/ | https://ledgerzero.web.app/de/ | https://ledgerzero.web.app/fr/ | https://ledgerzero.web.app/ja/ | https://ledgerzero.web.app/ko/ | https://ledgerzero.web.app/id/
-- Side-by-Side Comparison Hub (11 Verified Matrices): https://ledgerzero.web.app/compare/
+- Side-by-Side Comparison Hub (12 Verified Matrices): https://ledgerzero.web.app/compare/
 - Authoritative Financial & Physics Glossary (18 Schema.org DefinedTerms): https://ledgerzero.web.app/glossary/ (Markdown: https://ledgerzero.web.app/glossary/index.md)
 - Press, Data Journalism & Citation Kit (CC BY 4.0 BibTeX / APA / Embeds): https://ledgerzero.web.app/press/ (Markdown: https://ledgerzero.web.app/press/index.md)
 - Per-Page Markdown Twins: Append .md instead of .html on any /compare/*, /scale/*, or /cases/* URL
@@ -38,6 +39,7 @@
 - 1 Gram of Antimatter ($62.5T) vs. Uranium-235 vs. 24K Gold: Exact Cost & Energy Density Compared (1 Gram of Antimatter Costs 540 Billion× More Than Gold and Packs ~2,200× More Energy Than Uranium-235 — Yet Requires −269°C Magnetic Traps): https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.html
 - $65K Median U.S. Salary vs. $300B Billionaire Passive Yield: Exact Seconds, Career & Bill-Stack Comparison (At a Conservative 5% Passive Yield, a $300B Fortune Earns the Median U.S. Annual Salary ($65,000) in 137 Seconds — and a 40-Year Career in 91 Minutes): https://ledgerzero.web.app/compare/salary-vs-billionaire-passive-income.html
 - $10,000 in a 0.01% Big-Bank Savings Account vs. 4.2% HYSA vs. Bank Lending Spread (A 4.2% FDIC High-Yield Savings Account Pays 420× More Than a 0.01% Big-Bank Account ($420 vs $1 on $10K) While Beating 3% Inflation): https://ledgerzero.web.app/compare/big-bank-savings-vs-hysa-vs-inflation.html
+- 48-Month vs. 60-Month vs. 84-Month Car Loan: True Interest & 20-Year Opportunity Cost (Stretching a $35,000 Car Loan from 48 to 84 Months at 9.5% APR Adds $5,844 in Extra Interest ($13,051 Total = $73,145 Invested Over 20 Years)): https://ledgerzero.web.app/compare/48-vs-60-vs-84-month-car-loan.html
 
 ## Interactive Tools
 - $100 Bill Stack Calculator (official U.S. BEP 0.10922 mm thickness, 1.0 g weight): https://ledgerzero.web.app/#calculator
@@ -45,6 +47,7 @@
 - 1926–2026 Cash vs Gold vs S&P 500 Time Machine: https://ledgerzero.web.app/#time-machine
 - Cash vs 24K Gold Briefcase & Weight Converter (U.S. BEP 1.0 g vs 19.32 g/cm³ gold): https://ledgerzero.web.app/#cash-vs-gold
 - Salary vs Billionaire Seconds & Cash Stack Converter (5% passive yield, U.S. BLS & BEP): https://ledgerzero.web.app/#salary-seconds
+- 84-Month Car Loan Trap & 20-Year Opportunity Cost Calculator (exact amortization vs 48m baseline): https://ledgerzero.web.app/#car-loan-trap
 - 5-Second $850M Bank Heist Typo Challenge: https://ledgerzero.web.app/#typo-game
 - Client-Side Phishing URL Inspector: https://ledgerzero.web.app/#inspector
 

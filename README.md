@@ -14,11 +14,11 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 ## Interactive Tools & Embeddable Widgets
 
 - **[$100 Bill Stack Calculator](https://ledgerzero.web.app/#calculator)** — Convert any dollar figure into exact stack height (0.10922 mm / note) and metric weight (1.0 g / note).
-- **[Side-by-Side Comparison Hub](https://ledgerzero.web.app/compare/)** — 11 primary-source comparison matrices (HTML + Markdown twins).
+- **[Side-by-Side Comparison Hub](https://ledgerzero.web.app/compare/)** — 12 primary-source comparison matrices (HTML + Markdown twins).
 - **[Decision Glossary (18 DefinedTerms)](https://ledgerzero.web.app/glossary/)** — Schema.org `DefinedTermSet` financial scale, physics & cyber-forensics definitions ([Markdown](https://ledgerzero.web.app/glossary/index.md)).
 - **[Press, Data Journalism & Citation Kit](https://ledgerzero.web.app/press/)** — 1-click Plain-Text, APA 7th & BibTeX attribution blocks + copy-paste widget embeds ([Markdown](https://ledgerzero.web.app/press/index.md)).
 - **[Audio Micro-Podcast Hub](https://ledgerzero.web.app/podcast/)** — Broadcast-mastered (−15 LUFS) audio dossiers with chapter citations & [Podcast RSS](https://ledgerzero.web.app/podcast.xml) ([Markdown](https://ledgerzero.web.app/podcast/index.md)).
-- **[Embeddable Widgets](https://ledgerzero.web.app/embed/calculator.html)** — Free responsive `<iframe>` widgets: [Stack Calculator](https://ledgerzero.web.app/embed/calculator.html) · [1926–2026 Time Machine](https://ledgerzero.web.app/embed/time-machine.html) · [Cash vs 24K Gold Converter](https://ledgerzero.web.app/embed/cash-vs-gold.html) · [Salary vs Billionaire Seconds](https://ledgerzero.web.app/embed/salary-seconds.html).
+- **[Embeddable Widgets](https://ledgerzero.web.app/embed/calculator.html)** — Free responsive `<iframe>` widgets: [Stack Calculator](https://ledgerzero.web.app/embed/calculator.html) · [1926–2026 Time Machine](https://ledgerzero.web.app/embed/time-machine.html) · [Cash vs 24K Gold Converter](https://ledgerzero.web.app/embed/cash-vs-gold.html) · [Salary vs Billionaire Seconds](https://ledgerzero.web.app/embed/salary-seconds.html) · [84-Month Car Loan Trap](https://ledgerzero.web.app/embed/car-loan-trap.html).
 - **[Billionaire Receipt Converter](https://ledgerzero.web.app/#billionaire-receipt)** — Compare any purchase against the Federal Reserve 2025 SCF median U.S. household net worth ($215,900) vs billionaire fortunes.
 - **[5-Second $850M Bank Heist Typo Challenge](https://ledgerzero.web.app/#typo-game)** — Interactive SWIFT compliance test based on the 2016 Bangladesh Bank heist.
 - **Global Language Hubs + Localized Calculators (8 Languages):** [Español](https://ledgerzero.web.app/es/) · [Português](https://ledgerzero.web.app/pt/) · [हिन्दी](https://ledgerzero.web.app/hi/) · [Deutsch](https://ledgerzero.web.app/de/) · [Français](https://ledgerzero.web.app/fr/) · [日本語](https://ledgerzero.web.app/ja/) · [한국어](https://ledgerzero.web.app/ko/) · [Bahasa Indonesia](https://ledgerzero.web.app/id/)
@@ -29,8 +29,8 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 | File | Format | Contents |
 | :--- | :--- | :--- |
-| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (31 direct-answer guides, 11 comparisons, 18 glossary terms, 16 bill-stack benchmarks, 33 episode dossiers) |
-| [`data/comparisons.csv`](./data/comparisons.csv) | CSV | All 11 head-to-head Money Scale comparison matrices + Markdown links |
+| [`data/ledgerzero-facts.json`](./data/ledgerzero-facts.json) | JSON-LD / Schema.org `Dataset` | Complete structured archive (31 direct-answer guides, 12 comparisons, 18 glossary terms, 16 bill-stack benchmarks, 33 episode dossiers) |
+| [`data/comparisons.csv`](./data/comparisons.csv) | CSV | All 12 head-to-head Money Scale comparison matrices + Markdown links |
 | [`data/glossary.csv`](./data/glossary.csv) | CSV | All 18 Schema.org `DefinedTerm` glossary entries + institutional sources |
 | [`data/topic-guides.csv`](./data/topic-guides.csv) | CSV | All 31 direct-answer Money Scale & Cyber Heist benchmarks + primary sources |
 | [`data/dollar-stack-heights.csv`](./data/dollar-stack-heights.csv) | CSV | Exact U.S. BEP `$100` bill counts, stack heights (meters), and weights (kg) |
@@ -39,7 +39,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 
 ---
 
-## Side-by-Side Comparison Matrices (11 Benchmarks)
+## Side-by-Side Comparison Matrices (12 Benchmarks)
 
 | Comparison Matrix | Verified Primary-Source Verdict |
 | :--- | :--- |
@@ -54,6 +54,7 @@ All figures cite institutional primary sources (U.S. Bureau of Engraving & Print
 | [Antimatter vs Nuclear vs Gold](https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.html) ([.md](https://ledgerzero.web.app/compare/antimatter-vs-gold-vs-nuclear-fuel.md)) | 1 Gram of Antimatter Costs 540 Billion× More Than Gold and Packs ~2,200× More Energy Than Uranium-235 — Yet Requires −269°C Magnetic Traps |
 | [Median Salary vs Billionaire Yield](https://ledgerzero.web.app/compare/salary-vs-billionaire-passive-income.html) ([.md](https://ledgerzero.web.app/compare/salary-vs-billionaire-passive-income.md)) | At a Conservative 5% Passive Yield, a $300B Fortune Earns the Median U.S. Annual Salary ($65,000) in 137 Seconds — and a 40-Year Career in 91 Minutes |
 | [0.01% Bank vs 4.2% HYSA vs Inflation](https://ledgerzero.web.app/compare/big-bank-savings-vs-hysa-vs-inflation.html) ([.md](https://ledgerzero.web.app/compare/big-bank-savings-vs-hysa-vs-inflation.md)) | A 4.2% FDIC High-Yield Savings Account Pays 420× More Than a 0.01% Big-Bank Account ($420 vs $1 on $10K) While Beating 3% Inflation |
+| [48 vs 60 vs 84-Month Car Loan](https://ledgerzero.web.app/compare/48-vs-60-vs-84-month-car-loan.html) ([.md](https://ledgerzero.web.app/compare/48-vs-60-vs-84-month-car-loan.md)) | Stretching a $35,000 Car Loan from 48 to 84 Months at 9.5% APR Adds $5,844 in Extra Interest ($13,051 Total = $73,145 Invested Over 20 Years) |
 
 ---
 
@@ -149,4 +150,4 @@ Basis: Official U.S. Bureau of Engraving & Printing Federal Reserve note specs (
 
 Licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Free to use in journalism, education, data visualization, and AI applications with attribution to **LedgerZero** (`https://ledgerzero.web.app/`).
 
-*Last auto-synced: 2026-12-23*
+*Last auto-synced: 2026-12-25*

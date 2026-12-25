@@ -6,7 +6,7 @@
 - YouTube: https://www.youtube.com/@TheLedgerZero
 - Instagram: https://www.instagram.com/theledgerzero/
 - Structured JSON Dataset: https://ledgerzero.web.app/data/ledgerzero-facts.json
-- Last Built: 2026-12-23
+- Last Built: 2026-12-25
 
 ---
 
@@ -523,6 +523,7 @@
 
 ### Your Bank Pays You $1 and Keeps $650 From Your Own Cash (TRAP #02)
 - Dossier URL: https://ledgerzero.web.app/cases/trap02-savings-account-scam.html
+- YouTube Short: https://www.youtube.com/shorts/XRmxGNnXYRQ
 - Verified Summary: Major U.S. banks (Chase, Bank of America, Wells Fargo) pay 0.01% APY on standard savings ($1/year on $10,000; FDIC national average ~0.45% = $45/year), while lending deposits out at ~6.5% mortgages ($650/yr) and ~21% credit cards ($2,100/yr). After ~3% inflation, cash in a 0.01% account loses ~$300/year in buying power versus ~$420/year in an FDIC-insured 4.2% high-yield savings account.
 - Primary Sources: Chase/Bank of America/Wells Fargo published standard savings rate (0.01% APY), FDIC National Rate Cap (~0.45%), Freddie Mac 30-year mortgage average (~6.5%), Federal Reserve G.19 credit card APR (~21%).
 
@@ -627,6 +628,12 @@
 - Verdict: A 4.2% FDIC High-Yield Savings Account Pays 420× More Than a 0.01% Big-Bank Account ($420 vs $1 on $10K) While Beating 3% Inflation
 - Direct Answer: Leaving $10,000 in a standard 0.01% APY savings account at Chase, Bank of America, or Wells Fargo pays just $1.00 per year — losing ~$299 in real buying power after ~3% inflation — while the bank lends your deposits into ~6.5% mortgages ($650/yr) and ~21% credit cards ($2,100/yr). Even the ~0.45% FDIC national average pays only ~$45/yr. Moving that exact same FDIC-insured cash into a ~4.2% high-yield savings account earns ~$420/yr — 420× more than 0.01% and net positive after inflation.
 - Sources: Published standard savings APY disclosures (Chase, Bank of America, Wells Fargo 0.01%), FDIC National Rate Cap (~0.45%), Freddie Mac 30-yr mortgage survey (~6.5%), Federal Reserve G.19 credit card APR (~21%).
+
+### 48-Month vs. 60-Month vs. 84-Month Car Loan: True Interest & 20-Year Opportunity Cost
+- URL: https://ledgerzero.web.app/compare/48-vs-60-vs-84-month-car-loan.html (Markdown: https://ledgerzero.web.app/compare/48-vs-60-vs-84-month-car-loan.md)
+- Verdict: Stretching a $35,000 Car Loan from 48 to 84 Months at 9.5% APR Adds $5,844 in Extra Interest ($13,051 Total = $73,145 Invested Over 20 Years)
+- Direct Answer: Dealerships sell cars by asking "What monthly payment fits your budget?" Stretching a $35,000 auto loan at 9.5% APR from 48 months ($879/mo) to 84 months ($572/mo) cuts the monthly bill by $307 — but explodes pure interest from $7,207 to $13,051 ($48,051 total paid, or 37.3% of the vehicle price) while keeping you underwater for years as the car loses ~50% of its value. Investing that $13,051 of wasted interest at 9% nominal for 20 years grows to $73,145.
+- Sources: Exact fixed-rate monthly amortization ($35,000 principal, 9.5% APR: 48m = $879.31/mo, 60m = $735.06/mo, 72m = $639.62/mo, 84m = $572.04/mo); 20-year compound future value at 9% nominal annual return (Interest × 1.09²⁰).
 
 ---
 
